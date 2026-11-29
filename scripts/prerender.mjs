@@ -271,13 +271,17 @@ for (const route of ALL_ROUTES) {
         acceptedAnswer: { "@type": "Answer", text: faq.answer },
       })),
     });
+    // Product schema is emitted only for priced products: an unpriced product
+    // has no offers, review or aggregateRating, which Google flags as a
+    // critical product-snippet error. Visible cards are unchanged.
+    const pricedProducts = productList.filter((product) => product.price);
     extras.push({
       "@context": "https://schema.org",
       "@type": "ItemList",
       "@id": `${pageUrl}#itemlist`,
       name: "Physiotherapy Machines and Equipment",
-      numberOfItems: productList.length,
-      itemListElement: productList.map((product, index) => ({
+      numberOfItems: pricedProducts.length,
+      itemListElement: pricedProducts.map((product, index) => ({
         "@type": "ListItem",
         position: index + 1,
         item: {
@@ -305,7 +309,7 @@ for (const route of ALL_ROUTES) {
   }
   if (route.category) {
     const category = categories.find((c) => c.slug === route.category);
-    const items = productList.filter((product) => category.productIds.includes(product.id));
+    const items = productList.filter((product) => category.productIds.includes(product.id) && product.price);
     extras.push({
       "@context": "https://schema.org",
       "@type": "ItemList",
