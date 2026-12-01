@@ -22,7 +22,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="container nav-container">
         <Link to="/" className="logo">
-          Physio<span className="text-primary">Care</span> BD
+          Physio<span className="text-primary">care</span> BD
         </Link>
 
         {/* Desktop Menu */}
@@ -142,7 +142,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="container footer-grid">
         <div className="footer-col">
-          <h3 className="footer-logo">Physio<span>Care</span> BD</h3>
+          <h3 className="footer-logo">Physio<span>care</span> BD</h3>
           <p className="footer-desc">
             Reliable physiotherapy equipment supplier in Bangladesh.
           </p>
@@ -179,16 +179,16 @@ const Footer = () => {
           </ul>
           <a className="google-review-link" href="https://g.page/r/CVIruh2GLRzKECE/review" target="_blank" rel="noopener noreferrer"><Star size={16} /> Review us on Google</a>
           <div className="social-links">
-            <a href="https://www.facebook.com/physiocarebdplus/" target="_blank" rel="noopener noreferrer" aria-label="PhysioCare BD on Facebook"><Facebook size={20} /></a>
-            <a href="https://www.instagram.com/physiocarebdplus/" target="_blank" rel="noopener noreferrer" aria-label="PhysioCare BD on Instagram"><Instagram size={20} /></a>
-            <a href="https://www.youtube.com/@PhysioCareBDPlus" target="_blank" rel="noopener noreferrer" aria-label="PhysioCare BD on YouTube"><Youtube size={20} /></a>
-            <a href="https://x.com/physiocarebd" target="_blank" rel="noopener noreferrer" aria-label="PhysioCare BD on X"><Twitter size={20} /></a>
-            <a href="https://www.tiktok.com/@physiocarebdplus" target="_blank" rel="noopener noreferrer" aria-label="PhysioCare BD on TikTok"><Tiktok size={20} /></a>
+            <a href="https://www.facebook.com/physiocarebdplus/" target="_blank" rel="noopener noreferrer" aria-label="Physiocare BD on Facebook"><Facebook size={20} /></a>
+            <a href="https://www.instagram.com/physiocarebdplus/" target="_blank" rel="noopener noreferrer" aria-label="Physiocare BD on Instagram"><Instagram size={20} /></a>
+            <a href="https://www.youtube.com/@PhysioCareBDPlus" target="_blank" rel="noopener noreferrer" aria-label="Physiocare BD on YouTube"><Youtube size={20} /></a>
+            <a href="https://x.com/physiocarebd" target="_blank" rel="noopener noreferrer" aria-label="Physiocare BD on X"><Twitter size={20} /></a>
+            <a href="https://www.tiktok.com/@physiocarebdplus" target="_blank" rel="noopener noreferrer" aria-label="Physiocare BD on TikTok"><Tiktok size={20} /></a>
           </div>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} PhysioCare BD. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Physiocare BD. All rights reserved.</p>
       </div>
 
       <style jsx>{`

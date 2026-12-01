@@ -69,7 +69,7 @@ const Home = () => {
               <span className="text-highlight">Equipment Solutions</span>
             </h1>
             <p className="hero-subtitle">
-              PhysioCare BD supplies medical-grade rehabilitation and physiotherapy equipment to hospitals, clinics and home users across Bangladesh.
+              Physiocare BD supplies medical-grade rehabilitation and physiotherapy equipment to hospitals, clinics and home users across Bangladesh.
             </p>
             <div className="hero-buttons">
               <Link to="/products" className="btn btn-primary">
@@ -86,7 +86,7 @@ const Home = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <img src="/banner.png" alt="Physiotherapy and rehabilitation equipment supplied by PhysioCare BD in Bangladesh" className="hero-banner-image" width="1344" height="768" />
+            <img src="/banner.png" alt="Physiotherapy and rehabilitation equipment supplied by Physiocare BD in Bangladesh" className="hero-banner-image" width="1344" height="768" />
           </motion.div>
         </div>
       </section>
@@ -95,7 +95,7 @@ const Home = () => {
       <section className="section bg-light">
         <div className="container">
           <div className="section-header text-center">
-            <h2 className="section-title">Why PhysioCare BD?</h2>
+            <h2 className="section-title">Why Physiocare BD?</h2>
             <p className="section-subtitle">
               We are dedicated to improving patient outcomes through high-quality, reliable, and affordable physiotherapy technology.
             </p>
@@ -194,7 +194,7 @@ const Home = () => {
         <div className="container">
           <div className="section-header text-center">
             <h2 className="section-title">Frequently Asked Questions</h2>
-            <p className="section-subtitle">Ordering, delivery, prices and returns at PhysioCare BD.</p>
+            <p className="section-subtitle">Ordering, delivery, prices and returns at Physiocare BD.</p>
           </div>
           <div className="faq-list" style={{ maxWidth: '820px', margin: '0 auto' }}>
             {faqs.map((faq, index) => (

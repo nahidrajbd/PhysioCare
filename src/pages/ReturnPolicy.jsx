@@ -6,7 +6,7 @@ const ReturnPolicy = () => {
                 <div className="content">
                     <p>Returns and refunds are handled on a case by case basis.</p>
 
-                    <p>Customers must contact PhysioCare BD within a reasonable time after receiving the product if there is any issue.</p>
+                    <p>Customers must contact Physiocare BD within a reasonable time after receiving the product if there is any issue.</p>
 
                     <p>Products damaged due to misuse are not eligible for return or refund.</p>
 

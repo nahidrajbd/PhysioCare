@@ -6,7 +6,7 @@ const Contact = () => {
     e.preventDefault();
     const form = new FormData(e.target);
     const lines = [
-      "Hello PhysioCare BD, I have an enquiry from the website.",
+      "Hello Physiocare BD, I have an enquiry from the website.",
       `Name: ${form.get("name") || ""}`,
       form.get("phone") ? `Phone: ${form.get("phone")}` : null,
       form.get("email") ? `Email: ${form.get("email")}` : null,

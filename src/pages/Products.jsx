@@ -1428,7 +1428,7 @@ const Products = () => {
                 <div className="container">
                     <div className="products-intro">
                         <p>
-                            PhysioCare BD supplies physiotherapy machines and rehabilitation equipment to
+                            Physiocare BD supplies physiotherapy machines and rehabilitation equipment to
                             hospitals, clinics, physiotherapists and individual patients across Bangladesh.
                             Our range covers electrotherapy machines such as TENS, EMS and interferential
                             units, ultrasound and shockwave therapy machines, traction units, infrared

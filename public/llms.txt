@@ -1,6 +1,6 @@
-# PhysioCare BD Plus
+# Physiocare BD
 
-> PhysioCare BD Plus is a supplier of physiotherapy and rehabilitation equipment in Dhaka, Bangladesh, supplying hospitals, clinics, physiotherapists and individual patients across Bangladesh. Founded by CEO Md. Kamruzzaman Sumon.
+> Physiocare BD is a supplier of physiotherapy and rehabilitation equipment in Dhaka, Bangladesh, supplying hospitals, clinics, physiotherapists and individual patients across Bangladesh. Founded by CEO Md. Kamruzzaman Sumon.
 
 Website: https://www.physiocarebdplus.com
 Email: sales@physiocarebdplus.com

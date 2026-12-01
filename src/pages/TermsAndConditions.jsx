@@ -11,7 +11,7 @@ const TermsAndConditions = () => {
                         <li>You agree not to misuse the website or use it for unlawful purposes.</li>
                     </ul>
 
-                    <p>PhysioCare BD reserves the right to update or change these terms at any time without prior notice.</p>
+                    <p>Physiocare BD reserves the right to update or change these terms at any time without prior notice.</p>
 
                     <p>Continued use of the website means you accept the updated terms.</p>
                 </div>

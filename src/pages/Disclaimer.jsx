@@ -6,7 +6,7 @@ const Disclaimer = () => {
                 <div className="content">
                     <p>All information provided on this website is for general knowledge only.</p>
 
-                    <p>PhysioCare BD does not provide medical advice. Product usage should follow professional guidance when needed.</p>
+                    <p>Physiocare BD does not provide medical advice. Product usage should follow professional guidance when needed.</p>
 
                     <p>We are not responsible for any loss or damage caused by improper use of information or products shown on this website.</p>
 

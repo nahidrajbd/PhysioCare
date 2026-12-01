@@ -4,7 +4,7 @@
 // already say. Do not add prices, delivery times or guarantees here.
 export const faqs = [
   {
-    question: "How can I order a physiotherapy machine from PhysioCare BD?",
+    question: "How can I order a physiotherapy machine from Physiocare BD?",
     answer:
       "This website does not take online orders. Contact us by phone, WhatsApp or email to confirm your order, and shipping details will be shared with you directly after order confirmation.",
   },
@@ -19,7 +19,7 @@ export const faqs = [
       "Prices are shown with most products on the Products page. For any product marked price on request, tap Inquire Now or message us on WhatsApp with the product name and our sales team will confirm the current price and availability.",
   },
   {
-    question: "Who does PhysioCare BD supply equipment to?",
+    question: "Who does Physiocare BD supply equipment to?",
     answer:
       "We supply physiotherapy and rehabilitation equipment to hospitals, specialized clinics, physiotherapists and individual patients for clinic and home use.",
   },
@@ -37,22 +37,22 @@ export const productFaqs = [
   {
     question: "What is the price of a TENS machine in Bangladesh?",
     answer:
-      "At PhysioCare BD, TENS machine prices in Bangladesh range from BDT 4,200 for the Comfy TENS EV-804 to BDT 35,000 for a professional 6-channel TENS unit. Popular clinic models include the Taiwan Tens Machine at BDT 4,500 and the 4-Channel TENS at BDT 20,000.",
+      "At Physiocare BD, TENS machine prices in Bangladesh range from BDT 4,200 for the Comfy TENS EV-804 to BDT 35,000 for a professional 6-channel TENS unit. Popular clinic models include the Taiwan Tens Machine at BDT 4,500 and the 4-Channel TENS at BDT 20,000.",
   },
   {
     question: "What is the price of an ultrasound therapy machine in Bangladesh?",
     answer:
-      "Ultrasound therapy machines at PhysioCare BD range from BDT 5,000 for the portable Mini Ultrasonic Therapy Machine (PHS-2025) to BDT 55,000 for the Sonopower 1 and 3 MHz dual-frequency model. The SONOPOWER-003 is BDT 25,500 and the SONOPOWER-004 is BDT 35,000.",
+      "Ultrasound therapy machines at Physiocare BD range from BDT 5,000 for the portable Mini Ultrasonic Therapy Machine (PHS-2025) to BDT 55,000 for the Sonopower 1 and 3 MHz dual-frequency model. The SONOPOWER-003 is BDT 25,500 and the SONOPOWER-004 is BDT 35,000.",
   },
   {
     question: "What is the price of a shockwave therapy machine in Bangladesh?",
     answer:
-      "Shockwave therapy machines at PhysioCare BD start at BDT 25,000 for the Mini Shockwave Therapy Machine. Standard ESWT units are BDT 150,000, focused shockwave systems range from BDT 300,000 to BDT 530,000, and the FisioBox radial workstation is BDT 900,000.",
+      "Shockwave therapy machines at Physiocare BD start at BDT 25,000 for the Mini Shockwave Therapy Machine. Standard ESWT units are BDT 150,000, focused shockwave systems range from BDT 300,000 to BDT 530,000, and the FisioBox radial workstation is BDT 900,000.",
   },
   {
     question: "What is the price of a physiotherapy therapy bed in Bangladesh?",
     answer:
-      "Physiotherapy beds at PhysioCare BD range from BDT 8,500 for a manual exercise bed to BDT 155,000 for electric multi-section therapy beds. Patient examination beds are BDT 11,500 and foldable exercise beds are BDT 14,000.",
+      "Physiotherapy beds at Physiocare BD range from BDT 8,500 for a manual exercise bed to BDT 155,000 for electric multi-section therapy beds. Patient examination beds are BDT 11,500 and foldable exercise beds are BDT 14,000.",
   },
   {
     question: "Do clinics and hospitals get a special price?",

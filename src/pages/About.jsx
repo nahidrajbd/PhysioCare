@@ -11,7 +11,7 @@ const About = () => {
     <div className="about-page">
       <div className="page-header">
         <div className="container">
-          <h1>About PhysioCare BD</h1>
+          <h1>About Physiocare BD</h1>
           <p>Leading the way in physiotherapy solutions</p>
         </div>
       </div>
@@ -21,7 +21,7 @@ const About = () => {
         <div className="container">
           <div className="about-text-container">
             <p>
-              PhysioCare BD is a trusted name in the healthcare industry of Bangladesh, specializing in
+              Physiocare BD is a trusted name in the healthcare industry of Bangladesh, specializing in
               high-quality physiotherapy and rehabilitation equipment. We bridge the gap between advanced
               medical technology and local healthcare needs, ensuring that clinics and patients have access
               to the best tools for recovery.
@@ -58,13 +58,13 @@ const About = () => {
               <Quote size={40} className="quote-icon" />
               <h2>Message from CEO</h2>
               <p className="ceo-message">
-                "At PhysioCare BD, our mission is simple: to empower physiotherapy professionals with the best tools available.
+                "At Physiocare BD, our mission is simple: to empower physiotherapy professionals with the best tools available.
                 We believe that better equipment leads to better patient outcomes. We are committed to supporting the
                 growth of physiotherapy in Bangladesh by providing reliable, affordable, and world-class technology."
               </p>
               <div className="ceo-signature">
                 <h3>Md. Kamruzzaman Sumon</h3>
-                <p>Founder & CEO, PhysioCare BD</p>
+                <p>Founder & CEO, Physiocare BD</p>
               </div>
             </div>
           </motion.div>
@@ -76,7 +76,7 @@ const About = () => {
         <div className="container">
           <div className="section-header text-center">
             <h2 className="section-title">Meet Our Team</h2>
-            <p className="section-subtitle">The dedicated professionals behind PhysioCare BD.</p>
+            <p className="section-subtitle">The dedicated professionals behind Physiocare BD.</p>
           </div>
 
           <div className="team-grid">

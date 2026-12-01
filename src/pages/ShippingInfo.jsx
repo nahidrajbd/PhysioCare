@@ -4,7 +4,7 @@ const ShippingInfo = () => {
             <div className="container">
                 <h1>Shipping Information</h1>
                 <div className="content">
-                    <p>Currently, PhysioCare BD does not support online ordering through this website.</p>
+                    <p>Currently, Physiocare BD does not support online ordering through this website.</p>
 
                     <p>Shipping details will be shared directly with customers after order confirmation through phone, email, or WhatsApp.</p>
 

@@ -25,7 +25,7 @@ const CategoryPage = () => {
             <div className="page-header">
                 <div className="container">
                     <h1>{category.name} in Bangladesh</h1>
-                    <p>{items.length} products supplied by PhysioCare BD</p>
+                    <p>{items.length} products supplied by Physiocare BD</p>
                 </div>
             </div>
 

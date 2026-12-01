@@ -41,92 +41,92 @@ const ROUTES = [
     changefreq: "daily",
     priority: "1.0",
     // Homepage meta lives in index.html and is verified, not replaced.
-    title: "PhysioCare BD - Physiotherapy Machine & Equipment Price in Bangladesh",
+    title: "Physiocare BD - Physiotherapy Machine & Equipment Price in Bangladesh",
   },
   {
     path: "/about",
     crumb: "About Us",
     changefreq: "monthly",
     priority: "0.8",
-    title: "About PhysioCare BD | Physiotherapy Equipment Supplier in Bangladesh",
+    title: "About Physiocare BD | Physiotherapy Equipment Supplier in Bangladesh",
     description:
-      "Learn about PhysioCare BD, a physiotherapy and rehabilitation equipment supplier in Bangladesh, founded by CEO Md. Kamruzzaman Sumon.",
+      "Learn about Physiocare BD, a physiotherapy and rehabilitation equipment supplier in Bangladesh, founded by CEO Md. Kamruzzaman Sumon.",
   },
   {
     path: "/products",
     crumb: "Products",
     changefreq: "weekly",
     priority: "0.9",
-    title: "Physiotherapy Machines & Equipment in Bangladesh | PhysioCare BD",
+    title: "Physiotherapy Machines & Equipment in Bangladesh | Physiocare BD",
     description:
-      "Browse TENS, ultrasound, shockwave, traction, therapy beds and rehabilitation equipment from PhysioCare BD, supplied to clinics across Bangladesh.",
+      "Browse TENS, ultrasound, shockwave, traction, therapy beds and rehabilitation equipment from Physiocare BD, supplied to clinics across Bangladesh.",
   },
   {
     path: "/why-choose-us",
     crumb: "Why Choose Us",
     changefreq: "monthly",
     priority: "0.7",
-    title: "Why Choose PhysioCare BD | Physiotherapy Equipment Supplier",
+    title: "Why Choose Physiocare BD | Physiotherapy Equipment Supplier",
     description:
-      "Quality tested physiotherapy equipment, nationwide delivery and professional support. Why hospitals and clinics in Bangladesh choose PhysioCare BD.",
+      "Quality tested physiotherapy equipment, nationwide delivery and professional support. Why hospitals and clinics in Bangladesh choose Physiocare BD.",
   },
   {
     path: "/contact",
     crumb: "Contact Us",
     changefreq: "monthly",
     priority: "0.8",
-    title: "Contact PhysioCare BD | Physiotherapy Equipment Supplier, Dhaka",
+    title: "Contact Physiocare BD | Physiotherapy Equipment Supplier, Dhaka",
     description:
-      "Contact PhysioCare BD at BMA Bhaban, Topkhana Road, Dhaka by WhatsApp, phone or email for physiotherapy equipment prices and enquiries in Bangladesh.",
+      "Contact Physiocare BD at BMA Bhaban, Topkhana Road, Dhaka by WhatsApp, phone or email for physiotherapy equipment prices and enquiries in Bangladesh.",
   },
   {
     path: "/privacy-policy",
     crumb: "Privacy Policy",
     changefreq: "yearly",
     priority: "0.5",
-    title: "Privacy Policy | PhysioCare BD Plus",
-    description: "Read the privacy policy of PhysioCare BD Plus (physiocarebdplus.com).",
+    title: "Privacy Policy | Physiocare BD",
+    description: "Read the privacy policy of Physiocare BD (physiocarebdplus.com).",
   },
   {
     path: "/terms-and-conditions",
     crumb: "Terms and Conditions",
     changefreq: "yearly",
     priority: "0.5",
-    title: "Terms and Conditions | PhysioCare BD Plus",
-    description: "Read the terms and conditions of PhysioCare BD Plus (physiocarebdplus.com).",
+    title: "Terms and Conditions | Physiocare BD",
+    description: "Read the terms and conditions of Physiocare BD (physiocarebdplus.com).",
   },
   {
     path: "/disclaimer",
     crumb: "Disclaimer",
     changefreq: "yearly",
     priority: "0.5",
-    title: "Disclaimer | PhysioCare BD Plus",
-    description: "Read the disclaimer of PhysioCare BD Plus (physiocarebdplus.com).",
+    title: "Disclaimer | Physiocare BD",
+    description: "Read the disclaimer of Physiocare BD (physiocarebdplus.com).",
   },
   {
     path: "/shipping-info",
     crumb: "Shipping Information",
     changefreq: "yearly",
     priority: "0.6",
-    title: "Shipping Information | PhysioCare BD Plus",
+    title: "Shipping Information | Physiocare BD",
     description:
-      "Shipping and delivery information for orders from PhysioCare BD Plus, supplying physiotherapy and rehabilitation equipment across Bangladesh.",
+      "Shipping and delivery information for orders from Physiocare BD, supplying physiotherapy and rehabilitation equipment across Bangladesh.",
   },
   {
     path: "/return-policy",
     crumb: "Return Policy",
     changefreq: "yearly",
     priority: "0.6",
-    title: "Return Policy | PhysioCare BD Plus",
-    description: "Read the return and refund policy of PhysioCare BD Plus (physiocarebdplus.com).",
+    title: "Return Policy | Physiocare BD",
+    description: "Read the return and refund policy of Physiocare BD (physiocarebdplus.com).",
   },
   {
     path: "/sitemap",
     crumb: "Sitemap",
     changefreq: "yearly",
     priority: "0.3",
-    title: "Sitemap | PhysioCare BD Plus",
-    description: "Browse all pages of the PhysioCare BD Plus website in one list.",
+    title: "Sitemap | Physiocare BD",
+    description: "Browse all pages of the Physiocare BD website in one list.",
   },
 ];
 
@@ -289,7 +289,7 @@ for (const route of ALL_ROUTES) {
           name: product.name,
           description: product.description,
           image: product.image ? `${SITE}${product.image}` : undefined,
-          brand: { "@type": "Brand", name: "PhysioCare BD Plus" },
+          brand: { "@type": "Brand", name: "Physiocare BD" },
           category: categoryNameById[product.id],
           ...(product.price
             ? {
@@ -324,7 +324,7 @@ for (const route of ALL_ROUTES) {
           name: product.name,
           description: product.description,
           image: product.image ? `${SITE}${product.image}` : undefined,
-          brand: { "@type": "Brand", name: "PhysioCare BD Plus" },
+          brand: { "@type": "Brand", name: "Physiocare BD" },
           category: categoryNameById[product.id],
           ...(product.price
             ? {
@@ -413,8 +413,8 @@ const notFound = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, follow" />
-    <title>Page Not Found | PhysioCare BD Plus</title>
-    <meta name="description" content="The page you are looking for could not be found. Return to the PhysioCare BD Plus homepage." />
+    <title>Page Not Found | Physiocare BD</title>
+    <meta name="description" content="The page you are looking for could not be found. Return to the Physiocare BD homepage." />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <style>
       body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f7fafc; color: #1f2937; display: flex; min-height: 100vh; align-items: center; justify-content: center; }

@@ -27,7 +27,7 @@ const ProductCard = ({ product, hideAction }) => {
           <p className="card-price">{product.priceFrom ? "From " : ""}৳{product.price.toLocaleString("en-US")}</p>
         )}
         {!hideAction && (
-          <a href={`https://wa.me/8801818758882?text=${encodeURIComponent(product.price ? `Hello PhysioCare BD, I am interested in the ${product.name} listed at ৳${product.price.toLocaleString("en-US")}. Please confirm availability.` : `Hello PhysioCare BD, I am interested in the ${product.name}. Please share the price and details.`)}`} target="_blank" rel="noopener noreferrer" className="card-link">
+          <a href={`https://wa.me/8801818758882?text=${encodeURIComponent(product.price ? `Hello Physiocare BD, I am interested in the ${product.name} listed at ৳${product.price.toLocaleString("en-US")}. Please confirm availability.` : `Hello Physiocare BD, I am interested in the ${product.name}. Please share the price and details.`)}`} target="_blank" rel="noopener noreferrer" className="card-link">
             Inquire Now <ArrowRight size={16} />
           </a>
         )}

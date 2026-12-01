@@ -4,7 +4,7 @@ const PrivacyPolicy = () => {
             <div className="container">
                 <h1>Privacy Policy</h1>
                 <div className="content">
-                    <p>PhysioCare BD values your privacy and is committed to protecting your personal information.</p>
+                    <p>Physiocare BD values your privacy and is committed to protecting your personal information.</p>
 
                     <h3>Information We Collect</h3>
                     <p>We may collect basic information such as your name, phone number, email address, and message details when you contact us through our website, social media, or WhatsApp.</p>
