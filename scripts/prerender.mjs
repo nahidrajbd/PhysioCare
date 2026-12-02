@@ -28,7 +28,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const { render, faqs, productFaqs, categories, productList, galleries } = await import("../dist-server/entry-server.js");
+const { render, faqs, productFaqs, categories, productList, galleries, specs } = await import("../dist-server/entry-server.js");
 
 const rootDir = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const distDir = path.join(rootDir, "dist");
@@ -319,6 +319,15 @@ for (const route of ALL_ROUTES) {
       image: images.length ? images : undefined,
       brand: { "@type": "Brand", name: "Physiocare BD" },
       category: categoryNameById[routeProduct.id],
+      ...(specs[routeProduct.id]
+        ? {
+            additionalProperty: specs[routeProduct.id].map(([name, value]) => ({
+              "@type": "PropertyValue",
+              name,
+              value,
+            })),
+          }
+        : {}),
       offers: {
         "@type": "Offer",
         url: pageUrl,

@@ -6,8 +6,9 @@ import { faqs, productFaqs } from './data/faq.js';
 import { categories } from './data/categories.js';
 import { buildProductLinks } from './data/productLinks.js';
 import { galleries } from './data/galleries.js';
+import { specs } from './data/specs.js';
 
-export { faqs, productFaqs, categories, galleries };
+export { faqs, productFaqs, categories, galleries, specs };
 const productLinks = buildProductLinks(products, categories);
 export const productList = products.map((product) => ({
   id: product.id,

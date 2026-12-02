@@ -6,6 +6,7 @@ import { products } from './Products';
 import { categories } from '../data/categories';
 import { buildProductLinks } from '../data/productLinks';
 import { galleries } from '../data/galleries';
+import { specs } from '../data/specs';
 
 const links = buildProductLinks(products, categories);
 const productBySlug = new Map();
@@ -134,6 +135,22 @@ const ProductPage = () => {
                             </div>
                         </div>
                     </div>
+
+                    {specs[product.id] && (
+                        <div className="specs">
+                            <h2>Specifications</h2>
+                            <table className="spec-table">
+                                <tbody>
+                                    {specs[product.id].map(([label, value]) => (
+                                        <tr key={label}>
+                                            <th scope="row">{label}</th>
+                                            <td>{value}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    )}
 
                     {related.length > 0 && (
                         <div className="related">
@@ -269,6 +286,30 @@ const ProductPage = () => {
         .order-note p { color: var(--text-light); line-height: 1.7; margin-bottom: 0.75rem; }
         .order-note p:last-child { margin-bottom: 0; }
         .order-note a { color: var(--primary-text); font-weight: 600; }
+        .specs { margin-bottom: 4rem; }
+        .specs h2 { color: var(--text-dark); margin-bottom: 1.5rem; }
+        .spec-table {
+          width: 100%;
+          max-width: 820px;
+          border-collapse: collapse;
+          border: 1px solid #e2e8f0;
+          border-radius: var(--radius);
+          overflow: hidden;
+        }
+        .spec-table th, .spec-table td {
+          text-align: left;
+          padding: 0.8rem 1.1rem;
+          border-bottom: 1px solid #e2e8f0;
+          font-size: 0.98rem;
+        }
+        .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: none; }
+        .spec-table th {
+          width: 38%;
+          background: var(--bg-light);
+          color: var(--text-dark);
+          font-weight: 600;
+        }
+        .spec-table td { color: var(--text-light); }
         .related h2 { color: var(--text-dark); margin-bottom: 1.5rem; }
         .products-grid {
           display: grid;
