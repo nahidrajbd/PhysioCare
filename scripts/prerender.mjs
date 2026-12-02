@@ -28,7 +28,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const { render, faqs, productFaqs, categories, productList } = await import("../dist-server/entry-server.js");
+const { render, faqs, productFaqs, categories, productList, galleries } = await import("../dist-server/entry-server.js");
 
 const rootDir = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const distDir = path.join(rootDir, "dist");
@@ -137,14 +137,24 @@ function replaceOnce(html, regex, replacement, label, routePath) {
   return html.replace(regex, replacement);
 }
 
+function escapeAttr(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
 function applyRouteMeta(shell, route) {
   const url = route.path === "/" ? `${SITE}/` : `${SITE}${route.path}`;
+  const title = escapeAttr(route.title);
+  const description = escapeAttr(route.description);
   let html = shell;
-  html = replaceOnce(html, /<title>[\s\S]*?<\/title>/, `<title>${route.title}</title>`, "title", route.path);
+  html = replaceOnce(html, /<title>[\s\S]*?<\/title>/, `<title>${title}</title>`, "title", route.path);
   html = replaceOnce(
     html,
     /<meta name="description"[\s\S]*?\/>/,
-    `<meta name="description" content="${route.description}" />`,
+    `<meta name="description" content="${description}" />`,
     "meta description",
     route.path
   );
@@ -156,20 +166,20 @@ function applyRouteMeta(shell, route) {
     route.path
   );
   html = replaceOnce(html, /<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${url}" />`, "og:url", route.path);
-  html = replaceOnce(html, /<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${route.title}" />`, "og:title", route.path);
+  html = replaceOnce(html, /<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${title}" />`, "og:title", route.path);
   html = replaceOnce(
     html,
     /<meta property="og:description"[\s\S]*?\/>/,
-    `<meta property="og:description" content="${route.description}" />`,
+    `<meta property="og:description" content="${description}" />`,
     "og:description",
     route.path
   );
   html = replaceOnce(html, /<meta name="twitter:url" content="[^"]*" \/>/, `<meta name="twitter:url" content="${url}" />`, "twitter:url", route.path);
-  html = replaceOnce(html, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${route.title}" />`, "twitter:title", route.path);
+  html = replaceOnce(html, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${title}" />`, "twitter:title", route.path);
   html = replaceOnce(
     html,
     /<meta name="twitter:description"[\s\S]*?\/>/,
-    `<meta name="twitter:description" content="${route.description}" />`,
+    `<meta name="twitter:description" content="${description}" />`,
     "twitter:description",
     route.path
   );
@@ -191,7 +201,37 @@ const CATEGORY_ROUTES = categories.map((category) => ({
   description: category.description,
   category: category.slug,
 }));
-const ALL_ROUTES = [...ROUTES, ...CATEGORY_ROUTES];
+
+// Product pages (/products/<category>/<product>) generated from the same
+// product data the site renders. Titles and descriptions restate only the
+// product's own name, price and description. A priced product's title
+// carries "Price in Bangladesh"; an unpriced one does not promise a price.
+const categoryNameBySlug = {};
+for (const c of categories) categoryNameBySlug[c.slug] = c.name;
+const productPageUrl = (product) => `${SITE}/products/${product.slug}`;
+const PRODUCT_ROUTES = productList.map((product) => {
+  const lead = product.price
+    ? `${product.name} supplied by Physiocare BD in Dhaka, Bangladesh. Price BDT ${product.price.toLocaleString("en-US")}. `
+    : `${product.name} supplied by Physiocare BD in Dhaka, Bangladesh. Price on request. `;
+  let description = (lead + (product.description || "")).replace(/\s+/g, " ").trim();
+  if (description.length > 160) description = `${description.slice(0, 157).trimEnd()}...`;
+  return {
+    path: `/products/${product.slug}`,
+    crumb: product.name,
+    parentCrumb: categoryNameBySlug[product.categorySlug],
+    parentPath: `/products/${product.categorySlug}`,
+    grandParentCrumb: "Products",
+    grandParentPath: "/products",
+    changefreq: "monthly",
+    priority: "0.6",
+    title: product.price
+      ? `${product.name} Price in Bangladesh | Physiocare BD`
+      : `${product.name} | Physiocare BD`,
+    description,
+    product: product.id,
+  };
+});
+const ALL_ROUTES = [...ROUTES, ...CATEGORY_ROUTES, ...PRODUCT_ROUTES];
 
 // --- 1. Per-route HTML -------------------------------------------------------
 const indexPath = path.join(distDir, "index.html");
@@ -227,27 +267,68 @@ for (const route of ALL_ROUTES) {
   };
   if (route.path !== "/") {
     webPage.breadcrumb = { "@id": `${pageUrl}#breadcrumb` };
+    const crumbs = [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` }];
+    if (route.grandParentCrumb) {
+      crumbs.push({
+        "@type": "ListItem",
+        position: 2,
+        name: route.grandParentCrumb,
+        item: `${SITE}${route.grandParentPath}`,
+      });
+    }
+    if (route.parentCrumb) {
+      crumbs.push({
+        "@type": "ListItem",
+        position: crumbs.length + 1,
+        name: route.parentCrumb,
+        item: `${SITE}${route.parentPath}`,
+      });
+    }
+    crumbs.push({
+      "@type": "ListItem",
+      position: crumbs.length + 1,
+      name: route.crumb,
+      item: pageUrl,
+    });
     extras.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "@id": `${pageUrl}#breadcrumb`,
-      itemListElement: route.parentCrumb
-        ? [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: route.parentCrumb, item: `${SITE}${route.parentPath}` },
-            { "@type": "ListItem", position: 3, name: route.crumb, item: pageUrl },
-          ]
-        : [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-            { "@type": "ListItem", position: 2, name: route.crumb, item: pageUrl },
-          ],
+      itemListElement: crumbs,
     });
   }
   const mainEntities = [];
   if (route.path === "/" || route.path === "/products") mainEntities.push({ "@id": `${pageUrl}#faq` });
   if (route.path === "/products" || route.category) mainEntities.push({ "@id": `${pageUrl}#itemlist` });
+  const routeProduct = route.product ? productList.find((p) => p.id === route.product) : undefined;
+  if (routeProduct && routeProduct.price) mainEntities.push({ "@id": `${pageUrl}#product` });
   if (mainEntities.length) webPage.mainEntity = mainEntities;
   extras.push(webPage);
+  if (routeProduct && routeProduct.price) {
+    // Same rule as the ItemLists: Product schema only for priced products,
+    // so no page emits a Product without offers.
+    const images = [];
+    if (routeProduct.image) images.push(`${SITE}${routeProduct.image}`);
+    for (const view of galleries[routeProduct.id] || []) images.push(`${SITE}${view}`);
+    extras.push({
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "@id": `${pageUrl}#product`,
+      name: routeProduct.name,
+      description: routeProduct.description,
+      image: images.length ? images : undefined,
+      brand: { "@type": "Brand", name: "Physiocare BD" },
+      category: categoryNameById[routeProduct.id],
+      offers: {
+        "@type": "Offer",
+        url: pageUrl,
+        priceCurrency: "BDT",
+        price: routeProduct.price,
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": `${SITE}/#store` },
+      },
+    });
+  }
   if (route.path === "/") {
     extras.push({
       "@context": "https://schema.org",
@@ -287,6 +368,7 @@ for (const route of ALL_ROUTES) {
         item: {
           "@type": "Product",
           name: product.name,
+          url: productPageUrl(product),
           description: product.description,
           image: product.image ? `${SITE}${product.image}` : undefined,
           brand: { "@type": "Brand", name: "Physiocare BD" },
@@ -299,7 +381,7 @@ for (const route of ALL_ROUTES) {
                   price: product.price,
                   itemCondition: "https://schema.org/NewCondition",
                   seller: { "@id": `${SITE}/#store` },
-                  url: `${SITE}/products`,
+                  url: productPageUrl(product),
                 },
               }
             : {}),
@@ -322,6 +404,7 @@ for (const route of ALL_ROUTES) {
         item: {
           "@type": "Product",
           name: product.name,
+          url: productPageUrl(product),
           description: product.description,
           image: product.image ? `${SITE}${product.image}` : undefined,
           brand: { "@type": "Brand", name: "Physiocare BD" },
@@ -334,7 +417,7 @@ for (const route of ALL_ROUTES) {
                   price: product.price,
                   itemCondition: "https://schema.org/NewCondition",
                   seller: { "@id": `${SITE}/#store` },
-                  url: `${SITE}/products`,
+                  url: productPageUrl(product),
                 },
               }
             : {}),
@@ -394,8 +477,8 @@ if (!llms.includes("## Frequently asked questions")) {
   const productSection = productList
     .map((product) =>
       product.price
-        ? `- ${product.name} - ${product.priceFrom ? "From " : ""}BDT ${product.price.toLocaleString("en-US")}`
-        : `- ${product.name} - Price on request`
+        ? `- ${product.name} - ${product.priceFrom ? "From " : ""}BDT ${product.price.toLocaleString("en-US")} - ${productPageUrl(product)}`
+        : `- ${product.name} - Price on request - ${productPageUrl(product)}`
     )
     .join("\n");
   const categorySection = categories

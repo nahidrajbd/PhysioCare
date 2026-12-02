@@ -2,6 +2,7 @@ import ProductCard from '../components/ProductCard';
 import { Link } from 'react-router-dom';
 import { categories } from '../data/categories';
 import { productFaqs } from '../data/faq';
+import { buildProductLinks } from '../data/productLinks';
 
 // Import product images
 import img4ChannelTens from '../assets/Products/4-channel TENS (Transcutaneous Electrical Nerve Stimulation).jpg';
@@ -1414,6 +1415,8 @@ export const products = [
     }
 ];
 
+const productLinks = buildProductLinks(products, categories);
+
 const Products = () => {
     return (
         <div className="products-page">
@@ -1461,7 +1464,7 @@ const Products = () => {
                     </div>
                     <div className="products-grid">
                         {products.map(product => (
-                            <ProductCard key={product.id} product={product} />
+                            <ProductCard key={product.id} product={product} link={productLinks.get(product.id)?.path} />
                         ))}
                     </div>
 

@@ -2,6 +2,9 @@ import { useParams, Link } from 'react-router-dom';
 import ProductCard from '../components/ProductCard';
 import { products } from './Products';
 import { categories } from '../data/categories';
+import { buildProductLinks } from '../data/productLinks';
+
+const productLinks = buildProductLinks(products, categories);
 
 const CategoryPage = () => {
     const { slug } = useParams();
@@ -46,7 +49,7 @@ const CategoryPage = () => {
                     </div>
                     <div className="products-grid">
                         {items.map(product => (
-                            <ProductCard key={product.id} product={product} />
+                            <ProductCard key={product.id} product={product} link={productLinks.get(product.id)?.path} />
                         ))}
                     </div>
 
@@ -63,7 +66,7 @@ const CategoryPage = () => {
                                     <Link to={`/products/${other.slug}`}>{other.name}</Link>
                                 </li>
                             ))}
-                            <li><Link to="/products">View all 146 products</Link></li>
+                            <li><Link to="/products">View all {products.length} products</Link></li>
                         </ul>
                     </div>
                 </div>
