@@ -1422,8 +1422,8 @@ const Products = () => {
         <div className="products-page">
             <div className="page-header">
                 <div className="container">
-                    <h1>Physiotherapy Machines and Equipment</h1>
-                    <p>Explore our wide range of physiotherapy equipment</p>
+                    <h1>Physiotherapy Machines Price in Bangladesh</h1>
+                    <p>178 machines and equipment with listed prices, supplied from Dhaka across Bangladesh</p>
                 </div>
             </div>
 
@@ -1431,14 +1431,16 @@ const Products = () => {
                 <div className="container">
                     <div className="products-intro">
                         <p>
-                            Physiocare BD supplies physiotherapy machines and rehabilitation equipment to
-                            hospitals, clinics, physiotherapists and individual patients across Bangladesh.
+                            Looking for physiotherapy machines price in Bangladesh? Physiocare BD supplies
+                            physiotherapy machines and rehabilitation equipment to
+                            hospitals, clinics, physiotherapists and individual patients across Bangladesh,
+                            from our office at BMA Bhaban, 15/2 Topkhana Road, Dhaka-1000.
                             Our range covers electrotherapy machines such as TENS, EMS and interferential
                             units, ultrasound and shockwave therapy machines, traction units, infrared
                             lamps, therapy beds, exercise equipment and anatomy models.
                         </p>
                         <p>
-                            Prices are shown with each product and were updated in November 2026. To order
+                            Prices are shown with each product below, and the price list by equipment type is under the category links. To order
                             or ask about a product, tap Inquire Now and our sales team will confirm
                             availability on WhatsApp. See our{" "}
                             <a href="/shipping-info">shipping information</a> and{" "}
@@ -1456,11 +1458,33 @@ const Products = () => {
                         <ul>
                             {categories.map((category) => (
                                 <li key={category.slug}>
-                                    <Link to={`/products/${category.slug}`}>{category.name}</Link>
-                                    <span> ({category.productIds.length} products)</span>
+                                    <Link to={`/products/${category.slug}`}>{category.name} Price in Bangladesh</Link>
+                                    <span> ({category.productIds.length} products, {category.priceRange})</span>
                                 </li>
                             ))}
                         </ul>
+                    </div>
+                    <div className="price-list">
+                        <h2>Physiotherapy Machine Price List in Bangladesh by Type</h2>
+                        <table className="price-table">
+                            <thead>
+                                <tr><th>Equipment type</th><th>Products</th><th>Price range</th></tr>
+                            </thead>
+                            <tbody>
+                                {categories.map((category) => (
+                                    <tr key={category.slug}>
+                                        <td><Link to={`/products/${category.slug}`}>{category.name}</Link></td>
+                                        <td>{category.productIds.length}</td>
+                                        <td>{category.priceRange}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                        <p className="price-note">
+                            Ranges are the lowest and highest listed prices in each category, including
+                            accessories and furniture. A few products are priced on request. Message us on
+                            WhatsApp at +8801818758882 to confirm the current price and availability.
+                        </p>
                     </div>
                     <div className="products-grid">
                         {products.map(product => (
@@ -1513,6 +1537,14 @@ const Products = () => {
         }
         .products-intro p { margin-bottom: 1rem; }
         .products-intro a { color: var(--primary-dark); font-weight: 600; }
+        .price-list { max-width: 900px; margin: 0 auto 3rem; overflow-x: auto; }
+        .price-list h2 { color: var(--text-dark); margin-bottom: 1.25rem; text-align: center; }
+        .price-table { width: 100%; border-collapse: collapse; border: 1px solid #e2e8f0; }
+        .price-table th, .price-table td { text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid #e2e8f0; font-size: 0.98rem; }
+        .price-table th { background: var(--bg-light); color: var(--text-dark); }
+        .price-table td { color: var(--text-light); }
+        .price-table a { color: var(--primary-dark); font-weight: 600; }
+        .price-note { margin-top: 1rem; color: var(--text-light); line-height: 1.7; }
         .products-grid {
           display: grid;
           grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));

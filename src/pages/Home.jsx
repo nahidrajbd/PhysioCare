@@ -65,15 +65,17 @@ const Home = () => {
             transition={{ duration: 0.6 }}
           >
             <h1 className="hero-title">
-              Advanced Physiotherapy <br />
-              <span className="text-highlight">Equipment Solutions</span>
+              Physiotherapy Machines <br />
+              <span className="text-highlight">Price in Bangladesh</span>
             </h1>
             <p className="hero-subtitle">
-              Physiocare BD supplies medical-grade rehabilitation and physiotherapy equipment to hospitals, clinics and home users across Bangladesh.
+              Physiocare BD, Dhaka supplies 178 physiotherapy machines and rehabilitation
+              equipment to hospitals, clinics, physiotherapists and home users across
+              Bangladesh, with prices listed for most products.
             </p>
             <div className="hero-buttons">
               <Link to="/products" className="btn btn-primary">
-                Explore Products
+                See Machines and Prices
               </Link>
               <a href="https://wa.me/8801818758882" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
                 Contact Us
@@ -131,17 +133,17 @@ const Home = () => {
       {/* Product Categories Preview */}
       <section className="section bg-light">
         <div className="container">
-          <h2 className="section-title text-center">Our Solutions</h2>
+          <h2 className="section-title text-center">Physiotherapy Equipment by Type</h2>
           <div className="categories-grid">
             {[
-              { name: "Electrotherapy", icon: Zap },
-              { name: "Ultrasound Therapy", icon: Activity },
-              { name: "Rehabilitation", icon: Heart },
-              { name: "Heat & Cold Components", icon: Thermometer },
-              { name: "Traction Units", icon: Move },
-              { name: "Exercise Equipment", icon: Dumbbell }
+              { name: "TENS and Electrotherapy Machines", icon: Zap, slug: "tens-electrotherapy-machines" },
+              { name: "Ultrasound Therapy Machines", icon: Activity, slug: "ultrasound-therapy-machines" },
+              { name: "Shockwave Therapy Machines", icon: Heart, slug: "shockwave-therapy-machines" },
+              { name: "Infrared and Heat Therapy", icon: Thermometer, slug: "infrared-heat-therapy" },
+              { name: "Traction Machines", icon: Move, slug: "traction-machines" },
+              { name: "Exercise and Rehabilitation Equipment", icon: Dumbbell, slug: "exercise-rehabilitation-equipment" }
             ].map((cat, index) => (
-              <Link to="/products" key={index} className="category-card">
+              <Link to={`/products/${cat.slug}`} key={index} className="category-card">
                 <div className="cat-content">
                   <cat.icon size={24} className="cat-icon" />
                   <span>{cat.name}</span>
@@ -181,10 +183,86 @@ const Home = () => {
           <div className="category-grid">
             {categories.map((category) => (
               <Link key={category.slug} to={`/products/${category.slug}`} className="category-card">
-                <h3>{category.name}</h3>
-                <p>{category.productIds.length} products</p>
+                <h3>{category.name} Price in Bangladesh</h3>
+                <p>{category.productIds.length} products, {category.priceRange}</p>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Price List Section */}
+      <section className="section">
+        <div className="container">
+          <div className="section-header text-center">
+            <h2 className="section-title">Physiotherapy Machine Price List in Bangladesh</h2>
+            <p className="section-subtitle">
+              Listed prices by equipment type at Physiocare BD. Ranges include accessories
+              and furniture in each category, and a few products are priced on request.
+            </p>
+          </div>
+          <div className="price-table-wrap">
+            <table className="price-table">
+              <thead>
+                <tr><th>Equipment type</th><th>Products</th><th>Price range in Bangladesh</th></tr>
+              </thead>
+              <tbody>
+                {categories.map((category) => (
+                  <tr key={category.slug}>
+                    <td><Link to={`/products/${category.slug}`}>{category.name}</Link></td>
+                    <td>{category.productIds.length}</td>
+                    <td>{category.priceRange}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="price-note">
+            ফিজিওথেরাপি মেশিন ও সরঞ্জামের দাম জানতে উপরের তালিকা দেখুন, অথবা WhatsApp-এ
+            মেসেজ করুন: +8801818758882. To confirm the current price and availability of any
+            machine, message us on WhatsApp with the product name. Clinics and hospitals
+            buying a full setup can ask for a special business price.
+          </p>
+        </div>
+      </section>
+
+      {/* Buying Guide Section */}
+      <section className="section bg-light">
+        <div className="container">
+          <div className="section-header text-center">
+            <h2 className="section-title">How to Choose a Physiotherapy Machine</h2>
+            <p className="section-subtitle">Start from the treatment, not the machine.</p>
+          </div>
+          <div className="faq-list" style={{ maxWidth: '820px', margin: '0 auto' }}>
+            <div className="faq-item" style={{ marginBottom: '1.75rem' }}>
+              <h3 style={{ marginBottom: '0.5rem', color: 'var(--text-dark)' }}>For a clinic or hospital</h3>
+              <p style={{ color: 'var(--text-light)', lineHeight: 1.7 }}>
+                Most clinics start with a <Link to="/products/tens-electrotherapy-machines">TENS, EMS and IFT machine</Link>,
+                an <Link to="/products/ultrasound-therapy-machines">ultrasound therapy machine</Link> and
+                <Link to="/products/infrared-heat-therapy"> infrared heat therapy</Link>, then add
+                <Link to="/products/traction-machines"> traction</Link>,
+                <Link to="/products/shortwave-diathermy-machines"> shortwave diathermy</Link> or
+                <Link to="/products/shockwave-therapy-machines"> shockwave therapy</Link> as patient load grows.
+                Send us your equipment list and we will prepare one combined quotation.
+              </p>
+            </div>
+            <div className="faq-item" style={{ marginBottom: '1.75rem' }}>
+              <h3 style={{ marginBottom: '0.5rem', color: 'var(--text-dark)' }}>For home use</h3>
+              <p style={{ color: 'var(--text-light)', lineHeight: 1.7 }}>
+                Home users usually need a simple TENS unit, an infrared lamp, or
+                <Link to="/products/exercise-rehabilitation-equipment"> exercise and rehabilitation equipment</Link> such
+                as resistance bands, therapy balls and pedal exercisers. Physiotherapy equipment should be
+                selected and used under the guidance of a qualified physiotherapist or medical professional.
+              </p>
+            </div>
+            <div className="faq-item" style={{ marginBottom: '1.75rem' }}>
+              <h3 style={{ marginBottom: '0.5rem', color: 'var(--text-dark)' }}>Visit or order from Dhaka</h3>
+              <p style={{ color: 'var(--text-light)', lineHeight: 1.7 }}>
+                Our office is at BMA Bhaban, 15/2 Topkhana Road, Dhaka-1000, open Saturday to Thursday,
+                9:00 AM to 8:00 PM. This website does not take online orders, so orders are confirmed by
+                phone, email or WhatsApp, and we supply across Bangladesh.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -360,6 +438,13 @@ const Home = () => {
             color: var(--text-light);
         }
         .mt-8 { margin-top: 3rem; }
+        .price-table-wrap { max-width: 900px; margin: 2.5rem auto 0; overflow-x: auto; }
+        .price-table { width: 100%; border-collapse: collapse; border: 1px solid #e2e8f0; }
+        .price-table th, .price-table td { text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid #e2e8f0; font-size: 0.98rem; }
+        .price-table th { background: var(--bg-light); color: var(--text-dark); }
+        .price-table td { color: var(--text-light); }
+        .price-table a { color: var(--primary-dark); font-weight: 600; }
+        .price-note { max-width: 900px; margin: 1.25rem auto 0; color: var(--text-light); line-height: 1.7; }
         
         .cta-section {
           background-color: var(--primary-text);

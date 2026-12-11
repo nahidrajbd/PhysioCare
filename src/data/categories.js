@@ -5,6 +5,7 @@ export const categories = [
   {
     "slug": "shockwave-therapy-machines",
     "name": "Shockwave Therapy Machines",
+    "priceRange": "BDT 25,000 to 900,000",
     "title": "Shockwave Therapy Machine Price in Bangladesh | Physiocare BD",
     "description": "Buy shockwave therapy machines in Bangladesh. Radial, focused and mini ESWT units for clinics, priced from BDT 25,000 to 900,000 at Physiocare BD.",
     "intro": [
@@ -27,6 +28,7 @@ export const categories = [
   {
     "slug": "tens-electrotherapy-machines",
     "name": "TENS, EMS and Electrotherapy Machines",
+    "priceRange": "BDT 120 to 500,000",
     "title": "TENS Machine Price in Bangladesh | Physiocare BD",
     "description": "TENS, EMS and interferential therapy machines in Bangladesh. 2-channel to 6-channel units for clinics and home use, from BDT 4,200 at Physiocare BD.",
     "intro": [
@@ -56,6 +58,7 @@ export const categories = [
   {
     "slug": "ultrasound-therapy-machines",
     "name": "Ultrasound Therapy Machines",
+    "priceRange": "BDT 5,000 to 55,000",
     "title": "Ultrasound Therapy Machine Price in Bangladesh | Physiocare BD",
     "description": "Ultrasound therapy machines in Bangladesh: 1 MHz, 3 MHz and dual frequency SONOPOWER units for clinics, priced from BDT 5,000 to 55,000.",
     "intro": [
@@ -75,6 +78,7 @@ export const categories = [
   {
     "slug": "shortwave-diathermy-machines",
     "name": "Shortwave Diathermy Machines",
+    "priceRange": "BDT 4,000 to 200,000",
     "title": "Shortwave Diathermy Machine Price in Bangladesh | Physiocare BD",
     "description": "Shortwave diathermy (SWD) machines in Bangladesh, including 500W continuous and pulsed units and replacement bulbs, supplied by Physiocare BD.",
     "intro": [
@@ -93,6 +97,7 @@ export const categories = [
   {
     "slug": "infrared-heat-therapy",
     "name": "Infrared and Heat Therapy Equipment",
+    "priceRange": "BDT 1,500 to 8,000",
     "title": "Infrared Therapy Lamp Price in Bangladesh | Physiocare BD",
     "description": "Infrared therapy lamps, non-luminous IRR stands and wax bath machines in Bangladesh for heat therapy, supplied by Physiocare BD, Dhaka.",
     "intro": [
@@ -115,6 +120,7 @@ export const categories = [
   {
     "slug": "traction-machines",
     "name": "Traction Machines",
+    "priceRange": "BDT 25,000 to 75,000",
     "title": "Traction Machine Price in Bangladesh | Physiocare BD",
     "description": "Cervical and lumbar traction machines in Bangladesh. Digital units from LHC, AUTOTRAC and Meditech, from BDT 25,000.",
     "intro": [
@@ -131,6 +137,7 @@ export const categories = [
   {
     "slug": "therapy-beds-furniture",
     "name": "Therapy Beds, Tables and Clinic Furniture",
+    "priceRange": "BDT 3,200 to 600,000",
     "title": "Physiotherapy Therapy Bed Price in Bangladesh | Physiocare BD",
     "description": "Electric and manual physiotherapy therapy beds, examination beds, patient beds and clinic furniture in Bangladesh, supplied by Physiocare BD.",
     "intro": [
@@ -162,6 +169,7 @@ export const categories = [
   {
     "slug": "laser-advanced-therapy",
     "name": "Laser and Advanced Therapy Machines",
+    "priceRange": "BDT 45,000 to 600,000",
     "title": "Laser Therapy Machine and Advanced Physiotherapy Equipment | Physiocare BD",
     "description": "High-intensity laser therapy (HILT), TECAR, PMST, rTMS and cold compression machines in Bangladesh for advanced clinics, from Physiocare BD.",
     "intro": [
@@ -185,6 +193,7 @@ export const categories = [
   {
     "slug": "exercise-rehabilitation-equipment",
     "name": "Exercise and Rehabilitation Equipment",
+    "priceRange": "BDT 200 to 55,000",
     "title": "Exercise and Rehabilitation Equipment Price in Bangladesh | Physiocare BD",
     "description": "Exercise bikes, dumbbells, therapy balls, resistance bands, CPM machines and robotic rehab gloves in Bangladesh, supplied by Physiocare BD.",
     "intro": [
@@ -223,6 +232,7 @@ export const categories = [
   {
     "slug": "anatomy-models",
     "name": "Anatomy Models",
+    "priceRange": "BDT 700 to 7,000",
     "title": "Anatomy Models Price in Bangladesh | Physiocare BD",
     "description": "Anatomy models in Bangladesh: spine, joint, skeleton, organ and dental models for patient education and teaching, priced from BDT 700 to 7,000.",
     "intro": [
@@ -280,6 +290,7 @@ export const categories = [
   {
     "slug": "massage-guns-massagers",
     "name": "Massage Guns and Massagers",
+    "priceRange": "BDT 200 to 7,000",
     "title": "Massage Gun Price in Bangladesh | Physiocare BD",
     "description": "Massage guns and massagers in Bangladesh: mini, athlete and deep tissue percussion guns plus handheld massagers, from BDT 1,050 at Physiocare BD.",
     "intro": [
@@ -301,6 +312,7 @@ export const categories = [
   {
     "slug": "clinic-essentials",
     "name": "Clinic Essentials and Accessories",
+    "priceRange": "BDT 80 to 8,000",
     "title": "Clinic Essentials and Medical Accessories in Bangladesh | Physiocare BD",
     "description": "Clinic essentials in Bangladesh: BP monitors, pulse oximeters, ECG, wheelchair, oxygen regulator, nebulizer masks and acupuncture supplies from Physiocare BD.",
     "intro": [

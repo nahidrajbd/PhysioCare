@@ -27,8 +27,8 @@ const CategoryPage = () => {
         <div className="products-page">
             <div className="page-header">
                 <div className="container">
-                    <h1>{category.name} in Bangladesh</h1>
-                    <p>{items.length} products supplied by Physiocare BD</p>
+                    <h1>{category.name} Price in Bangladesh</h1>
+                    <p>{items.length} products, {category.priceRange}, supplied by Physiocare BD, Dhaka</p>
                 </div>
             </div>
 
@@ -53,6 +53,23 @@ const CategoryPage = () => {
                         ))}
                     </div>
 
+                    <div className="price-list">
+                        <h2>{category.name} Price List in Bangladesh</h2>
+                        <table className="price-table">
+                            <thead>
+                                <tr><th>Product</th><th>Price in Bangladesh</th></tr>
+                            </thead>
+                            <tbody>
+                                {items.map((product) => (
+                                    <tr key={product.id}>
+                                        <td><Link to={productLinks.get(product.id)?.path || "/products"}>{product.name}</Link></td>
+                                        <td>{product.price ? `${product.priceFrom ? "From " : ""}BDT ${product.price.toLocaleString("en-US")}` : "Price on request"}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
                     <div className="catalog-note">
                         <p>Buying for a clinic, hospital or in bulk?</p>
                         <p className="sub-note">Call us on +8801818758882 or message on WhatsApp for a special business price.</p>
@@ -63,7 +80,7 @@ const CategoryPage = () => {
                         <ul>
                             {others.map((other) => (
                                 <li key={other.slug}>
-                                    <Link to={`/products/${other.slug}`}>{other.name}</Link>
+                                    <Link to={`/products/${other.slug}`}>{other.name} Price in Bangladesh</Link>
                                 </li>
                             ))}
                             <li><Link to="/products">View all {products.length} products</Link></li>
@@ -127,6 +144,13 @@ const CategoryPage = () => {
           font-weight: 400;
           margin-top: 0.5rem;
         }
+        .price-list { max-width: 900px; margin: 0 auto 3rem; overflow-x: auto; }
+        .price-list h2 { color: var(--text-dark); margin-bottom: 1.25rem; text-align: center; }
+        .price-table { width: 100%; border-collapse: collapse; border: 1px solid #e2e8f0; }
+        .price-table th, .price-table td { text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid #e2e8f0; font-size: 0.98rem; }
+        .price-table th { background: var(--bg-light); color: var(--text-dark); }
+        .price-table td { color: var(--text-light); }
+        .price-table a { color: var(--primary-dark); font-weight: 600; }
         .other-categories h2 {
           color: var(--text-dark);
           margin-bottom: 1rem;

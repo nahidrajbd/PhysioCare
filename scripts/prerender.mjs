@@ -41,7 +41,7 @@ const ROUTES = [
     changefreq: "daily",
     priority: "1.0",
     // Homepage meta lives in index.html and is verified, not replaced.
-    title: "Physiocare BD - Physiotherapy Machine & Equipment Price in Bangladesh",
+    title: "Physiotherapy Machine Price in Bangladesh | Physiocare BD",
   },
   {
     path: "/about",
@@ -57,9 +57,9 @@ const ROUTES = [
     crumb: "Products",
     changefreq: "weekly",
     priority: "0.9",
-    title: "Physiotherapy Machines & Equipment in Bangladesh | Physiocare BD",
+    title: "Physiotherapy Machines Price in Bangladesh | Physiocare BD",
     description:
-      "Browse TENS, ultrasound, shockwave, traction, therapy beds and rehabilitation equipment from Physiocare BD, supplied to clinics across Bangladesh.",
+      "Physiotherapy machines price list in Bangladesh: 178 products from Physiocare BD, Dhaka. TENS, ultrasound, shockwave, traction, therapy beds and rehab equipment with prices.",
   },
   {
     path: "/why-choose-us",
