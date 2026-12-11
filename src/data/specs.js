@@ -1,9 +1,8 @@
 // Specification rows per product id, shown as a table on the product
 // page and as additionalProperty in the Product schema. Every value is
 // taken from the product's own description on this website, except
-// product 88 (AUTOTRAC.500), whose rows also use the manufacturer
-// Technomed Electronics' published specifications for that exact model
-// (the website itself names TechnoMed as the brand). Nothing here is
+// product 88 (AUTOTRAC.500), whose rows also use the manufacturer's
+// published specifications for that exact model. Nothing here is
 // estimated or copied from a different model.
 export const specs = {
   2: [["Frequency", "448 kHz"], ["Technology", "Radiofrequency (RF) Tecar therapy"]],
@@ -59,7 +58,7 @@ export const specs = {
   85: [["Output power", "500 W"], ["Manufacturer", "LHC Medical System"], ["Timer", "Digital timer"]],
   86: [["Technology", "Radial pneumatic shockwave"], ["Country of origin", "China"]],
   87: [["Technology", "Low-level laser therapy (LLLT)"], ["Probes", "Dual therapeutic probes (multi-diode)"], ["Display", "Digital display"]],
-  88: [["Brand", "TechnoMed"], ["Traction force", "5 to 50 kg"], ["Treatment time", "0 to 99 minutes"], ["Hold time", "0 to 99 seconds"], ["Rest time", "0 to 99 seconds"], ["Operating voltage", "220V AC, 50 Hz"], ["Max power consumption", "50 W"], ["Weight", "15 kg"], ["Country of origin", "India"]],
+  88: [["Traction force", "5 to 50 kg"], ["Treatment time", "0 to 99 minutes"], ["Hold time", "0 to 99 seconds"], ["Rest time", "0 to 99 seconds"], ["Operating voltage", "220V AC, 50 Hz"], ["Max power consumption", "50 W"], ["Weight", "15 kg"], ["Country of origin", "India"]],
   89: [["Traction force", "5 to 50 kg"], ["Traction type", "Auto traction (lumbar)"], ["Country of origin", "India"]],
   90: [["Console", "Digital console"], ["Safety", "Emergency stop key"], ["Heart rate monitor", "Dual-grip"], ["Country of origin", "China"]],
   91: [["Channels", "6"], ["Display", "Digital LCD"], ["Frequency range", "2 Hz to 150 Hz"], ["Treatment timer", "0 to 99 minutes"], ["Country of origin", "India"]],

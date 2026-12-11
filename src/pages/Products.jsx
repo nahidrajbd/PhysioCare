@@ -792,7 +792,7 @@ export const products = [
         id: 88,
         name: "AUTOTRAC.500 Digital Traction Machine",
         price: 75000,
-        description: "Digital traction machine with pulling power adjustable from 5 to 50 kgs, auto-release engage mechanism, silent motor and patient safety switch. Brand: TechnoMed, Country of Origin: India.",
+        description: "Digital traction machine with pulling power adjustable from 5 to 50 kgs, auto-release engage mechanism, silent motor and patient safety switch. Country of Origin: India.",
         image: imgPdf23
     },
     {
