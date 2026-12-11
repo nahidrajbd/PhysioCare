@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
-import ceoImage from '../assets/Kamruzzaman-Sumon.png';
+import ceoImage from '../assets/kamruzzaman.jpg';
 
 const About = () => {
   const teamMembers = [
-    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder, Physiotherapist (BPT, MPH)", image: null },
+    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder, Physiotherapist (BPT, MPH)", image: ceoImage },
   ];
 
   return (
@@ -60,7 +60,7 @@ const About = () => {
           >
             <div className="ceo-image-wrapper">
               <div className="ceo-image-container">
-                <img src={ceoImage} alt="Md. Kamruzzaman Sumon" />
+                <img src={ceoImage} alt="Md. Kamruzzaman Sumon, founder and CEO of Physiocare BD, physiotherapist" width="500" height="600" />
               </div>
             </div>
             <div className="ceo-content">
@@ -99,9 +99,13 @@ const About = () => {
                 viewport={{ once: true }}
               >
                 <div className="team-image">
-                  <div className="team-placeholder">
-                    <span>{member.name[0]}</span>
-                  </div>
+                  {member.image ? (
+                    <img src={member.image} alt={member.name} className="team-photo" width="500" height="600" loading="lazy" />
+                  ) : (
+                    <div className="team-placeholder">
+                      <span>{member.name[0]}</span>
+                    </div>
+                  )}
                 </div>
                 <div className="team-info">
                   <h3>{member.name}</h3>
@@ -233,6 +237,12 @@ const About = () => {
                     display: flex;
                     align-items: center;
                     justify-content: center;
+                }
+                .team-photo {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: top;
                 }
                 .team-placeholder {
                     width: 100px;
