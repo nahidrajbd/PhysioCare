@@ -4,7 +4,7 @@ import ceoImage from '../assets/Kamruzzaman-Sumon.png';
 
 const About = () => {
   const teamMembers = [
-    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder, Physiotherapist", image: null },
+    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder, Physiotherapist (BPT, MPH)", image: null },
   ];
 
   return (
@@ -22,10 +22,12 @@ const About = () => {
           <div className="about-text-container">
             <p>
               Physiocare BD is led by its founder and CEO, Md. Kamruzzaman Sumon, who is himself a
-              physiotherapist. He is one of the pioneers of medical equipment import in Bangladesh and
-              one of the largest suppliers of medical equipment in the country. He also runs a
-              physiotherapy center, so the machines we sell are the same kind of machines used in
-              daily patient treatment.
+              physiotherapist. He completed his Bachelor of Physiotherapy from Vaishno Devi Institute
+              of Studies in 2012 and his Master of Public Health (MPH) from Varendra University in 2021.
+              He is one of the pioneers of medical equipment import in Bangladesh and
+              one of the largest suppliers of medical equipment in the country. He also runs
+              physiotherapy centers in Dhaka and in Laxmipur, Rajshahi, so the machines we sell are
+              the same kind of machines used in daily patient treatment.
             </p>
             <p>
               Behind Physiocare BD is a strong and knowledgeable team in this field, including
@@ -34,8 +36,11 @@ const About = () => {
               with delivery to all 64 districts of Bangladesh.
             </p>
             <p>
-              Md. Kamruzzaman Sumon is also a director of the chamber of commerce, with a strong
-              reputation in business. We supply hospitals, specialized clinics, physiotherapists and
+              Md. Kamruzzaman Sumon is also a director of the{" "}
+              <a href="https://rajshahichamber.com/directors" target="_blank" rel="noopener noreferrer">
+                Rajshahi Chamber of Commerce and Industry (RCCI)
+              </a>
+              , with a strong reputation in business. We supply hospitals, specialized clinics, physiotherapists and
               individual patients, from TENS machines to advanced ultrasound, shockwave and laser
               therapy units, and we serve with integrity so every device we supply is safe, durable
               and effective.
@@ -68,7 +73,7 @@ const About = () => {
               </p>
               <div className="ceo-signature">
                 <h3>Md. Kamruzzaman Sumon</h3>
-                <p>Founder & CEO, Physiocare BD. Physiotherapist.</p>
+                <p>Founder & CEO, Physiocare BD. Physiotherapist (BPT, MPH).</p>
               </div>
             </div>
           </motion.div>

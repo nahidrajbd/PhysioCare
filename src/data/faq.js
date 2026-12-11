@@ -36,7 +36,7 @@ export const faqs = [
   {
     question: "Who is behind Physiocare BD?",
     answer:
-      "Physiocare BD is led by founder and CEO Md. Kamruzzaman Sumon, a physiotherapist and one of the pioneers of medical equipment import in Bangladesh. He runs a physiotherapy center, is a director of the chamber of commerce, and leads a team of physiotherapists and technicians.",
+      "Physiocare BD is led by founder and CEO Md. Kamruzzaman Sumon, a physiotherapist (Bachelor of Physiotherapy, 2012; MPH, Varendra University, 2021) and one of the pioneers of medical equipment import in Bangladesh. He runs physiotherapy centers in Dhaka and Laxmipur, Rajshahi, is a director of the Rajshahi Chamber of Commerce and Industry (RCCI), and leads a team of physiotherapists and technicians.",
   },
   {
     question: "Who does Physiocare BD supply equipment to?",

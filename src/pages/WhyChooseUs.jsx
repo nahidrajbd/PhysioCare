@@ -25,7 +25,7 @@ const WhyChooseUs = () => {
       id: 5,
       icon: ShieldCheck,
       title: "Led by a Physiotherapist",
-      description: "Our founder and CEO, Md. Kamruzzaman Sumon, is a physiotherapist, one of the pioneers of medical equipment import in Bangladesh and one of the largest medical equipment suppliers in the country. He also runs a physiotherapy center and is a director of the chamber of commerce."
+      description: "Our founder and CEO, Md. Kamruzzaman Sumon, is a physiotherapist, one of the pioneers of medical equipment import in Bangladesh and one of the largest medical equipment suppliers in the country. He holds a Bachelor of Physiotherapy (2012) and an MPH from Varendra University (2021), runs physiotherapy centers in Dhaka and Laxmipur, Rajshahi, and is a director of the Rajshahi Chamber of Commerce and Industry (RCCI)."
     },
     {
       id: 6,
