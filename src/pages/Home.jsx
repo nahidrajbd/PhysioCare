@@ -71,7 +71,7 @@ const Home = () => {
             <p className="hero-subtitle">
               Physiocare BD, Dhaka supplies 178 physiotherapy machines and rehabilitation
               equipment to hospitals, clinics, physiotherapists and home users, with prices
-              listed for most products, 24-month warranty, installation support and
+              listed for most products, 24-month warranty, installation and training support and
               delivery to all 64 districts of Bangladesh.
             </p>
             <div className="hero-buttons">
@@ -100,7 +100,7 @@ const Home = () => {
           <div className="section-header text-center">
             <h2 className="section-title">Why Physiocare BD?</h2>
             <p className="section-subtitle">
-              Listed prices, 24-month warranty, installation support and delivery to all 64 districts of Bangladesh.
+              Listed prices, 24-month warranty, installation and training support and delivery to all 64 districts of Bangladesh.
             </p>
           </div>
 
@@ -108,7 +108,7 @@ const Home = () => {
             {[
               { icon: ShieldCheck, title: "24-Month Warranty", desc: "Machines come with a 24-month warranty, so clinics can buy with confidence." },
               { icon: Truck, title: "Delivery to 64 Districts", desc: "We deliver physiotherapy equipment to all 64 districts of Bangladesh." },
-              { icon: Users, title: "Installation Support", desc: "Installation support and professional guidance for clinics and home users." },
+              { icon: Users, title: "Installation and Training", desc: "Installation and training for your team, plus professional guidance for clinics and home users." },
             ].map((feature, index) => (
               <motion.div
                 key={index}
@@ -290,7 +290,7 @@ const Home = () => {
       <section className="cta-section">
         <div className="container cta-container">
           <h2>Ready to Upgrade Your Clinic?</h2>
-          <p>Get quality physiotherapy equipment for your clinic or home, with 24-month warranty, installation support and delivery to all 64 districts. Contact us today for a quote.</p>
+          <p>Get quality physiotherapy equipment for your clinic or home, with 24-month warranty, installation and training support and delivery to all 64 districts. Contact us today for a quote.</p>
           <a href="https://wa.me/8801818758882" target="_blank" rel="noopener noreferrer" className="btn btn-white">Contact Sales</a>
         </div>
       </section>

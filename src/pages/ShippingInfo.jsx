@@ -10,7 +10,7 @@ const ShippingInfo = () => {
 
                     <p>We deliver to all 64 districts of Bangladesh. Delivery time and shipping cost may vary based on location and product type.</p>
 
-                    <p>Machines come with installation support and a 24-month warranty.</p>
+                    <p>Machines come with installation and training support and a 24-month warranty.</p>
 
                     <p>We aim to deliver products safely and on time.</p>
                 </div>

@@ -18,8 +18,8 @@ const WhyChooseUs = () => {
     {
       id: 3,
       icon: Phone,
-      title: "Installation and After-Sales Support",
-      description: "Our dedicated support team is here to assist you with installation, usage guides, and after-sales service under the 24-month warranty. We are only a phone call away."
+      title: "Installation, Training and After-Sales Support",
+      description: "Our dedicated support team is here to assist you with installation, training, usage guides, and after-sales service under the 24-month warranty. We are only a phone call away."
     },
     {
       id: 4,

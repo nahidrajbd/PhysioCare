@@ -72,7 +72,7 @@ const CategoryPage = () => {
 
                     <div className="catalog-note">
                         <p>Buying for a clinic, hospital or in bulk?</p>
-                        <p className="sub-note">Call us on +8801818758882 or message on WhatsApp for a special business price. 24-month warranty, installation support and delivery to all 64 districts of Bangladesh.</p>
+                        <p className="sub-note">Call us on +8801818758882 or message on WhatsApp for a special business price. 24-month warranty, installation and training support and delivery to all 64 districts of Bangladesh.</p>
                     </div>
 
                     <div className="other-categories">

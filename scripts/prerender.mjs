@@ -68,7 +68,7 @@ const ROUTES = [
     priority: "0.7",
     title: "Why Choose Physiocare BD | Physiotherapy Equipment Supplier",
     description:
-      "24-month warranty, installation support and delivery to all 64 districts. Why hospitals and clinics in Bangladesh choose Physiocare BD for physiotherapy equipment.",
+      "24-month warranty, installation and training support and delivery to all 64 districts. Why hospitals and clinics in Bangladesh choose Physiocare BD for physiotherapy equipment.",
   },
   {
     path: "/contact",
