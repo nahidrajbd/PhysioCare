@@ -121,7 +121,9 @@ const ProductPage = () => {
                                 <p>
                                     This website does not take online orders. To order, contact us by
                                     phone, WhatsApp or email, and shipping details will be shared with
-                                    you after order confirmation. Delivery time and shipping cost vary
+                                    you after order confirmation. We deliver to all 64 districts of
+                                    Bangladesh, with installation support and a 24-month warranty on
+                                    machines. Delivery time and shipping cost vary
                                     by location and product type. See our{" "}
                                     <Link to="/shipping-info">shipping information</Link> and{" "}
                                     <Link to="/return-policy">return policy</Link> pages for details.

@@ -21,12 +21,17 @@ export const faqs = [
   {
     question: "Do you deliver physiotherapy equipment outside Dhaka?",
     answer:
-      "Yes. We supply hospitals, clinics and individual patients across Bangladesh. Delivery time and shipping cost may vary based on your location and the product type.",
+      "Yes. We deliver to all 64 districts of Bangladesh. Delivery time and shipping cost may vary based on your location and the product type.",
   },
   {
     question: "How do I get the price of a product?",
     answer:
       "Prices are shown with most products on the Products page. For any product marked price on request, tap Inquire Now or message us on WhatsApp with the product name and our sales team will confirm the current price and availability.",
+  },
+  {
+    question: "Do physiotherapy machines come with warranty and installation?",
+    answer:
+      "Yes. Machines from Physiocare BD come with a 24-month warranty and installation support. Message us on WhatsApp at +8801818758882 with the product name and our sales team will confirm the details for that model.",
   },
   {
     question: "Who does Physiocare BD supply equipment to?",
@@ -72,6 +77,6 @@ export const productFaqs = [
   {
     question: "Do you deliver physiotherapy equipment outside Dhaka?",
     answer:
-      "Yes, we supply and deliver across Bangladesh. This website does not take online orders, so orders are confirmed by phone, email or WhatsApp first, and delivery time and cost depend on your location and the product.",
+      "Yes, we deliver to all 64 districts of Bangladesh, with installation support and a 24-month warranty on machines. This website does not take online orders, so orders are confirmed by phone, email or WhatsApp first, and delivery time and cost depend on your location and the product.",
   },
 ];

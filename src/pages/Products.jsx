@@ -1423,7 +1423,7 @@ const Products = () => {
             <div className="page-header">
                 <div className="container">
                     <h1>Physiotherapy Machines Price in Bangladesh</h1>
-                    <p>178 machines and equipment with listed prices, supplied from Dhaka across Bangladesh</p>
+                    <p>178 machines and equipment with listed prices, 24-month warranty, installation support and delivery to all 64 districts</p>
                 </div>
             </div>
 
@@ -1483,7 +1483,7 @@ const Products = () => {
                         <p className="price-note">
                             Ranges are the lowest and highest listed prices in each category, including
                             accessories and furniture. A few products are priced on request. Message us on
-                            WhatsApp at +8801818758882 to confirm the current price and availability.
+                            WhatsApp at +8801818758882 to confirm the current price and availability. Machines come with a 24-month warranty and installation support, and we deliver to all 64 districts of Bangladesh.
                         </p>
                     </div>
                     <div className="products-grid">

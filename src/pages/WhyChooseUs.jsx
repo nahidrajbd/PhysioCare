@@ -6,20 +6,20 @@ const WhyChooseUs = () => {
     {
       id: 1,
       icon: ShieldCheck,
-      title: "Quality Tested Equipment",
-      description: "We never compromise on quality. Every product is checked before it reaches you, so you can order with confidence."
+      title: "24-Month Warranty",
+      description: "Machines come with a 24-month warranty. Every product is checked before it reaches you, so you can order with confidence."
     },
     {
       id: 2,
       icon: Truck,
       title: "Trusted Supplier in Bangladesh",
-      description: "We supply hospitals, clinics and individual patients across Bangladesh, with timely delivery and a team you can reach easily."
+      description: "We supply hospitals, clinics and individual patients with delivery to all 64 districts of Bangladesh, and a team you can reach easily."
     },
     {
       id: 3,
       icon: Phone,
-      title: "Professional Customer Support",
-      description: "Our dedicated support team is here to assist you with installation, usage guides, and after-sales service. We are only a phone call away."
+      title: "Installation and After-Sales Support",
+      description: "Our dedicated support team is here to assist you with installation, usage guides, and after-sales service under the 24-month warranty. We are only a phone call away."
     },
     {
       id: 4,
