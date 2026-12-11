@@ -1763,14 +1763,14 @@ export const products = [
         id: 204,
         name: "Acupuncture Points 3D Model",
         price: 5900,
-        description: "Acupuncture Points 3D Model is an educational anatomy model for teaching and training in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Acupuncture Points 3D Model is a three dimensional human figure showing acupuncture points and meridians from all sides of the body. It is used for teaching and clinical reference in acupuncture training and practice. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew204
     },
     {
         id: 205,
         name: "Male Acupuncture Model",
         price: 6500,
-        description: "Male Acupuncture Model is an educational anatomy model for teaching and training in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Male Acupuncture Model is a male human body figure with marked acupuncture points and meridian lines on a stand. It is used in acupuncture schools and clinics to teach point location and meridian theory, and as a quick reference during treatment. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew205
     },
     {
@@ -1924,7 +1924,7 @@ export const products = [
         id: 227,
         name: "Jumper tens therapy device (JPD-ES210)",
         price: 4000,
-        description: "Jumper tens therapy device (JPD-ES210) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Jumper TENS Therapy Device JPD-ES210 is a 3 in 1 electrotherapy device with TENS for pain relief, EMS for muscle conditioning and massage mode for relaxation. It has 41 programs, 15 intensity levels and 2 independent channels, so two body areas can be treated at the same time. The large display and body part selection make it easy to use at home. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew227
     },
     {
@@ -1952,7 +1952,7 @@ export const products = [
         id: 231,
         name: "Paraffin wax/ Paraffin Wax For Pain Management",
         price: 1200,
-        description: "Paraffin wax/ Paraffin Wax For Pain Management is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Paraffin Wax for Pain Management is refill wax for paraffin wax therapy. Melted in a wax warmer, the warm wax coats hands or feet to ease joint pain and stiffness and soften dry skin. The hand or foot is dipped to build wax layers, then wrapped to hold the heat. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew231
     },
     {
@@ -1994,7 +1994,7 @@ export const products = [
         id: 237,
         name: "Vaginal Probe for Incontinence Stimulator / TENS / EMS",
         price: 3000,
-        description: "Vaginal Probe for Incontinence Stimulator / TENS / EMS is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Vaginal Probe for Incontinence Stimulator is an internal probe electrode that connects to a TENS or EMS incontinence stimulator. It delivers gentle pulses to pelvic floor muscles to help strengthen them and support bladder control training. This is an accessory and needs a stimulator unit to work. Washable and for single user use with water based gel. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew237
     },
     {
@@ -2036,7 +2036,7 @@ export const products = [
         id: 243,
         name: "Leg Traction Brace",
         price: 1200,
-        description: "Leg Traction Brace is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Leg Traction Brace is a skin traction kit for the leg. The padded strap liner wraps the leg and connects to a traction cord and weight, applying a gentle pulling force to align the leg and reduce pain and spasm after injury, under professional guidance. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew243
     },
     {
@@ -2057,14 +2057,14 @@ export const products = [
         id: 246,
         name: "Cervical Neck Traction Device",
         price: 4500,
-        description: "Cervical Neck Traction Device is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Cervical Neck Traction Device is an inflatable neck traction collar. A hand pump fills the air chambers to gently stretch the neck and relieve neck pain, stiffness and pressure. It is soft, foldable and portable for home use under professional guidance. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew246
     },
     {
         id: 247,
         name: "Electric Infrared Heating Knee Brace",
         price: 5500,
-        description: "Electric Infrared Heating Knee Brace is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Electric Infrared Heating Knee Brace wraps around the knee and gives electric heat therapy for knee pain, stiffness and arthritis comfort at home. The strap design holds it securely on the knee while you rest. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew247
     },
     {
@@ -2085,21 +2085,21 @@ export const products = [
         id: 250,
         name: "Shoulder Brace for Rotator Cuff",
         price: 6000,
-        description: "Shoulder Brace for Rotator Cuff is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shoulder Brace for Rotator Cuff is an adjustable compression shoulder support with wide straps across the chest and arm. It gives compression, warmth and stability to the shoulder joint during daily activity, recovery and sport. The brace fits left or right shoulder and adjusts easily with hook and loop straps. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew250
     },
     {
         id: 251,
         name: "Shoulder Brace for Tendonitis",
         price: 6000,
-        description: "Shoulder Brace for Tendonitis is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shoulder Brace for Tendonitis is an adjustable compression shoulder support with wide straps across the chest and arm. It gives compression, warmth and stability to the shoulder joint during daily activity, recovery and sport. The brace fits left or right shoulder and adjusts easily with hook and loop straps. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew251
     },
     {
         id: 252,
         name: "Shoulder Brace Bursitis",
         price: 6000,
-        description: "Shoulder Brace Bursitis is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shoulder Brace for Bursitis is an adjustable compression shoulder support with wide straps across the chest and arm. It gives compression, warmth and stability to the shoulder joint during daily activity, recovery and sport. The brace fits left or right shoulder and adjusts easily with hook and loop straps. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew252
     },
     {
@@ -2120,7 +2120,7 @@ export const products = [
         id: 255,
         name: "Compression shoulder brace sports",
         price: 6000,
-        description: "Compression shoulder brace sports is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Shoulder Brace for Sports is an adjustable compression shoulder support with wide straps across the chest and arm. It gives compression, warmth and stability to the shoulder joint during daily activity, recovery and sport. The brace fits left or right shoulder and adjusts easily with hook and loop straps. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew255
     },
     {
@@ -2239,7 +2239,7 @@ export const products = [
         id: 272,
         name: "Vibrating Body Massager with LED Lighting",
         price: 1200,
-        description: "Vibrating Body Massager with LED Lighting is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Vibrating Body Massager with LED Lighting is a dolphin shaped handheld massage hammer. It vibrates and taps muscles to relax stiffness and soreness in the back, waist and legs, with a long handle to reach the back and LED light feature. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew272
     },
     {
@@ -2253,14 +2253,14 @@ export const products = [
         id: 274,
         name: "Handheld Body Massager",
         price: 2200,
-        description: "Handheld Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Handheld Body Massager is an electric vibration massager with a long handle to reach the back, shoulder, waist and legs. It helps relax tired muscles and stiffness at home, with interchangeable massage heads. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew274
     },
     {
         id: 275,
         name: "Dolphin Infrared Body Massager",
         price: 1200,
-        description: "Dolphin Infrared Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Dolphin Infrared Body Massager is a dolphin shaped handheld massage hammer with infrared light function and interchangeable massage heads. It vibrates and taps muscles for relaxation and pain relief on the back, waist, legs and feet, with a long handle for easy reach. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew275
     },
     {
@@ -2295,14 +2295,14 @@ export const products = [
         id: 280,
         name: "Portable Cervical Traction",
         price: 3200,
-        description: "Portable Cervical Traction is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Portable Cervical Traction is a sleeping cervical traction kit with head halter, frame, pulley and weight bag. Lying down, the weight gently stretches the neck to relieve neck pain, stiffness and pressure. Use under professional guidance. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew280
     },
     {
         id: 281,
         name: "Tynor G-26 Cervical Traction Device",
         price: 3800,
-        description: "Tynor G-26 Cervical Traction Device is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor G-26 Cervical Traction Device is a sitting cervical traction kit. A head halter with pulley and weight gently pulls the neck upward while the patient sits, to relieve neck pain and pressure. It is used at home and in clinics under professional guidance. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew281
     },
     {
@@ -2344,7 +2344,7 @@ export const products = [
         id: 287,
         name: "Tynor Pelvic Traction Kit with Weight Bag",
         price: 3600,
-        description: "Tynor Pelvic Traction Kit with Weight Bag is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Pelvic Traction Kit with Weight Bag applies a gentle pulling force to the lower spine for lower back pain. The kit includes a traction belt, pulley and a weight bag that can be filled to adjust the force. It is used lying down at home or in clinic under professional guidance. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew287
     },
     {
@@ -2372,14 +2372,14 @@ export const products = [
         id: 291,
         name: "Yoga | Gym Ball Spike | Yoga ball spike at lowest",
         price: 1500,
-        description: "Yoga | Gym Ball Spike | Yoga ball spike at lowest is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Yoga Gym Ball Spike is a large spiky exercise ball for yoga, balance and core training. The soft spikes give a gentle massage feeling during exercise and stretching. A hand pump is included for inflation. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew291
     },
     {
         id: 292,
         name: "Goniometer Set \u2013 6 Pcs Plastic Ruler with Lather Case",
         price: 4500,
-        description: "Goniometer Set \u2013 6 Pcs Plastic Ruler with Lather Case is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Goniometer Set is a 6 piece plastic ruler set in a leather case for measuring joint range of motion and body angles. Physiotherapists use it in assessment and rehabilitation to check joint movement progress. The set includes rulers with 360 degree and 180 degree scales for large and small joints. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew292
     },
     {
@@ -2400,14 +2400,14 @@ export const products = [
         id: 295,
         name: "Body Sport Medicine Ball BD",
         price: 2000,
-        description: "Body Sport Medicine Ball BD is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Body Sport Medicine Ball is a solid rubber weighted exercise ball for strength, power and core training, and for rehabilitation exercise. It is used for throws, rotational movements and controlled lifting, with a textured grip surface and low bounce. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew295
     },
     {
         id: 296,
         name: "Physical Therapy Balance Disc",
         price: 2000,
-        description: "Physical Therapy Balance Disc is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Physical Therapy Balance Disc is an inflatable stability cushion that creates an unstable surface for balance, coordination and core training. It can be used standing, seated, or under hands and knees in physiotherapy and home exercise. Firmness adjusts by air inflation. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew296
     },
     {
@@ -2456,14 +2456,14 @@ export const products = [
         id: 303,
         name: "3-in-1 Electronic Acupuncture Pen (3 Heads)",
         price: 1500,
-        description: "3-in-1 Electronic Acupuncture Pen (3 Heads) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "3-in-1 Electronic Acupuncture Pen sends mild electrical pulses to acupuncture points on the skin without needles. It comes with 3 interchangeable heads for different body areas and adjustable intensity, for pain relief and muscle relaxation at home. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew303
     },
     {
         id: 304,
         name: "Tens Socks for Peripheral Neuropathy",
         price: 3000,
-        description: "Tens Socks for Peripheral Neuropathy is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "TENS Socks for Peripheral Neuropathy are conductive socks that connect to a TENS or EMS unit and deliver mild pulses to the feet without sticky pads. They are used to help manage foot pain and support circulation comfort. Reusable and washable. This is an accessory and needs a TENS or EMS unit to work. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew304
     },
     {
@@ -2512,7 +2512,7 @@ export const products = [
         id: 311,
         name: "Medical Diagnostic Reflex Hammer Kit (5 pcs in a set)",
         price: 2500,
-        description: "Medical Diagnostic Reflex Hammer Kit (5 pcs in a set) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Medical Diagnostic Reflex Hammer Kit is a 5 piece neurological examination set for doctors, nurses and medical students. It is used to test tendon reflexes and nerve responses. The set comes in a storage case with stainless steel instruments. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew311
     },
     {
@@ -2554,7 +2554,7 @@ export const products = [
         id: 317,
         name: "Kegel Exercise Kit",
         price: 3500,
-        description: "Kegel Exercise Kit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Kegel Exercise Kit is a pelvic floor trainer that helps women exercise and strengthen pelvic floor and hip muscles by squeezing the device between the thighs. Regular training supports bladder control and recovery after childbirth. It is compact and simple to use at home. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew317
     },
     {
@@ -2575,7 +2575,7 @@ export const products = [
         id: 320,
         name: "Corner Chair Child",
         price: 4000,
-        description: "Corner Chair Child is a therapy furniture for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Corner Chair for Child is a padded floor chair with back and side support in a corner shape. It helps a child with weak trunk control sit upright safely during therapy, play and feeding. The wide base keeps the chair stable on the floor. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew320
     },
     {
@@ -2589,7 +2589,7 @@ export const products = [
         id: 322,
         name: "Tynor Oac Lumbo \u2013 Tynor (OAC) Lumbo Sacral Support L02",
         price: 1150,
-        description: "Tynor Oac Lumbo \u2013 Tynor (OAC) Lumbo Sacral Support L02 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor OAC Lumbo Sacral Support L02 is a lumbosacral belt that supports the lower back and helps posture in back pain. The wide elastic belt with double pull straps gives firm compression and can be worn discreetly under clothing during daily work. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew322
     },
     {
@@ -2680,7 +2680,7 @@ export const products = [
         id: 335,
         name: "Tynor Knee support",
         price: 1880,
-        description: "Tynor Knee support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Knee Support is a hinged knee brace with an open patella design and adjustable straps. It gives compression, warmth and side stability for weak, painful or mildly unstable knees during daily activity and recovery. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew335
     },
     {
@@ -2729,7 +2729,7 @@ export const products = [
         id: 342,
         name: "Mini Massager",
         price: 1100,
-        description: "Mini Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Mini Massager is a compact rechargeable massage gun for relaxing tired muscles at home, office or travel. It gives rapid percussion pulses with interchangeable heads for different body areas, in a small portable body. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew342
     },
     {
@@ -2743,7 +2743,7 @@ export const products = [
         id: 344,
         name: "MINI TENS+MS COMBO",
         price: 4500,
-        description: "MINI TENS+MS COMBO is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Mini TENS+MS Combo is a compact desktop electrotherapy unit with two therapies: TENS for pain relief and MS muscle stimulation to make muscles contract for training and rehabilitation. It has simple control knobs and electrode outputs for clinic and home use. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew344
     },
     {
@@ -2757,7 +2757,7 @@ export const products = [
         id: 346,
         name: "Mini Muscle Stimulator MS/EST",
         price: 4000,
-        description: "Mini Muscle Stimulator MS/EST is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Mini Muscle Stimulator MS/EST is a compact desktop electrical stimulator. It sends mild pulses through electrode pads to make muscles contract, for muscle training, rehabilitation and pain relief. Controls adjust the stimulation for each patient. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew346
     },
     {
@@ -2778,7 +2778,7 @@ export const products = [
         id: 349,
         name: "Portable TENS",
         price: 3500,
-        description: "Portable TENS is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Portable TENS is a compact TENS unit in a carry bag for drug free pain relief at home and in clinics. Mild electrical pulses through skin pads help reduce back, neck, joint and muscle pain. Intensity can be adjusted with simple control knobs. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew349
     }
 ];
