@@ -2561,7 +2561,7 @@ export const products = [
         id: 318,
         name: "Tynor Silicone Gel Heel Cushion",
         price: 1200,
-        description: "Tynor Silicone Gel Heel Cushion is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Silicone Gel Heel Cushion is a pair of soft silicone heel pads that cushion the heel inside your shoes and spread pressure while walking or standing. The gel has a softer central spot under the heel, an anatomical shape and a grid pattern that absorbs shock. The slim profile fits most shoes. Sizes S to XL by shoe size. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew318
     },
     {
@@ -2596,49 +2596,49 @@ export const products = [
         id: 323,
         name: "Tynor Cool Pack H11",
         price: 580,
-        description: "Tynor Cool Pack H11 is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Cool Pack H11 is a reusable cold therapy pack for pain and swelling after injury, sprain or strain. The gel filling stays flexible even when frozen, inside a leak-proof pouch. It comes with a fabric cover and elastic strap, so you can fix it on the painful area hands-free without direct ice contact on skin. Sizes Regular and Large. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew323
     },
     {
         id: 324,
         name: "Tynor Cervical Pillow Regular B08",
         price: 1750,
-        description: "Tynor Cervical Pillow Regular B08 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Cervical Pillow Regular B08 is a contoured sleeping pillow that supports the head and neck in their natural curve, helping you sleep with better neck posture. It is made of high-density PU foam with a removable, washable breathable cover, and suits people with neck stiffness or strain. Universal size. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew324
     },
     {
         id: 325,
         name: "Tynor Back Rest Full I46",
         price: 2150,
-        description: "Tynor Back Rest Full I46 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Back Rest Full I46 is a full back support cushion for chairs and car seats. Its contoured high-density PU foam supports the whole back and helps maintain a better sitting posture during long hours at a desk or while driving. An adjustable elastic strap with buckle fixes it to the seat, and the plush cover is removable and washable. Universal size. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew325
     },
     {
         id: 326,
         name: "Tynor Anklet Comfeel D25",
         price: null,
-        description: "Tynor Anklet Comfeel D25 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Anklet Comfeel D25 is a pair of mild compression anklets for weak or mildly painful ankles, for everyday wear and sport. The airy nylon and spandex knit is breathable and stretchable, with a soft heel area, and fits easily inside shoes. Sizes S to XXL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew326
     },
     {
         id: 327,
         name: "TYNOR Ankle Support (Neoprene)",
         price: 1099,
-        description: "TYNOR Ankle Support (Neoprene) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Ankle Support (Neoprene) J12 gives support, compression and controlled immobilization for a weak or injured ankle, including sprains, swelling and protection from ankle rollover during sport. The neoprene wrap design has a stabilizing splint, open heel, anti-slip inner surface and hook-and-loop closure, and can be used on either ankle. Universal size. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew327
     },
     {
         id: 328,
         name: "Tynor Cure abdominal support (L size)",
         price: 1050,
-        description: "Tynor Cure abdominal support (L size) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Cure Abdominal Support is a 9 inch abdominal belt that supports the abdomen after surgery or delivery and in abdominal weakness. The breathable elastic has flexible side stiffeners that stop the belt from rolling, with a broad hook-and-loop closure, and it stays discreet under clothing. Sizes S to XXL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew328
     },
     {
         id: 329,
         name: "Tynor Knee Cap Pair(Relieves Pain, Support, Uniform Compression)",
         price: 450,
-        description: "Tynor Knee Cap Pair(Relieves Pain, Support, Uniform Compression) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Knee Cap Pair is a pair of mild compression knee caps that give warmth and support for knee pain and weakness in daily activity. The breathable knit has a soft area over the kneecap and stretches for a comfortable fit. Sizes S to XXXL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew329
     },
     {
@@ -2666,14 +2666,14 @@ export const products = [
         id: 333,
         name: "Tynor Wrist Splint",
         price: 850,
-        description: "Tynor Wrist Splint is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Wrist Splint immobilizes and supports the wrist in sprains, strains, fracture aftercare and wrist pain, and can be used on either hand. It has a malleable aluminium splint that can be shaped to your wrist, a cotton-elastic body, thumb opening and hook-and-loop straps. Sizes S to XL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew333
     },
     {
         id: 334,
         name: "Tynor Knee Immobilizer D-11",
         price: 1920,
-        description: "Tynor Knee Immobilizer D-11 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: India.",
+        description: "Tynor Knee Immobilizer D-11 is a 14 inch rigid knee brace that immobilizes the knee after injury or surgery, holding the leg in slight flexion while it heals. It has anatomical aluminium splints in a 3-layer PU foam body, a wrap design with hook-and-loop straps and a patella strap. Sizes S to XXL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew334
     },
     {
@@ -2687,21 +2687,21 @@ export const products = [
         id: 336,
         name: "Tynor Taylor\u2019s Brace Short",
         price: 3490,
-        description: "Tynor Taylor\u2019s Brace Short is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Taylor's Brace Short is a thoracolumbar back brace that supports the thoracic and pelvic regions and limits spinal bending in back conditions and posture problems. It uses aluminium splints bonded in PU foam with a three-point pressure design, shoulder straps, an abdominal panel and foam padding. Regular and Plus sizes, Short style. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew336
     },
     {
         id: 337,
         name: "Tynor Contoured Support",
         price: 1550,
-        description: "Tynor Contoured Support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Contoured L.S. Support A-07 is a lumbosacral belt for lower back pain and posture support, shaped for a contoured fit around the waist. It has 4 removable aluminium splints, an ethafoam back pad, breathable monofilament elastic and double-pull straps with hook-and-loop closure. Sizes S to XXL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew337
     },
     {
         id: 338,
         name: "Tynor Ortho Heating Pad",
         price: 1870,
-        description: "Tynor Ortho Heating Pad is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Ortho Heating Pad is an electric heat therapy pad for muscle and joint pain and stiffness at home. It has 3 temperature settings, auto shut-off for safety, a detachable cord, water-repellent surface, elastic strap and soft fabric cover. Sizes Standard and XL. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew338
     },
     {

@@ -5,6 +5,19 @@
 // published specifications for that exact model. Nothing here is
 // estimated or copied from a different model.
 export const specs = {
+  318: [["Brand", "Tynor"], ["Material", "Silicone gel"], ["Sizes", "S to XL"], ["Box contents", "1 pair"]],
+  323: [["Brand", "Tynor"], ["Model", "H11"], ["Type", "Reusable cold therapy pack"], ["Sizes", "Regular, Large"], ["Box contents", "1 cool pack"]],
+  324: [["Brand", "Tynor"], ["Model", "B08"], ["Material", "High-density PU foam"], ["Size", "Universal"], ["Box contents", "1 pillow"]],
+  325: [["Brand", "Tynor"], ["Model", "I46"], ["Material", "High-density PU foam"], ["Size", "Universal"], ["Box contents", "1 back rest"]],
+  326: [["Brand", "Tynor"], ["Model", "D25"], ["Material", "Nylon and spandex knit"], ["Sizes", "S to XXL"], ["Box contents", "1 pair"]],
+  327: [["Brand", "Tynor"], ["Model", "J12"], ["Material", "Neoprene"], ["Size", "Universal"], ["Box contents", "1 ankle support"]],
+  328: [["Brand", "Tynor"], ["Width", "9 inch (23 cm)"], ["Sizes", "S to XXL"], ["Box contents", "1 abdominal support"]],
+  329: [["Brand", "Tynor"], ["Sizes", "S to XXXL"], ["Box contents", "1 pair"]],
+  333: [["Brand", "Tynor"], ["Splint", "Malleable aluminium"], ["Sizes", "S to XL"], ["Box contents", "1 wrist splint"]],
+  334: [["Brand", "Tynor"], ["Model", "D-11"], ["Length", "14 inch (36 cm)"], ["Sizes", "S to XXL"], ["Box contents", "1 knee immobilizer"]],
+  336: [["Brand", "Tynor"], ["Style", "Short"], ["Sizes", "Regular, Plus"], ["Box contents", "1 back brace"]],
+  337: [["Brand", "Tynor"], ["Model", "A-07"], ["Splints", "4 removable aluminium splints"], ["Sizes", "S to XXL"], ["Box contents", "1 belt"]],
+  338: [["Brand", "Tynor"], ["Temperature settings", "3"], ["Safety", "Auto shut-off"], ["Sizes", "Standard, XL"], ["Box contents", "1 heating pad"]],
   2: [["Frequency", "448 kHz"], ["Technology", "Radiofrequency (RF) Tecar therapy"]],
   3: [["Channels", "4"]],
   4: [["Sections", "Multi-section"], ["Adjustment", "Motorised height and tilt"]],
