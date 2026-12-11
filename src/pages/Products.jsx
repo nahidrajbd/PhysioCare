@@ -1588,77 +1588,77 @@ export const products = [
         id: 179,
         name: "XFT-2003D+ sEMG Biofeedback FES System",
         price: null,
-        description: "XFT-2003D+ sEMG Biofeedback FES System is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2003D+ sEMG Biofeedback FES System is an EMG biofeedback functional electrical stimulation system for motor rehabilitation after stroke or peripheral nerve injury. It reads weak voluntary muscle signals and gives stimulation in time with the patient's own effort. It has dual channels, five training modes including mirror stimulation and game training, and shows EMG values for progress tracking. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew179
     },
     {
         id: 180,
         name: "XFT-2003J EMG Biofeedback FES Machine",
         price: null,
-        description: "XFT-2003J EMG Biofeedback FES Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2003J is a swallowing biofeedback stimulator for swallowing rehabilitation. It detects muscle signals and gives electrical stimulation to help swallowing muscle exercise, with app based game feedback training. It is portable and rechargeable, with hydrogel electrodes. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew180
     },
     {
         id: 181,
         name: "XFT-2003K sEMG Biofeedback FES",
         price: null,
-        description: "XFT-2003K sEMG Biofeedback FES is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2003K sEMG Biofeedback FES is a clinic biofeedback electrical stimulator for limb muscle rehabilitation after stroke. Suction electrode cups read EMG signals and trigger stimulation to assist voluntary movement. It has dual channels and five modes including mirror stimulation, with EMG values shown for progress tracking. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew181
     },
     {
         id: 182,
         name: "XFT-2002 Pelvic Muscle Exerciser",
         price: null,
-        description: "XFT-2002 Pelvic Muscle Exerciser is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2002 Pelvic Muscle Exerciser is a pelvic floor rehabilitation system for women. Low frequency electrical pulses with biofeedback guide Kegel exercise for better bladder control and incontinence support. The display guides exercise, with automatic pressure detection and 12 treatment modes. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew182
     },
     {
         id: 183,
         name: "XFT-0010CK Pelvic Muscle Trainer",
         price: null,
-        description: "XFT-0010CK Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-0010CK Pelvic Muscle Trainer is a home pelvic floor trainer. An air filled internal probe measures contraction pressure and guides Kegel exercise with voice prompts and display feedback, for bladder control and postpartum recovery support. Battery powered and simple to use. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew183
     },
     {
         id: 184,
         name: "XFT-0010EA Pelvic Muscle Trainer",
         price: null,
-        description: "XFT-0010EA Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-0010EA Pelvic Muscle Trainer is a wireless pelvic muscle trainer for women. Gentle pulsed electrical stimulation makes pelvic floor muscles contract for Kegel exercise, bladder control and incontinence support at home. The wireless probe stores inside the main unit, with mobile app control and rechargeable power. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew184
     },
     {
         id: 185,
         name: "XFT-2003EA H2 Hand Rehab System",
         price: null,
-        description: "XFT-2003EA H2 Hand Rehab System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2003EA H2 Hand Rehab System is a wearable hand rehabilitation system for upper limb weakness after stroke. It reads forearm EMG signals and gives stimulation matched to the patient's own effort. Integrated stainless steel electrodes in the wristband need no pads, with app control, OLED display and magnetic charging. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew185
     },
     {
         id: 186,
         name: "XFT-2005A Robotic Hand Gloves with EMG Biofeedback",
         price: null,
-        description: "XFT-2005A Robotic Hand Gloves with EMG Biofeedback is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "XFT-2005A Robotic Hand Gloves with EMG Biofeedback is a soft pneumatic robotic glove for hand rehabilitation after stroke or hand disability. An EMG wristband reads muscle signals and triggers the glove to assist finger bending and straightening. It has six training modes including single finger and mirror training. One glove per set, left or right. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew186
     },
     {
         id: 187,
         name: "XFT-2003E H1 Hand Rehab System",
         price: null,
-        description: "XFT-2003E H1 Hand Rehab System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2003E H1 Hand Rehab System is a wrist worn hand stimulator with surface EMG biofeedback and electrical stimulation for wrist and finger extension training after stroke. Built in stainless steel electrodes need no pads, with app control and EMG readings for progress tracking. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew187
     },
     {
         id: 188,
         name: "XFT-2001F G5 Foot Drop System for Children",
         price: null,
-        description: "XFT-2001F G5 Foot Drop System for Children is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "XFT-2001F G5 Foot Drop System is a fifth generation foot drop stimulator with an adjustable cuff suitable for children and adults. It tracks leg swing while walking and times electrical stimulation so the foot lifts at the right moment, for steadier and safer walking. Works on left or right leg. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew188
     },
     {
         id: 189,
         name: "XFT-2001E G4 Foot Drop System",
         price: null,
-        description: "XFT-2001E G4 Foot Drop System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "XFT-2001E G4 Foot Drop System is a wearable foot drop stimulator for foot drop after stroke and nerve injury. Walking mode assists foot lift during walking, and training mode exercises the muscle while sitting. It has a motion sensor with no heel switch, stainless steel electrodes, OLED display and magnetic charging. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew189
     },
     {
@@ -1672,7 +1672,7 @@ export const products = [
         id: 191,
         name: "MiracleQ Electro-Magnetic Therapy Machine (PEMF)",
         price: null,
-        description: "MiracleQ Electro-Magnetic Therapy Machine (PEMF) is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: South Korea.",
+        description: "MiracleQ Electro-Magnetic Therapy Machine is a professional pulsed electromagnetic field therapy unit. A coil applicator applies a strong pulsed magnetic field to the body to relieve musculoskeletal pain and help restore motor function. It has auto programs, a mobile trolley body and water cooling for clinic use. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew191
     },
     {
@@ -1700,7 +1700,7 @@ export const products = [
         id: 195,
         name: "Ozone Therapy Machine MOA0.6-AD",
         price: null,
-        description: "Ozone Therapy Machine MOA0.6-AD is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Ozone Therapy Machine MOA0.6-AD is a medical ozone generator that makes ozone gas from oxygen for ozone therapy applications by trained practitioners, with a built in destructor to break down leftover ozone. The compact desktop unit has adjustable controls for clinic use. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew195
     },
     {
@@ -1714,7 +1714,7 @@ export const products = [
         id: 197,
         name: "Ultra Shortwave Diathermy Therapy Machine XY-WGCDB-I (With Trolley)",
         price: null,
-        description: "Ultra Shortwave Diathermy Therapy Machine XY-WGCDB-I (With Trolley) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Ultra Shortwave Diathermy Therapy Machine XY-WGCDB-I with Trolley is an ultrashort wave diathermy unit on a mobile trolley. Capacitor electrodes create a radio frequency field around the treatment area, producing deep heat for pain, inflammation and soft tissue conditions. Touch control with multi level power settings. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew197
     },
     {
@@ -1735,28 +1735,28 @@ export const products = [
         id: 200,
         name: "Konix Ultrasonography Gel 250ml",
         price: 350,
-        description: "Konix Ultrasonography Gel 250ml is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Konix Ultrasonography Gel 250ml is an ultrasound coupling gel for ultrasonography scans and ultrasound therapy. It removes air between the probe and skin for clear images and treatment, and cleans off skin and probe easily. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew200
     },
     {
         id: 201,
         name: "Array Piezo Plus Focused Shockwave Therapy Machine",
         price: null,
-        description: "Array Piezo Plus Focused Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Array Piezo Plus Focused Shockwave Therapy Machine uses a piezoelectric array handpiece for focused shockwave therapy. High energy acoustic pulses concentrate at a deep focal point to treat chronic tendon problems, calcific deposits and soft tissue injuries. Precise energy delivery with no projectile wear parts. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew201
     },
     {
         id: 202,
         name: "Array Piezo Extracorporeal Shockwave Machine (Focus + Radial)",
         price: null,
-        description: "Array Piezo Extracorporeal Shockwave Machine (Focus + Radial) is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Array Piezo Extracorporeal Shockwave Machine gives focused and radial shockwave in one unit. Focused mode reaches deep specific points, and radial mode treats larger shallow areas, for comprehensive musculoskeletal treatment in clinics. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew202
     },
     {
         id: 203,
         name: "SuperStar+ Shockwave Therapy Machine (Linear + Focus)",
         price: null,
-        description: "SuperStar+ Shockwave Therapy Machine (Linear + Focus) is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "SuperStar+ Shockwave Therapy Machine gives linear and focused piezoelectric shockwave in one unit. Linear mode treats larger areas with uniform energy, and focused mode concentrates energy on specific deep points, to relieve musculoskeletal pain non invasively. Three handpiece types set treatment depth, with saveable programs. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew203
     },
     {
@@ -1980,7 +1980,7 @@ export const products = [
         id: 235,
         name: "Ultrasound Gel/ Ultrasonic Gel",
         price: 1050,
-        description: "Ultrasound Gel/ Ultrasonic Gel is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Turkey.",
+        description: "Ultrasound Gel is a water based coupling gel used between the ultrasound head and skin. It removes air gaps so sound waves pass into the body for clear imaging and therapy treatment. Easy to wipe off after use in diagnostic ultrasound and physiotherapy ultrasound. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew235
     },
     {
@@ -2246,7 +2246,7 @@ export const products = [
         id: 273,
         name: "TENS Unit Electrode Lead Wires (Pin Type)",
         price: 500,
-        description: "TENS Unit Electrode Lead Wires (Pin Type) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "TENS Unit Electrode Lead Wires Pin Type are replacement lead wires connecting a TENS or EMS unit to pin type electrode pads. They carry the stimulation pulses to the pads. A useful spare for clinics and home users. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew273
     },
     {
@@ -2281,7 +2281,7 @@ export const products = [
         id: 278,
         name: "9 Volt Rechargeable Battery",
         price: 500,
-        description: "9 Volt Rechargeable Battery is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "9 Volt Rechargeable Battery is a Sony Ni-MH rechargeable battery in standard 9V size, for TENS units, multimeters and other 9V devices. Rechargeable power saves cost compared with single use batteries. Use a compatible charger. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew278
     },
     {
@@ -2309,7 +2309,7 @@ export const products = [
         id: 282,
         name: "Paraffin Wax for Wax Machine",
         price: 450,
-        description: "Paraffin Wax for Wax Machine is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Paraffin Wax for Wax Machine is refill wax blocks melted in a paraffin wax bath for hand and foot heat therapy. Warm wax layers hold heat on joints and skin, helping stiffness, arthritis discomfort and dry skin in physiotherapy and spa care. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew282
     },
     {
@@ -2323,7 +2323,7 @@ export const products = [
         id: 284,
         name: "Ultrasound gel for cavitation machine price in Bangladesh.",
         price: 500,
-        description: "Ultrasound gel for cavitation machine price in Bangladesh. is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Ultrasound Gel for Cavitation Machine is a water based conductive gel used with ultrasonic cavitation and body contouring machines. It lets sound waves pass from the machine head into the skin and reduces friction during treatment. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew284
     },
     {
@@ -2547,7 +2547,7 @@ export const products = [
         id: 316,
         name: "Kegel Vaginal Balls",
         price: 800,
-        description: "Kegel Vaginal Balls is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Kegel Vaginal Balls are weighted silicone balls used to exercise and strengthen pelvic floor muscles, for postpartum recovery and bladder control support. The set has graduated sizes for step by step training, with retrieval cords. Clean with warm water and mild soap. Stop and see a doctor if you feel pain. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew316
     },
     {
@@ -2582,7 +2582,7 @@ export const products = [
         id: 321,
         name: "Spike gym ball / Physio Ball",
         price: 950,
-        description: "Spike gym ball / Physio Ball is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Spike Gym Ball Physio Ball is a large spiky exercise ball for yoga, pilates, balance and rehabilitation exercise. The soft spikes give grip and gentle sensory feedback during training and stretching. A hand pump is included for inflation. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew321
     },
     {
@@ -2645,21 +2645,21 @@ export const products = [
         id: 330,
         name: "Tynor Soft Cervical Collar B-01 (Firm Density)",
         price: 860,
-        description: "Tynor Soft Cervical Collar B-01 (Firm Density) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Soft Cervical Collar B-01 Firm Density is a soft foam neck collar that gives mild support and limits neck movement. It is used for cervical pain, stiffness and post injury support. The cotton cover and ventilation holes keep it comfortable, with hook and loop closure for easy fitting. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew330
     },
     {
         id: 331,
         name: "Pouch Arm \u2013 Buy Pouch Arm Sling Tropical Belt",
         price: 650,
-        description: "Pouch Arm \u2013 Buy Pouch Arm Sling Tropical Belt is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Pouch Arm Sling Tropical is a Tynor pouch style sling that supports the forearm and hand after arm, wrist or shoulder injury, keeping the arm rested against the body. The breathable tropical fabric suits hot weather, with an adjustable shoulder strap. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew331
     },
     {
         id: 332,
         name: "Tynor \u2013 Universal",
         price: 550,
-        description: "Tynor \u2013 Universal is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tynor Universal is a universal wrist and hand support that wraps around the wrist and palm for compression and support. It helps weak or painful wrists during daily work and recovery, and adjusts easily with hook and loop straps. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew332
     },
     {
@@ -2708,7 +2708,7 @@ export const products = [
         id: 339,
         name: "Relax Tone Spin Body Massager",
         price: 950,
-        description: "Relax Tone Spin Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Relax Tone Spin Body Massager is a handheld electric massager with rotating massage heads to relax sore muscles in the back, shoulder, arms and legs at home. Interchangeable heads suit different body areas. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew339
     },
     {
@@ -2722,7 +2722,7 @@ export const products = [
         id: 341,
         name: "Tens Ems Ware \u2013 TENS / EMS Ware",
         price: 250,
-        description: "Tens Ems Ware \u2013 TENS / EMS Ware is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "TENS EMS Lead Wire set connects a TENS or EMS unit to electrode pads, carrying stimulation pulses for pain relief and muscle stimulation. A practical spare or replacement cable for clinic and home electrotherapy units. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew341
     },
     {
