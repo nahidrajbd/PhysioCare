@@ -183,6 +183,177 @@ import imgSkel29 from '../assets/Products/029 - Pelvic Model 5-Section Human Lum
 import imgSkel30 from '../assets/Products/030 - Human Uterus and Ovary Model, Female Reproductive Organ Model, Shows Uterus.webp';
 import imgSkel31 from '../assets/Products/031 - Human Female Pelvis Anatomical Model.webp';
 import imgSkel32 from '../assets/Products/032 - anatomical model of a human female pelvis during the 9th month of pregnancy.webp';
+import imgNew179 from '../assets/Products/xft-2003d-plus-semg-biofeedback-fes-system.webp';
+import imgNew180 from '../assets/Products/xft-2003j-emg-biofeedback-fes-machine.webp';
+import imgNew181 from '../assets/Products/xft-2003k-semg-biofeedback-fes.webp';
+import imgNew182 from '../assets/Products/xft-2002-pelvic-muscle-exerciser.webp';
+import imgNew183 from '../assets/Products/xft-0010ck-pelvic-muscle-trainer.webp';
+import imgNew184 from '../assets/Products/xft-0010ea-pelvic-muscle-trainer.webp';
+import imgNew185 from '../assets/Products/xft-2003ea-h2-hand-rehab-system.webp';
+import imgNew186 from '../assets/Products/xft-2005a-robotic-hand-gloves-with-emg-biofeedback.webp';
+import imgNew187 from '../assets/Products/xft-2003e-h1-hand-rehab-system.webp';
+import imgNew188 from '../assets/Products/xft-2001f-g5-foot-drop-system-for-children.webp';
+import imgNew189 from '../assets/Products/xft-2001e-g4-foot-drop-system.webp';
+import imgNew190 from '../assets/Products/aukewel-ak-bd19-tens-laser-ultrasound-massager-machine.webp';
+import imgNew191 from '../assets/Products/miracleq-electro-magnetic-therapy-machine-pemf.webp';
+import imgNew192 from '../assets/Products/deep-muscle-stimulator-physiotherapy-machine-dms.webp';
+import imgNew193 from '../assets/Products/tista-tens-ak-d1-muscle-stimulator-tista-tens-therapy-machine.webp';
+import imgNew194 from '../assets/Products/mums-to-be-maternity-tens-machine-for-women-natural-pain-relief.webp';
+import imgNew195 from '../assets/Products/ozone-therapy-machine-moa0-6-ad.webp';
+import imgNew196 from '../assets/Products/smart-tecar-therapy-machine.webp';
+import imgNew197 from '../assets/Products/ultra-shortwave-diathermy-therapy-machine-xy-wgcdb-i-with-trolly.webp';
+import imgNew198 from '../assets/Products/portable-body-massage-gun-mn-01-mini-physio-gun.webp';
+import imgNew199 from '../assets/Products/best-body-massager-gun-jmq-01-physio-gun.webp';
+import imgNew200 from '../assets/Products/konix-ultrasonography-gel-250ml.webp';
+import imgNew201 from '../assets/Products/array-piezo-plus-focused-shockwave-therapy-machine.webp';
+import imgNew202 from '../assets/Products/array-piezo-extracorporeal-shockwave-machine-focus-plus-radial.webp';
+import imgNew203 from '../assets/Products/superstar-plus-shockwave-therapy-machine-linear-plus-focus.webp';
+import imgNew204 from '../assets/Products/acupuncture-points-3d-model-educational-female-acupuncture-point-model.webp';
+import imgNew205 from '../assets/Products/male-acupuncture-model-educational-acupuncture-point-model.webp';
+import imgNew206 from '../assets/Products/acupuncture-machine-for-home-use.webp';
+import imgNew207 from '../assets/Products/acupuncture-stimulator-machine-kwd-808-iii-8-channels-with-digital-readout.webp';
+import imgNew208 from '../assets/Products/home-ozone-therapy-machine.webp';
+import imgNew209 from '../assets/Products/portable-ozone-therapy-machine-mop0-3-ad.webp';
+import imgNew210 from '../assets/Products/high-energy-pain-relief-electromagnetic-pmst-neo-physiotherapy-machine.webp';
+import imgNew211 from '../assets/Products/neuromuscular-electrical-stimulator-device.webp';
+import imgNew212 from '../assets/Products/o3-ozone-therapy-equipment.webp';
+import imgNew213 from '../assets/Products/ozone-therapy-treatment-kit.webp';
+import imgNew214 from '../assets/Products/portable-pmst-4-physio-magneto-therapy-machine-for-low-back-pain-relief.webp';
+import imgNew215 from '../assets/Products/biofeedback-pelvic-muscle-trainer.webp';
+import imgNew216 from '../assets/Products/hospital-using-ozone-therapy-device.webp';
+import imgNew217 from '../assets/Products/mini-ozone-generator-with-ozone-destructor-machine.webp';
+import imgNew218 from '../assets/Products/home-use-shockwave-therapy-device-for-ed-knee-joint-pain.webp';
+import imgNew219 from '../assets/Products/shockwave-ultrasound-therapy-machine.webp';
+import imgNew220 from '../assets/Products/tecar-ultrasound-shockwave-therapy-machine.webp';
+import imgNew221 from '../assets/Products/modified-shortwave-therapy-cet-ret-machine.webp';
+import imgNew222 from '../assets/Products/neuromuscular-electrical-stimulation-interferential-current-therapy-device.webp';
+import imgNew223 from '../assets/Products/microwave-diathermy-therapy-machine.webp';
+import imgNew224 from '../assets/Products/dual-head-microwave-therapy-machine-in-m250d.webp';
+import imgNew225 from '../assets/Products/single-head-microwave-therapy-machine-in-m250s.webp';
+import imgNew226 from '../assets/Products/high-intensity-laserconn-30w-class-4-laser-therapy-for-pain-relief.webp';
+import imgNew227 from '../assets/Products/jumper-tens-therapy-device-jpd-es210.webp';
+import imgNew228 from '../assets/Products/electromagnetic-shockwave-machine-transcranial-magnetic-stimulation-equipment.webp';
+import imgNew229 from '../assets/Products/pelvic-floor-chair-therapy-strengthen-inner-muscles-jonte-hip.webp';
+import imgNew230 from '../assets/Products/ultra-power-ultrasound-therapy-device.webp';
+import imgNew231 from '../assets/Products/paraffin-wax-paraffin-wax-for-pain-management.webp';
+import imgNew232 from '../assets/Products/neuromuscular-electrical-stimulation-device-ems.webp';
+import imgNew233 from '../assets/Products/best-quality-physical-infrared-bulb-lamp-irr-200w.webp';
+import imgNew234 from '../assets/Products/foot-drop-fes-stimulator-xft-2001d.webp';
+import imgNew235 from '../assets/Products/ultrasound-gel-ultrasonic-gel.webp';
+import imgNew236 from '../assets/Products/vacuum-assisted-closure-vac-therapy-device.webp';
+import imgNew237 from '../assets/Products/vaginal-probe-for-incontinence-stimulator-tens-ems.webp';
+import imgNew238 from '../assets/Products/800w-professional-diode-laser-hair-removal-machine.webp';
+import imgNew239 from '../assets/Products/co2-fractional-laser-for-skin-resurfacing-anti-aging-treatment.webp';
+import imgNew240 from '../assets/Products/cervical-traction-ct-850.webp';
+import imgNew241 from '../assets/Products/smart-tecar-deep-tissue-therapy-machine.webp';
+import imgNew242 from '../assets/Products/extracorporeal-shockwave-therapy-double-head.webp';
+import imgNew243 from '../assets/Products/leg-traction-brace-tynor-leg-traction.webp';
+import imgNew244 from '../assets/Products/foot-massage-machine.webp';
+import imgNew245 from '../assets/Products/best-electrolysis-laser-hair-removal-machine-for-commercial-use-safe-and-permanent-solutio.webp';
+import imgNew246 from '../assets/Products/cervical-neck-traction-device.webp';
+import imgNew247 from '../assets/Products/electric-infrared-heating-knee-brace-knee-joint-pain-treatment-at-home.webp';
+import imgNew248 from '../assets/Products/red-light-therapy-machine-r96-price.webp';
+import imgNew249 from '../assets/Products/digital-therapy-machine-st-688-price.webp';
+import imgNew250 from '../assets/Products/shoulder-brace-for-rotator-cuff.webp';
+import imgNew251 from '../assets/Products/shoulder-brace-for-tendonitis.webp';
+import imgNew252 from '../assets/Products/shoulder-brace-bursitis.webp';
+import imgNew253 from '../assets/Products/3-in-1-multifunctional-focused-shockwave-therapy-machine.webp';
+import imgNew254 from '../assets/Products/estw-shockwave-therapy-machine-for-ed-physical-therapy.webp';
+import imgNew255 from '../assets/Products/compression-shoulder-brace-sports.webp';
+import imgNew256 from '../assets/Products/best-ice-pack-for-knee-pain.webp';
+import imgNew257 from '../assets/Products/wrap-around-ice-pack-for-knee.webp';
+import imgNew258 from '../assets/Products/cold-compression-therapy-system-for-thigh-and-leg.webp';
+import imgNew259 from '../assets/Products/cold-compression-therapy-system-for-neck.webp';
+import imgNew260 from '../assets/Products/cold-compression-therapy-system-for-head.webp';
+import imgNew261 from '../assets/Products/cold-compression-therapy-system-for-ankle.webp';
+import imgNew262 from '../assets/Products/cold-compression-therapy-system-for-back.webp';
+import imgNew263 from '../assets/Products/cold-compression-therapy-system-for-hand.webp';
+import imgNew264 from '../assets/Products/cold-compression-therapy-system-for-elbow.webp';
+import imgNew265 from '../assets/Products/cold-compression-therapy-system-for-shoulder.webp';
+import imgNew266 from '../assets/Products/cold-compression-therapy-system-for-knee.webp';
+import imgNew267 from '../assets/Products/portable-cryotherapy-machine-cost-full-body-joint.webp';
+import imgNew268 from '../assets/Products/cryotherapy-machine-for-knee.webp';
+import imgNew269 from '../assets/Products/cryotherapy-machine-for-home.webp';
+import imgNew270 from '../assets/Products/electric-massager-machine-for-lower-back-pain-deep-tissue-handheld-percussion-massager.webp';
+import imgNew271 from '../assets/Products/body-massager-vibration-machine-deep-tissue-percussion-and-body-muscle-massager.webp';
+import imgNew272 from '../assets/Products/vibrating-body-massager-with-led-lighting-massage-machine-for-full-body-pain-relief-and-re.webp';
+import imgNew273 from '../assets/Products/tens-unit-electrode-lead-wires-pin-type-cable-1-set-1-pair.webp';
+import imgNew274 from '../assets/Products/handheld-body-massager.webp';
+import imgNew275 from '../assets/Products/dolphin-infrared-body-massager.webp';
+import imgNew276 from '../assets/Products/digital-therapy-machine-high-quality-and-efficient-product-physiotherapy-equipment.webp';
+import imgNew277 from '../assets/Products/permanent-laser-hair-removal-machine-white-permanent-and-premium-quality.webp';
+import imgNew278 from '../assets/Products/9-volt-rechargeable-battery-sony-rechargeable-battery.webp';
+import imgNew279 from '../assets/Products/vacuum-assisted-closure-vac-vac-therapy-device.webp';
+import imgNew280 from '../assets/Products/portable-cervical-traction-tynor-cervical-traction-sleeping.webp';
+import imgNew281 from '../assets/Products/tynor-g-26-cervical-traction-device-tynor-cervical-traction-sitting.webp';
+import imgNew282 from '../assets/Products/paraffin-wax-for-wax-machine-paraffin-wax-bath-treatment-price.webp';
+import imgNew283 from '../assets/Products/ift-plus-facial-stimulator-for-bell-s-palsy.webp';
+import imgNew284 from '../assets/Products/ultrasound-gel-for-cavitation-machine-price-in-bangladesh.webp';
+import imgNew285 from '../assets/Products/tens-plus-ems-electric-muscle-stimulator-rechargeable-taiwan-physiotherapy-equipment.webp';
+import imgNew286 from '../assets/Products/philips-infrared-light-therapy-lamp-best-for-muscles-and-joint-pain-relief-treatment.webp';
+import imgNew287 from '../assets/Products/tynor-pelvic-traction-kit-with-weight-bag.webp';
+import imgNew288 from '../assets/Products/stabilizer-pressure-biofeedback.webp';
+import imgNew289 from '../assets/Products/computerized-wall-mounted-traction-unit.webp';
+import imgNew290 from '../assets/Products/portable-neck-traction-portable-cervical-neck-traction-system.webp';
+import imgNew291 from '../assets/Products/high-quality-yoga-gym-ball-spike-yoga-ball-spike-at-lowest-price-in-bd.webp';
+import imgNew292 from '../assets/Products/goniometer-set-6-pcs-plastic-ruler-with-lather-case.webp';
+import imgNew293 from '../assets/Products/prostate-treatment-in-bd-device-for-prostatiti-prostatic-hyperplasia-seminal-vesiculitis.webp';
+import imgNew294 from '../assets/Products/portable-mini-traction-electric-auto-pump-lumbar-traction.webp';
+import imgNew295 from '../assets/Products/body-sport-medicine-ball-bd-made-by-solid-rubber-core-exercise-weight-ball-for-balancing.webp';
+import imgNew296 from '../assets/Products/physical-therapy-balance-disc-seat-balance-cushion-for-core-inflatable-stability-balance-e.webp';
+import imgNew297 from '../assets/Products/laser-therapy-watch-for-normal-blood-pressure-control-high-blood-pressure-diabetes.webp';
+import imgNew298 from '../assets/Products/sports-elbow-brace-elbow-support.webp';
+import imgNew299 from '../assets/Products/pelvic-floor-muscles-exerciser-incontinence-stimulator-for-men-and-women.webp';
+import imgNew300 from '../assets/Products/pelvic-stimulator-device-fda-approved-to-control-a-leaky-bladder.webp';
+import imgNew301 from '../assets/Products/portable-cervical-traction-unit-for-traction-therapy-made-in-taiwan.webp';
+import imgNew302 from '../assets/Products/toenail-laser-therapy-nail-fungus-treatment-machine-take-care-of-your-nail-at-home.webp';
+import imgNew303 from '../assets/Products/3-in-1-electronic-acupuncture-pen-3-heads.webp';
+import imgNew304 from '../assets/Products/tens-socks-for-peripheral-neuropathy-conductive-socks-for-tens-ems.webp';
+import imgNew305 from '../assets/Products/prostate-treatment-device-for-man-to-treat-enlarged-prostate.webp';
+import imgNew306 from '../assets/Products/digital-hand-dynamometer-grip-strength-measurement-meter.webp';
+import imgNew307 from '../assets/Products/hydrocollator-stationary-mobile-heating-unit-with-6-standard.webp';
+import imgNew308 from '../assets/Products/tropical-stimulator-machine-tens-plus-ems-plus-ift-em-9000.webp';
+import imgNew309 from '../assets/Products/shockwave-therapy-machine-focus-plus-redial-physiotherapy-machine-in-bangladesh.webp';
+import imgNew310 from '../assets/Products/ems-physiotherapy-device-electronic-muscle-stimulator-stroke-rehab-therapy.webp';
+import imgNew311 from '../assets/Products/medical-diagnostic-reflex-hammer-kit-5-pcs-in-a-set.webp';
+import imgNew312 from '../assets/Products/ozone-therapy-machine-for-back-pain-patient.webp';
+import imgNew313 from '../assets/Products/tens-plus-ems-therapy-machine-ev-806a-taiwan.webp';
+import imgNew314 from '../assets/Products/best-foot-drop-treatment-in-bd-functional-electrical-stimulation.webp';
+import imgNew315 from '../assets/Products/shockwave-therapy-machine-for-ed-treatment-for-ed-improvement-of-blood-circulation-bone.webp';
+import imgNew316 from '../assets/Products/kegel-vaginal-balls.webp';
+import imgNew317 from '../assets/Products/kegel-exercise-kit-doctor-s-recommended-pelvic-floor-muscle-exerciser.webp';
+import imgNew318 from '../assets/Products/tynor-silicone-gel-heel-cushion-m-size.webp';
+import imgNew319 from '../assets/Products/pelvic-pain-home-treatment-for-female-muscle-stimulator-vaginal.webp';
+import imgNew320 from '../assets/Products/corner-chair-child-corner-chair-for-child.webp';
+import imgNew321 from '../assets/Products/spike-gym-ball-physio-ball.webp';
+import imgNew322 from '../assets/Products/tynor-oac-lumbo-tynor-oac-lumbo-sacral-support-l02.webp';
+import imgNew323 from '../assets/Products/tynor-cool-pack-h11.webp';
+import imgNew324 from '../assets/Products/tynor-cervical-pillow-regular-b08.webp';
+import imgNew325 from '../assets/Products/tynor-back-rest-full-i46.webp';
+import imgNew326 from '../assets/Products/tynor-anklet-comfeel-d25.webp';
+import imgNew327 from '../assets/Products/tynor-ankle-support-neoprene-j12.webp';
+import imgNew328 from '../assets/Products/tynor-cure-abdominal-support-l-size.webp';
+import imgNew329 from '../assets/Products/tynor-knee-cap-pair-relieves-pain-support-uniform-compression.webp';
+import imgNew330 from '../assets/Products/tynor-soft-cervical-collar-b-01-firm-density.webp';
+import imgNew331 from '../assets/Products/buy-pouch-arm-buy-pouch-arm-sling-tropical-belt.webp';
+import imgNew332 from '../assets/Products/tynor-universal.webp';
+import imgNew333 from '../assets/Products/tynor-wrist-splint.webp';
+import imgNew334 from '../assets/Products/tynor-knee-immobilizer-d-11.webp';
+import imgNew335 from '../assets/Products/tynor-knee-support.webp';
+import imgNew336 from '../assets/Products/tynor-taylor-s-brace-short.webp';
+import imgNew337 from '../assets/Products/tynor-contoured-support-tynor-contoured-l-s-support-belt-a-07.webp';
+import imgNew338 from '../assets/Products/tynor-ortho-heating-pad.webp';
+import imgNew339 from '../assets/Products/relax-tone-spin-body-massager.webp';
+import imgNew340 from '../assets/Products/sdz-ii-acupuncture-needle-stimulator-6-channel.webp';
+import imgNew341 from '../assets/Products/tens-ems-ware-tens-ems-ware.webp';
+import imgNew342 from '../assets/Products/mini-massager.webp';
+import imgNew343 from '../assets/Products/multi-functional-laser-therapy-unit.webp';
+import imgNew344 from '../assets/Products/mini-tens-plus-ms-combo.webp';
+import imgNew345 from '../assets/Products/tensust-tens-plus-ust-combo.webp';
+import imgNew346 from '../assets/Products/mini-mucle-stimulator-ms-est.webp';
+import imgNew347 from '../assets/Products/all-laser-ift-tens-ms-ust-deep-heat.webp';
+import imgNew348 from '../assets/Products/swd-300w-portable.webp';
+import imgNew349 from '../assets/Products/portable-tens.webp';
 
 export const products = [
     {
@@ -1412,6 +1583,1203 @@ export const products = [
         price: 1700,
         description: "Anatomical model of a human female pelvis during the 9th month of pregnancy, for medical study and midwifery education.",
         image: imgSkel32
+    },
+    {
+        id: 179,
+        name: "XFT-2003D+ sEMG Biofeedback FES System",
+        price: null,
+        description: "XFT-2003D+ sEMG Biofeedback FES System is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew179
+    },
+    {
+        id: 180,
+        name: "XFT-2003J EMG Biofeedback FES Machine",
+        price: null,
+        description: "XFT-2003J EMG Biofeedback FES Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew180
+    },
+    {
+        id: 181,
+        name: "XFT-2003K sEMG Biofeedback FES",
+        price: null,
+        description: "XFT-2003K sEMG Biofeedback FES is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew181
+    },
+    {
+        id: 182,
+        name: "XFT-2002 Pelvic Muscle Exerciser",
+        price: null,
+        description: "XFT-2002 Pelvic Muscle Exerciser is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew182
+    },
+    {
+        id: 183,
+        name: "XFT-0010CK Pelvic Muscle Trainer",
+        price: null,
+        description: "XFT-0010CK Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew183
+    },
+    {
+        id: 184,
+        name: "XFT-0010EA Pelvic Muscle Trainer",
+        price: null,
+        description: "XFT-0010EA Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew184
+    },
+    {
+        id: 185,
+        name: "XFT-2003EA H2 Hand Rehab System",
+        price: null,
+        description: "XFT-2003EA H2 Hand Rehab System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew185
+    },
+    {
+        id: 186,
+        name: "XFT-2005A Robotic Hand Gloves with EMG Biofeedback",
+        price: null,
+        description: "XFT-2005A Robotic Hand Gloves with EMG Biofeedback is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew186
+    },
+    {
+        id: 187,
+        name: "XFT-2003E H1 Hand Rehab System",
+        price: null,
+        description: "XFT-2003E H1 Hand Rehab System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew187
+    },
+    {
+        id: 188,
+        name: "XFT-2001F G5 Foot Drop System for Children",
+        price: null,
+        description: "XFT-2001F G5 Foot Drop System for Children is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew188
+    },
+    {
+        id: 189,
+        name: "XFT-2001E G4 Foot Drop System",
+        price: null,
+        description: "XFT-2001E G4 Foot Drop System is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew189
+    },
+    {
+        id: 190,
+        name: "Aukewel AK-BD19 TENS-Laser-Ultrasound Massager Machine",
+        price: 150000,
+        description: "Aukewel AK-BD19 TENS-Laser-Ultrasound Massager Machine is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew190
+    },
+    {
+        id: 191,
+        name: "MiracleQ Electro-Magnetic Therapy Machine (PEMF)",
+        price: null,
+        description: "MiracleQ Electro-Magnetic Therapy Machine (PEMF) is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: South Korea.",
+        image: imgNew191
+    },
+    {
+        id: 192,
+        name: "Deep Muscle Stimulator Physiotherapy Machine (DMS)",
+        price: 130000,
+        description: "Deep Muscle Stimulator Physiotherapy Machine (DMS) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew192
+    },
+    {
+        id: 193,
+        name: "Tista TENS AK-D1 Muscle Stimulator",
+        price: 10000,
+        description: "Tista TENS AK-D1 Muscle Stimulator is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew193
+    },
+    {
+        id: 194,
+        name: "MUMS To Be Maternity Tens Machine for Women- Natural Pain Relief",
+        price: 15000,
+        description: "MUMS To Be Maternity Tens Machine for Women- Natural Pain Relief is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew194
+    },
+    {
+        id: 195,
+        name: "Ozone Therapy Machine MOA0.6-AD",
+        price: null,
+        description: "Ozone Therapy Machine MOA0.6-AD is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew195
+    },
+    {
+        id: 196,
+        name: "Smart Tecar Therapy Machine",
+        price: 189000,
+        description: "Smart Tecar Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew196
+    },
+    {
+        id: 197,
+        name: "Ultra Shortwave Diathermy Therapy Machine XY-WGCDB-I (With Trolley)",
+        price: null,
+        description: "Ultra Shortwave Diathermy Therapy Machine XY-WGCDB-I (With Trolley) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew197
+    },
+    {
+        id: 198,
+        name: "Portable Body Massage Gun MN-01",
+        price: 8500,
+        description: "Portable Body Massage Gun MN-01 is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew198
+    },
+    {
+        id: 199,
+        name: "Body Massager Gun JMQ-01 (Physio Gun)",
+        price: 12000,
+        description: "Body Massager Gun JMQ-01 (Physio Gun) is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew199
+    },
+    {
+        id: 200,
+        name: "Konix Ultrasonography Gel 250ml",
+        price: 350,
+        description: "Konix Ultrasonography Gel 250ml is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew200
+    },
+    {
+        id: 201,
+        name: "Array Piezo Plus Focused Shockwave Therapy Machine",
+        price: null,
+        description: "Array Piezo Plus Focused Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew201
+    },
+    {
+        id: 202,
+        name: "Array Piezo Extracorporeal Shockwave Machine (Focus + Radial)",
+        price: null,
+        description: "Array Piezo Extracorporeal Shockwave Machine (Focus + Radial) is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew202
+    },
+    {
+        id: 203,
+        name: "SuperStar+ Shockwave Therapy Machine (Linear + Focus)",
+        price: null,
+        description: "SuperStar+ Shockwave Therapy Machine (Linear + Focus) is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew203
+    },
+    {
+        id: 204,
+        name: "Acupuncture Points 3D Model",
+        price: 5900,
+        description: "Acupuncture Points 3D Model is an educational anatomy model for teaching and training in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew204
+    },
+    {
+        id: 205,
+        name: "Male Acupuncture Model",
+        price: 6500,
+        description: "Male Acupuncture Model is an educational anatomy model for teaching and training in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew205
+    },
+    {
+        id: 206,
+        name: "Acupuncture Machine for Home Use",
+        price: null,
+        description: "Acupuncture Machine for Home Use is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew206
+    },
+    {
+        id: 207,
+        name: "Acupuncture Stimulator Machine KWD-808 III",
+        price: null,
+        description: "Acupuncture Stimulator Machine KWD-808 III is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew207
+    },
+    {
+        id: 208,
+        name: "Home Ozone Therapy Machine",
+        price: null,
+        description: "Home Ozone Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew208
+    },
+    {
+        id: 209,
+        name: "Portable Ozone Therapy Machine MOP0.3-AD",
+        price: null,
+        description: "Portable Ozone Therapy Machine MOP0.3-AD is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew209
+    },
+    {
+        id: 210,
+        name: "High Energy Pain Relief Electromagnetic PMST Neo Physiotherapy Machine",
+        price: 850000,
+        description: "High Energy Pain Relief Electromagnetic PMST Neo Physiotherapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew210
+    },
+    {
+        id: 211,
+        name: "Neuromuscular Electrical Stimulator Device",
+        price: 250000,
+        description: "Neuromuscular Electrical Stimulator Device is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew211
+    },
+    {
+        id: 212,
+        name: "O3 Ozone Therapy Equipment",
+        price: null,
+        description: "O3 Ozone Therapy Equipment is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew212
+    },
+    {
+        id: 213,
+        name: "Ozone Therapy Treatment Kit",
+        price: null,
+        description: "Ozone Therapy Treatment Kit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew213
+    },
+    {
+        id: 214,
+        name: "Portable PMST-4 Physio Magneto Therapy Machine For Low Back Pain Relief",
+        price: null,
+        description: "Portable PMST-4 Physio Magneto Therapy Machine For Low Back Pain Relief is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew214
+    },
+    {
+        id: 215,
+        name: "Biofeedback Pelvic Muscle Trainer",
+        price: 65000,
+        description: "Biofeedback Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew215
+    },
+    {
+        id: 216,
+        name: "Hospital using Ozone Therapy Device",
+        price: null,
+        description: "Hospital using Ozone Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew216
+    },
+    {
+        id: 217,
+        name: "Mini Ozone Generator with Ozone Destructor Machine",
+        price: null,
+        description: "Mini Ozone Generator with Ozone Destructor Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew217
+    },
+    {
+        id: 218,
+        name: "Home Use Shockwave Therapy Device For ED, Knee Joint Pain",
+        price: 300000,
+        description: "Home Use Shockwave Therapy Device For ED, Knee Joint Pain is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew218
+    },
+    {
+        id: 219,
+        name: "Shockwave Ultrasound Therapy Machine",
+        price: 460000,
+        description: "Shockwave Ultrasound Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew219
+    },
+    {
+        id: 220,
+        name: "Tecar Ultrasound Shockwave Therapy Machine",
+        price: 1050000,
+        description: "Tecar Ultrasound Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew220
+    },
+    {
+        id: 221,
+        name: "Modified Shortwave Therapy CET RET Machine",
+        price: 160000,
+        description: "Modified Shortwave Therapy CET RET Machine is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew221
+    },
+    {
+        id: 222,
+        name: "Neuromuscular electrical stimulation interferential Current therapy device",
+        price: null,
+        description: "Neuromuscular electrical stimulation interferential Current therapy device is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew222
+    },
+    {
+        id: 223,
+        name: "Microwave Diathermy Therapy Machine",
+        price: null,
+        description: "Microwave Diathermy Therapy Machine is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew223
+    },
+    {
+        id: 224,
+        name: "Dual Head Microwave Therapy Machine (IN-M250D)",
+        price: null,
+        description: "Dual Head Microwave Therapy Machine (IN-M250D) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew224
+    },
+    {
+        id: 225,
+        name: "Single Head Microwave Therapy Machine (IN-M250S)",
+        price: null,
+        description: "Single Head Microwave Therapy Machine (IN-M250S) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew225
+    },
+    {
+        id: 226,
+        name: "High Intensity Laserconn 30W Class 4 Laser Therapy For Pain Relief",
+        price: 390000,
+        description: "High Intensity Laserconn 30W Class 4 Laser Therapy For Pain Relief is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew226
+    },
+    {
+        id: 227,
+        name: "Jumper tens therapy device (JPD-ES210)",
+        price: 4000,
+        description: "Jumper tens therapy device (JPD-ES210) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew227
+    },
+    {
+        id: 228,
+        name: "Electromagnetic Shockwave Machine",
+        price: 900000,
+        description: "Electromagnetic Shockwave Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew228
+    },
+    {
+        id: 229,
+        name: "Pelvic Floor Chair Therapy Strengthen Inner Muscles JONTE Hip",
+        price: 600000,
+        description: "Pelvic Floor Chair Therapy Strengthen Inner Muscles JONTE Hip is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew229
+    },
+    {
+        id: 230,
+        name: "Ultra Power Ultrasound Therapy Device",
+        price: 380000,
+        description: "Ultra Power Ultrasound Therapy Device is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew230
+    },
+    {
+        id: 231,
+        name: "Paraffin wax/ Paraffin Wax For Pain Management",
+        price: 1200,
+        description: "Paraffin wax/ Paraffin Wax For Pain Management is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew231
+    },
+    {
+        id: 232,
+        name: "Neuromuscular electrical stimulation device (EMS)",
+        price: 85000,
+        description: "Neuromuscular electrical stimulation device (EMS) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew232
+    },
+    {
+        id: 233,
+        name: "Physical infrared bulb lamp (irr) 200W",
+        price: 7000,
+        description: "Physical infrared bulb lamp (irr) 200W is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew233
+    },
+    {
+        id: 234,
+        name: "Foot Drop FES Stimulator (XFT-2001D)",
+        price: 350000,
+        description: "Foot Drop FES Stimulator (XFT-2001D) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew234
+    },
+    {
+        id: 235,
+        name: "Ultrasound Gel/ Ultrasonic Gel",
+        price: 1050,
+        description: "Ultrasound Gel/ Ultrasonic Gel is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Turkey.",
+        image: imgNew235
+    },
+    {
+        id: 236,
+        name: "Vacuum Assisted Closure/ VAC Therapy Device",
+        price: null,
+        description: "Vacuum Assisted Closure/ VAC Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew236
+    },
+    {
+        id: 237,
+        name: "Vaginal Probe for Incontinence Stimulator / TENS / EMS",
+        price: 3000,
+        description: "Vaginal Probe for Incontinence Stimulator / TENS / EMS is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew237
+    },
+    {
+        id: 238,
+        name: "800w Professional Diode Laser Hair Removal Machine",
+        price: 1500000,
+        description: "800w Professional Diode Laser Hair Removal Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew238
+    },
+    {
+        id: 239,
+        name: "CO2 Fractional Laser for Skin Resurfacing Anti-aging Treatment",
+        price: 1900000,
+        description: "CO2 Fractional Laser for Skin Resurfacing Anti-aging Treatment is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew239
+    },
+    {
+        id: 240,
+        name: "Cervical Traction CT-850",
+        price: null,
+        description: "Cervical Traction CT-850 is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew240
+    },
+    {
+        id: 241,
+        name: "Smart Tecar Deep Tissue Therapy Machine",
+        price: 120000,
+        description: "Smart Tecar Deep Tissue Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew241
+    },
+    {
+        id: 242,
+        name: "Extracorporeal Shockwave Therapy",
+        price: 600000,
+        description: "Extracorporeal Shockwave Therapy is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew242
+    },
+    {
+        id: 243,
+        name: "Leg Traction Brace",
+        price: 1200,
+        description: "Leg Traction Brace is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew243
+    },
+    {
+        id: 244,
+        name: "Foot Massage Machine",
+        price: 30000,
+        description: "Foot Massage Machine is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew244
+    },
+    {
+        id: 245,
+        name: "Electrolysis Laser Hair Removal Machine For Commercial Use",
+        price: null,
+        description: "Electrolysis Laser Hair Removal Machine For Commercial Use is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew245
+    },
+    {
+        id: 246,
+        name: "Cervical Neck Traction Device",
+        price: 4500,
+        description: "Cervical Neck Traction Device is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew246
+    },
+    {
+        id: 247,
+        name: "Electric Infrared Heating Knee Brace",
+        price: 5500,
+        description: "Electric Infrared Heating Knee Brace is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew247
+    },
+    {
+        id: 248,
+        name: "Red Light Therapy Machine R96",
+        price: null,
+        description: "Red Light Therapy Machine R96 is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew248
+    },
+    {
+        id: 249,
+        name: "Digital Therapy Machine ST 688",
+        price: null,
+        description: "Digital Therapy Machine ST 688 is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew249
+    },
+    {
+        id: 250,
+        name: "Shoulder Brace for Rotator Cuff",
+        price: 6000,
+        description: "Shoulder Brace for Rotator Cuff is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew250
+    },
+    {
+        id: 251,
+        name: "Shoulder Brace for Tendonitis",
+        price: 6000,
+        description: "Shoulder Brace for Tendonitis is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew251
+    },
+    {
+        id: 252,
+        name: "Shoulder Brace Bursitis",
+        price: 6000,
+        description: "Shoulder Brace Bursitis is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew252
+    },
+    {
+        id: 253,
+        name: "3 in 1 Multifunctional Focused Shockwave Therapy Machine",
+        price: 500000,
+        description: "3 in 1 Multifunctional Focused Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew253
+    },
+    {
+        id: 254,
+        name: "ESTW Shockwave Therapy Machine for ED Physical Therapy",
+        price: 400000,
+        description: "ESTW Shockwave Therapy Machine for ED Physical Therapy is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew254
+    },
+    {
+        id: 255,
+        name: "Compression shoulder brace sports",
+        price: 6000,
+        description: "Compression shoulder brace sports is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew255
+    },
+    {
+        id: 256,
+        name: "ice pack for knee pain",
+        price: 12000,
+        description: "ice pack for knee pain is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew256
+    },
+    {
+        id: 257,
+        name: "Wrap around ice pack for knee",
+        price: 50000,
+        description: "Wrap around ice pack for knee is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew257
+    },
+    {
+        id: 258,
+        name: "Cold Compression Therapy System for Thigh & Leg",
+        price: 50000,
+        description: "Cold Compression Therapy System for Thigh & Leg is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew258
+    },
+    {
+        id: 259,
+        name: "Cold Compression Therapy System for Neck",
+        price: 50000,
+        description: "Cold Compression Therapy System for Neck is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew259
+    },
+    {
+        id: 260,
+        name: "Cold Compression Therapy System for Head",
+        price: 50000,
+        description: "Cold Compression Therapy System for Head is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew260
+    },
+    {
+        id: 261,
+        name: "Cold Compression Therapy System for Ankle",
+        price: 50000,
+        description: "Cold Compression Therapy System for Ankle is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew261
+    },
+    {
+        id: 262,
+        name: "Cold Compression Therapy System for Back",
+        price: 50000,
+        description: "Cold Compression Therapy System for Back is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew262
+    },
+    {
+        id: 263,
+        name: "Cold Compression Therapy System for Hand",
+        price: 50000,
+        description: "Cold Compression Therapy System for Hand is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew263
+    },
+    {
+        id: 264,
+        name: "Cold Compression Therapy System for Elbow",
+        price: 50000,
+        description: "Cold Compression Therapy System for Elbow is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew264
+    },
+    {
+        id: 265,
+        name: "Cold Compression Therapy System for Shoulder",
+        price: 50000,
+        description: "Cold Compression Therapy System for Shoulder is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew265
+    },
+    {
+        id: 266,
+        name: "Cold Compression Therapy System for Knee",
+        price: 50000,
+        description: "Cold Compression Therapy System for Knee is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew266
+    },
+    {
+        id: 267,
+        name: "Portable cryotherapy machine cost",
+        price: 280000,
+        description: "Portable cryotherapy machine cost is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew267
+    },
+    {
+        id: 268,
+        name: "Cryotherapy Machine for Knee",
+        price: null,
+        description: "Cryotherapy Machine for Knee is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew268
+    },
+    {
+        id: 269,
+        name: "Cryotherapy machine for home",
+        price: null,
+        description: "Cryotherapy machine for home is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew269
+    },
+    {
+        id: 270,
+        name: "Electric Massager Machine for Lower Back Pain",
+        price: null,
+        description: "Electric Massager Machine for Lower Back Pain is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew270
+    },
+    {
+        id: 271,
+        name: "Body Massager Vibration Machine",
+        price: 12000,
+        description: "Body Massager Vibration Machine is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew271
+    },
+    {
+        id: 272,
+        name: "Vibrating Body Massager with LED Lighting",
+        price: 1200,
+        description: "Vibrating Body Massager with LED Lighting is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew272
+    },
+    {
+        id: 273,
+        name: "TENS Unit Electrode Lead Wires (Pin Type)",
+        price: 500,
+        description: "TENS Unit Electrode Lead Wires (Pin Type) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew273
+    },
+    {
+        id: 274,
+        name: "Handheld Body Massager",
+        price: 2200,
+        description: "Handheld Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew274
+    },
+    {
+        id: 275,
+        name: "Dolphin Infrared Body Massager",
+        price: 1200,
+        description: "Dolphin Infrared Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew275
+    },
+    {
+        id: 276,
+        name: "Digital Therapy Machine",
+        price: 120000,
+        description: "Digital Therapy Machine is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew276
+    },
+    {
+        id: 277,
+        name: "Permanent Laser Hair Removal Machine White",
+        price: 8000,
+        description: "Permanent Laser Hair Removal Machine White is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew277
+    },
+    {
+        id: 278,
+        name: "9 Volt Rechargeable Battery",
+        price: 500,
+        description: "9 Volt Rechargeable Battery is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew278
+    },
+    {
+        id: 279,
+        name: "Vacuum Assisted Closure (VAC)/ VAC Therapy Device",
+        price: null,
+        description: "Vacuum Assisted Closure (VAC)/ VAC Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew279
+    },
+    {
+        id: 280,
+        name: "Portable Cervical Traction",
+        price: 3200,
+        description: "Portable Cervical Traction is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew280
+    },
+    {
+        id: 281,
+        name: "Tynor G-26 Cervical Traction Device",
+        price: 3800,
+        description: "Tynor G-26 Cervical Traction Device is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew281
+    },
+    {
+        id: 282,
+        name: "Paraffin Wax for Wax Machine",
+        price: 450,
+        description: "Paraffin Wax for Wax Machine is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew282
+    },
+    {
+        id: 283,
+        name: "IFT + FACIAL Stimulator for Bell\u2019s Palsy",
+        price: 50000,
+        description: "IFT + FACIAL Stimulator for Bell\u2019s Palsy is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew283
+    },
+    {
+        id: 284,
+        name: "Ultrasound gel for cavitation machine price in Bangladesh.",
+        price: 500,
+        description: "Ultrasound gel for cavitation machine price in Bangladesh. is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew284
+    },
+    {
+        id: 285,
+        name: "TENS+EMS Electric Muscle Stimulator Rechargeable",
+        price: 18000,
+        description: "TENS+EMS Electric Muscle Stimulator Rechargeable is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew285
+    },
+    {
+        id: 286,
+        name: "Philips Infrared Light Therapy Lamp",
+        price: 8200,
+        description: "Philips Infrared Light Therapy Lamp is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Hungary.",
+        image: imgNew286
+    },
+    {
+        id: 287,
+        name: "Tynor Pelvic Traction Kit with Weight Bag",
+        price: 3600,
+        description: "Tynor Pelvic Traction Kit with Weight Bag is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew287
+    },
+    {
+        id: 288,
+        name: "STABILIZER Pressure Biofeedback",
+        price: 22000,
+        description: "STABILIZER Pressure Biofeedback is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew288
+    },
+    {
+        id: 289,
+        name: "Computerized Wall Mounted Traction Unit",
+        price: 115000,
+        description: "Computerized Wall Mounted Traction Unit is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew289
+    },
+    {
+        id: 290,
+        name: "Portable Neck Traction",
+        price: 8000,
+        description: "Portable Neck Traction is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew290
+    },
+    {
+        id: 291,
+        name: "Yoga | Gym Ball Spike | Yoga ball spike at lowest",
+        price: 1500,
+        description: "Yoga | Gym Ball Spike | Yoga ball spike at lowest is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew291
+    },
+    {
+        id: 292,
+        name: "Goniometer Set \u2013 6 Pcs Plastic Ruler with Lather Case",
+        price: 4500,
+        description: "Goniometer Set \u2013 6 Pcs Plastic Ruler with Lather Case is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew292
+    },
+    {
+        id: 293,
+        name: "Prostate Treatment",
+        price: 30000,
+        description: "Prostate Treatment is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew293
+    },
+    {
+        id: 294,
+        name: "Portable Mini Traction",
+        price: 10000,
+        description: "Portable Mini Traction is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China Product.",
+        image: imgNew294
+    },
+    {
+        id: 295,
+        name: "Body Sport Medicine Ball BD",
+        price: 2000,
+        description: "Body Sport Medicine Ball BD is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew295
+    },
+    {
+        id: 296,
+        name: "Physical Therapy Balance Disc",
+        price: 2000,
+        description: "Physical Therapy Balance Disc is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew296
+    },
+    {
+        id: 297,
+        name: "Laser Therapy Watch for Normal Blood Pressure",
+        price: 20000,
+        description: "Laser Therapy Watch for Normal Blood Pressure is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew297
+    },
+    {
+        id: 298,
+        name: "Sports Elbow Brace Elbow Support",
+        price: null,
+        description: "Sports Elbow Brace Elbow Support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew298
+    },
+    {
+        id: 299,
+        name: "Pelvic Floor Muscles Exerciser",
+        price: 18000,
+        description: "Pelvic Floor Muscles Exerciser is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew299
+    },
+    {
+        id: 300,
+        name: "Pelvic Stimulator Device",
+        price: 15000,
+        description: "Pelvic Stimulator Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew300
+    },
+    {
+        id: 301,
+        name: "Portable Cervical Traction Unit for Traction Therapy",
+        price: 100000,
+        description: "Portable Cervical Traction Unit for Traction Therapy is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew301
+    },
+    {
+        id: 302,
+        name: "Toenail Laser Therapy",
+        price: 10000,
+        description: "Toenail Laser Therapy is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew302
+    },
+    {
+        id: 303,
+        name: "3-in-1 Electronic Acupuncture Pen (3 Heads)",
+        price: 1500,
+        description: "3-in-1 Electronic Acupuncture Pen (3 Heads) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        image: imgNew303
+    },
+    {
+        id: 304,
+        name: "Tens Socks for Peripheral Neuropathy",
+        price: 3000,
+        description: "Tens Socks for Peripheral Neuropathy is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew304
+    },
+    {
+        id: 305,
+        name: "Prostate Treatment Device for Man",
+        price: 20000,
+        description: "Prostate Treatment Device for Man is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew305
+    },
+    {
+        id: 306,
+        name: "Digital Hand Dynamometer Grip Strength Measurement Meter",
+        price: 7000,
+        description: "Digital Hand Dynamometer Grip Strength Measurement Meter is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew306
+    },
+    {
+        id: 307,
+        name: "Hydrocollator Stationary Mobile Heating Unit with 6 Standard",
+        price: 270000,
+        description: "Hydrocollator Stationary Mobile Heating Unit with 6 Standard is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: India.",
+        image: imgNew307
+    },
+    {
+        id: 308,
+        name: "Tropical Stimulator Machine (TENS+EMS+IFT) EM-9000",
+        price: 50000,
+        description: "Tropical Stimulator Machine (TENS+EMS+IFT) EM-9000 is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew308
+    },
+    {
+        id: 309,
+        name: "Shockwave Therapy Machine \u2013 Focus + Radial",
+        price: 400000,
+        description: "Shockwave Therapy Machine \u2013 Focus + Radial is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew309
+    },
+    {
+        id: 310,
+        name: "EMS Physiotherapy Device (Electronic Muscle Stimulator)",
+        price: 12000,
+        description: "EMS Physiotherapy Device (Electronic Muscle Stimulator) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew310
+    },
+    {
+        id: 311,
+        name: "Medical Diagnostic Reflex Hammer Kit (5 pcs in a set)",
+        price: 2500,
+        description: "Medical Diagnostic Reflex Hammer Kit (5 pcs in a set) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew311
+    },
+    {
+        id: 312,
+        name: "Ozone Therapy Machine for Back Pain Patient",
+        price: 200000,
+        description: "Ozone Therapy Machine for Back Pain Patient is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew312
+    },
+    {
+        id: 313,
+        name: "TENS + EMS Therapy Machine EV-806A",
+        price: 12000,
+        description: "TENS + EMS Therapy Machine EV-806A is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew313
+    },
+    {
+        id: 314,
+        name: "Foot Drop Treatment",
+        price: 50000,
+        description: "Foot Drop Treatment is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        image: imgNew314
+    },
+    {
+        id: 315,
+        name: "Shockwave Therapy Machine for ED",
+        price: 295000,
+        description: "Shockwave Therapy Machine for ED is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew315
+    },
+    {
+        id: 316,
+        name: "Kegel Vaginal Balls",
+        price: 800,
+        description: "Kegel Vaginal Balls is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew316
+    },
+    {
+        id: 317,
+        name: "Kegel Exercise Kit",
+        price: 3500,
+        description: "Kegel Exercise Kit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew317
+    },
+    {
+        id: 318,
+        name: "Tynor Silicone Gel Heel Cushion",
+        price: 1200,
+        description: "Tynor Silicone Gel Heel Cushion is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew318
+    },
+    {
+        id: 319,
+        name: "Pelvic Pain Home Treatment for Female",
+        price: 15000,
+        description: "Pelvic Pain Home Treatment for Female is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew319
+    },
+    {
+        id: 320,
+        name: "Corner Chair Child",
+        price: 4000,
+        description: "Corner Chair Child is a therapy furniture for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew320
+    },
+    {
+        id: 321,
+        name: "Spike gym ball / Physio Ball",
+        price: 950,
+        description: "Spike gym ball / Physio Ball is an exercise and rehabilitation equipment for physiotherapy clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew321
+    },
+    {
+        id: 322,
+        name: "Tynor Oac Lumbo \u2013 Tynor (OAC) Lumbo Sacral Support L02",
+        price: 1150,
+        description: "Tynor Oac Lumbo \u2013 Tynor (OAC) Lumbo Sacral Support L02 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew322
+    },
+    {
+        id: 323,
+        name: "Tynor Cool Pack H11",
+        price: 580,
+        description: "Tynor Cool Pack H11 is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew323
+    },
+    {
+        id: 324,
+        name: "Tynor Cervical Pillow Regular B08",
+        price: 1750,
+        description: "Tynor Cervical Pillow Regular B08 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew324
+    },
+    {
+        id: 325,
+        name: "Tynor Back Rest Full I46",
+        price: 2150,
+        description: "Tynor Back Rest Full I46 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew325
+    },
+    {
+        id: 326,
+        name: "Tynor Anklet Comfeel D25",
+        price: null,
+        description: "Tynor Anklet Comfeel D25 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew326
+    },
+    {
+        id: 327,
+        name: "TYNOR Ankle Support (Neoprene)",
+        price: 1099,
+        description: "TYNOR Ankle Support (Neoprene) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew327
+    },
+    {
+        id: 328,
+        name: "Tynor Cure abdominal support (L size)",
+        price: 1050,
+        description: "Tynor Cure abdominal support (L size) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew328
+    },
+    {
+        id: 329,
+        name: "Tynor Knee Cap Pair(Relieves Pain, Support, Uniform Compression)",
+        price: 450,
+        description: "Tynor Knee Cap Pair(Relieves Pain, Support, Uniform Compression) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew329
+    },
+    {
+        id: 330,
+        name: "Tynor Soft Cervical Collar B-01 (Firm Density)",
+        price: 860,
+        description: "Tynor Soft Cervical Collar B-01 (Firm Density) is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew330
+    },
+    {
+        id: 331,
+        name: "Pouch Arm \u2013 Buy Pouch Arm Sling Tropical Belt",
+        price: 650,
+        description: "Pouch Arm \u2013 Buy Pouch Arm Sling Tropical Belt is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew331
+    },
+    {
+        id: 332,
+        name: "Tynor \u2013 Universal",
+        price: 550,
+        description: "Tynor \u2013 Universal is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew332
+    },
+    {
+        id: 333,
+        name: "Tynor Wrist Splint",
+        price: 850,
+        description: "Tynor Wrist Splint is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew333
+    },
+    {
+        id: 334,
+        name: "Tynor Knee Immobilizer D-11",
+        price: 1920,
+        description: "Tynor Knee Immobilizer D-11 is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: India.",
+        image: imgNew334
+    },
+    {
+        id: 335,
+        name: "Tynor Knee support",
+        price: 1880,
+        description: "Tynor Knee support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew335
+    },
+    {
+        id: 336,
+        name: "Tynor Taylor\u2019s Brace Short",
+        price: 3490,
+        description: "Tynor Taylor\u2019s Brace Short is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew336
+    },
+    {
+        id: 337,
+        name: "Tynor Contoured Support",
+        price: 1550,
+        description: "Tynor Contoured Support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew337
+    },
+    {
+        id: 338,
+        name: "Tynor Ortho Heating Pad",
+        price: 1870,
+        description: "Tynor Ortho Heating Pad is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew338
+    },
+    {
+        id: 339,
+        name: "Relax Tone Spin Body Massager",
+        price: 950,
+        description: "Relax Tone Spin Body Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew339
+    },
+    {
+        id: 340,
+        name: "SDZ II Acupuncture needle Stimulator 6 Channel",
+        price: 7000,
+        description: "SDZ II Acupuncture needle Stimulator 6 Channel is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew340
+    },
+    {
+        id: 341,
+        name: "Tens Ems Ware \u2013 TENS / EMS Ware",
+        price: 250,
+        description: "Tens Ems Ware \u2013 TENS / EMS Ware is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew341
+    },
+    {
+        id: 342,
+        name: "Mini Massager",
+        price: 1100,
+        description: "Mini Massager is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew342
+    },
+    {
+        id: 343,
+        name: "Multi functional LASER Therapy Unit",
+        price: 85000,
+        description: "Multi functional LASER Therapy Unit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew343
+    },
+    {
+        id: 344,
+        name: "MINI TENS+MS COMBO",
+        price: 4500,
+        description: "MINI TENS+MS COMBO is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew344
+    },
+    {
+        id: 345,
+        name: "Tensust \u2013 Tens+UST Combo",
+        price: 12500,
+        description: "Tensust \u2013 Tens+UST Combo is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew345
+    },
+    {
+        id: 346,
+        name: "Mini Muscle Stimulator MS/EST",
+        price: 4000,
+        description: "Mini Muscle Stimulator MS/EST is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew346
+    },
+    {
+        id: 347,
+        name: "All \u2013 Laser, Ift, Tens, Ms, UST, Deep Heat",
+        price: 55000,
+        description: "All \u2013 Laser, Ift, Tens, Ms, UST, Deep Heat is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew347
+    },
+    {
+        id: 348,
+        name: "SWD 300W PORTABLE",
+        price: 16000,
+        description: "SWD 300W PORTABLE is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew348
+    },
+    {
+        id: 349,
+        name: "Portable TENS",
+        price: 3500,
+        description: "Portable TENS is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        image: imgNew349
     }
 ];
 
@@ -1423,7 +2791,7 @@ const Products = () => {
             <div className="page-header">
                 <div className="container">
                     <h1>Physiotherapy Machines Price in Bangladesh</h1>
-                    <p>178 machines and equipment with listed prices, 24-month warranty, installation and training support and delivery to all 64 districts</p>
+                    <p>349 machines and equipment, most with listed prices, 24-month warranty, installation and training support and delivery to all 64 districts</p>
                 </div>
             </div>
 

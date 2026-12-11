@@ -69,7 +69,7 @@ const Home = () => {
               <span className="text-highlight">Price in Bangladesh</span>
             </h1>
             <p className="hero-subtitle">
-              Physiocare BD, Dhaka supplies 178 physiotherapy machines and rehabilitation
+              Physiocare BD, Dhaka supplies 349 physiotherapy machines and rehabilitation
               equipment to hospitals, clinics, physiotherapists and home users, with prices
               listed for most products, 24-month warranty, installation and training support and
               delivery to all 64 districts of Bangladesh.

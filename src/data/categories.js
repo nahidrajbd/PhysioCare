@@ -5,7 +5,7 @@ export const categories = [
   {
     "slug": "shockwave-therapy-machines",
     "name": "Shockwave Therapy Machines",
-    "priceRange": "BDT 25,000 to 900,000",
+    "priceRange": "BDT 25,000 to 1,050,000",
     "title": "Shockwave Therapy Machine Price in Bangladesh | Physiocare BD",
     "description": "Buy shockwave therapy machines in Bangladesh. Radial, focused and mini ESWT units for clinics, priced from BDT 25,000 to 900,000 at Physiocare BD.",
     "intro": [
@@ -22,7 +22,19 @@ export const categories = [
       75,
       78,
       80,
-      86
+      86,
+      201,
+      202,
+      203,
+      218,
+      219,
+      220,
+      228,
+      242,
+      253,
+      254,
+      309,
+      315
     ]
   },
   {
@@ -52,13 +64,40 @@ export const categories = [
       94,
       95,
       97,
-      146
+      146,
+      192,
+      193,
+      194,
+      206,
+      207,
+      211,
+      222,
+      227,
+      232,
+      234,
+      237,
+      249,
+      273,
+      276,
+      283,
+      285,
+      303,
+      304,
+      308,
+      310,
+      313,
+      314,
+      340,
+      341,
+      344,
+      346,
+      349
     ]
   },
   {
     "slug": "ultrasound-therapy-machines",
     "name": "Ultrasound Therapy Machines",
-    "priceRange": "BDT 5,000 to 55,000",
+    "priceRange": "BDT 5,000 to 380,000",
     "title": "Ultrasound Therapy Machine Price in Bangladesh | Physiocare BD",
     "description": "Ultrasound therapy machines in Bangladesh: 1 MHz, 3 MHz and dual frequency SONOPOWER units for clinics, priced from BDT 5,000 to 55,000.",
     "intro": [
@@ -72,7 +111,11 @@ export const categories = [
       48,
       53,
       113,
-      145
+      145,
+      190,
+      230,
+      345,
+      347
     ]
   },
   {
@@ -91,13 +134,19 @@ export const categories = [
       82,
       84,
       85,
-      137
+      137,
+      197,
+      221,
+      223,
+      224,
+      225,
+      348
     ]
   },
   {
     "slug": "infrared-heat-therapy",
     "name": "Infrared and Heat Therapy Equipment",
-    "priceRange": "BDT 1,500 to 8,000",
+    "priceRange": "BDT 450 to 270,000",
     "title": "Infrared Therapy Lamp Price in Bangladesh | Physiocare BD",
     "description": "Infrared therapy lamps, non-luminous IRR stands and wax bath machines in Bangladesh for heat therapy, supplied by Physiocare BD, Dhaka.",
     "intro": [
@@ -114,13 +163,21 @@ export const categories = [
       109,
       122,
       138,
-      139
+      139,
+      231,
+      233,
+      247,
+      282,
+      286,
+      307,
+      323,
+      338
     ]
   },
   {
     "slug": "traction-machines",
     "name": "Traction Machines",
-    "priceRange": "BDT 25,000 to 75,000",
+    "priceRange": "BDT 1,200 to 115,000",
     "title": "Traction Machine Price in Bangladesh | Physiocare BD",
     "description": "Cervical and lumbar traction machines in Bangladesh. Digital units from LHC, AUTOTRAC and Meditech, from BDT 25,000.",
     "intro": [
@@ -131,7 +188,17 @@ export const categories = [
       10,
       88,
       89,
-      92
+      92,
+      240,
+      243,
+      246,
+      280,
+      281,
+      287,
+      289,
+      290,
+      294,
+      301
     ]
   },
   {
@@ -163,13 +230,14 @@ export const categories = [
       118,
       140,
       141,
-      98
+      98,
+      320
     ]
   },
   {
     "slug": "laser-advanced-therapy",
     "name": "Laser and Advanced Therapy Machines",
-    "priceRange": "BDT 45,000 to 600,000",
+    "priceRange": "BDT 3,500 to 1,900,000",
     "title": "Laser Therapy Machine and Advanced Physiotherapy Equipment | Physiocare BD",
     "description": "High-intensity laser therapy (HILT), TECAR, PMST, rTMS and cold compression machines in Bangladesh for advanced clinics, from Physiocare BD.",
     "intro": [
@@ -187,7 +255,48 @@ export const categories = [
       81,
       83,
       87,
-      144
+      144,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      186,
+      191,
+      195,
+      196,
+      208,
+      209,
+      210,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      226,
+      229,
+      236,
+      238,
+      239,
+      241,
+      245,
+      248,
+      267,
+      277,
+      279,
+      288,
+      293,
+      297,
+      299,
+      300,
+      302,
+      305,
+      312,
+      317,
+      319,
+      343
     ]
   },
   {
@@ -226,7 +335,16 @@ export const categories = [
       129,
       132,
       133,
-      134
+      134,
+      185,
+      187,
+      188,
+      189,
+      291,
+      295,
+      296,
+      306,
+      321
     ]
   },
   {
@@ -284,13 +402,15 @@ export const categories = [
       175,
       176,
       177,
-      178
+      178,
+      204,
+      205
     ]
   },
   {
     "slug": "massage-guns-massagers",
     "name": "Massage Guns and Massagers",
-    "priceRange": "BDT 200 to 7,000",
+    "priceRange": "BDT 200 to 30,000",
     "title": "Massage Gun Price in Bangladesh | Physiocare BD",
     "description": "Massage guns and massagers in Bangladesh: mini, athlete and deep tissue percussion guns plus handheld massagers, from BDT 1,050 at Physiocare BD.",
     "intro": [
@@ -306,13 +426,23 @@ export const categories = [
       120,
       130,
       131,
-      135
+      135,
+      198,
+      199,
+      244,
+      270,
+      271,
+      272,
+      274,
+      275,
+      339,
+      342
     ]
   },
   {
     "slug": "clinic-essentials",
     "name": "Clinic Essentials and Accessories",
-    "priceRange": "BDT 80 to 8,000",
+    "priceRange": "BDT 80 to 50,000",
     "title": "Clinic Essentials and Medical Accessories in Bangladesh | Physiocare BD",
     "description": "Clinic essentials in Bangladesh: BP monitors, pulse oximeters, ECG, wheelchair, oxygen regulator, nebulizer masks and acupuncture supplies from Physiocare BD.",
     "intro": [
@@ -333,7 +463,48 @@ export const categories = [
       126,
       128,
       136,
-      142
+      142,
+      200,
+      235,
+      250,
+      251,
+      252,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      268,
+      269,
+      278,
+      284,
+      292,
+      298,
+      311,
+      316,
+      318,
+      322,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337
     ]
   }
 ];
