@@ -22,6 +22,18 @@ const WhyChooseUs = () => {
       description: "Our dedicated support team is here to assist you with installation, training, usage guides, and after-sales service under the 24-month warranty. We are only a phone call away."
     },
     {
+      id: 5,
+      icon: ShieldCheck,
+      title: "Led by a Physiotherapist",
+      description: "Our founder and CEO, Md. Kamruzzaman Sumon, is a physiotherapist, one of the pioneers of medical equipment import in Bangladesh and one of the largest medical equipment suppliers in the country. He also runs a physiotherapy center and is a director of the chamber of commerce."
+    },
+    {
+      id: 6,
+      icon: Phone,
+      title: "Knowledgeable Team",
+      description: "A strong team of physiotherapists and technicians helps you choose the right machine, installs it, trains your staff and supports it after the sale."
+    },
+    {
       id: 4,
       icon: HomeIcon,
       title: "For Clinic & Home Use",

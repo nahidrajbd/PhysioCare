@@ -34,6 +34,11 @@ export const faqs = [
       "Yes. Machines from Physiocare BD come with a 24-month warranty and installation and training support. Message us on WhatsApp at +8801818758882 with the product name and our sales team will confirm the details for that model.",
   },
   {
+    question: "Who is behind Physiocare BD?",
+    answer:
+      "Physiocare BD is led by founder and CEO Md. Kamruzzaman Sumon, a physiotherapist and one of the pioneers of medical equipment import in Bangladesh. He runs a physiotherapy center, is a director of the chamber of commerce, and leads a team of physiotherapists and technicians.",
+  },
+  {
     question: "Who does Physiocare BD supply equipment to?",
     answer:
       "We supply physiotherapy and rehabilitation equipment to hospitals, specialized clinics, physiotherapists and individual patients for clinic and home use.",

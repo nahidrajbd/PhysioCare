@@ -101,6 +101,8 @@ const Home = () => {
             <h2 className="section-title">Why Physiocare BD?</h2>
             <p className="section-subtitle">
               Listed prices, 24-month warranty, installation and training support and delivery to all 64 districts of Bangladesh.
+              Physiocare BD is led by founder Md. Kamruzzaman Sumon, a physiotherapist and one of the pioneers
+              of medical equipment import in Bangladesh, with a knowledgeable team of physiotherapists and technicians.
             </p>
           </div>
 

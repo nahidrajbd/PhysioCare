@@ -4,7 +4,7 @@ import ceoImage from '../assets/Kamruzzaman-Sumon.png';
 
 const About = () => {
   const teamMembers = [
-    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder", image: null },
+    { name: "Md. Kamruzzaman Sumon", role: "CEO & Founder, Physiotherapist", image: null },
   ];
 
   return (
@@ -12,7 +12,7 @@ const About = () => {
       <div className="page-header">
         <div className="container">
           <h1>About Physiocare BD</h1>
-          <p>Leading the way in physiotherapy solutions</p>
+          <p>Led by a physiotherapist, trusted by clinics across Bangladesh</p>
         </div>
       </div>
 
@@ -21,20 +21,24 @@ const About = () => {
         <div className="container">
           <div className="about-text-container">
             <p>
-              Physiocare BD is a trusted name in the healthcare industry of Bangladesh, specializing in
-              high-quality physiotherapy and rehabilitation equipment. We bridge the gap between advanced
-              medical technology and local healthcare needs, ensuring that clinics and patients have access
-              to the best tools for recovery.
+              Physiocare BD is led by its founder and CEO, Md. Kamruzzaman Sumon, who is himself a
+              physiotherapist. He is one of the pioneers of medical equipment import in Bangladesh and
+              one of the largest suppliers of medical equipment in the country. He also runs a
+              physiotherapy center, so the machines we sell are the same kind of machines used in
+              daily patient treatment.
             </p>
             <p>
-              We supply a comprehensive range of medical equipment to hospitals, specialized clinics,
-              and individual patients. From TENS machines to advanced ultrasound therapy units,
-              we ensure every product aids in effective recovery and improves the quality of life for our users.
+              Behind Physiocare BD is a strong and knowledgeable team in this field, including
+              physiotherapists and technicians. That team helps clinics choose the right machine,
+              installs it, trains the clinic staff, and supports it under our 24-month warranty,
+              with delivery to all 64 districts of Bangladesh.
             </p>
             <p>
-              Quality is at the heart of everything we do. We serve with integrity, ensuring that
-              every device we supply is safe, durable, and effective. Our commitment extends beyond sales,
-              as we strive to be a reliable partner in the journey towards better health and mobility.
+              Md. Kamruzzaman Sumon is also a director of the chamber of commerce, with a strong
+              reputation in business. We supply hospitals, specialized clinics, physiotherapists and
+              individual patients, from TENS machines to advanced ultrasound, shockwave and laser
+              therapy units, and we serve with integrity so every device we supply is safe, durable
+              and effective.
             </p>
           </div>
         </div>
@@ -64,7 +68,7 @@ const About = () => {
               </p>
               <div className="ceo-signature">
                 <h3>Md. Kamruzzaman Sumon</h3>
-                <p>Founder & CEO, Physiocare BD</p>
+                <p>Founder & CEO, Physiocare BD. Physiotherapist.</p>
               </div>
             </div>
           </motion.div>
@@ -76,7 +80,7 @@ const About = () => {
         <div className="container">
           <div className="section-header text-center">
             <h2 className="section-title">Meet Our Team</h2>
-            <p className="section-subtitle">The dedicated professionals behind Physiocare BD.</p>
+            <p className="section-subtitle">Physiotherapists and technicians who know these machines from daily clinical use.</p>
           </div>
 
           <div className="team-grid">

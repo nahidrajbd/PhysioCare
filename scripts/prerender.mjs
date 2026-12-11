@@ -50,7 +50,7 @@ const ROUTES = [
     priority: "0.8",
     title: "About Physiocare BD | Physiotherapy Equipment Supplier in Bangladesh",
     description:
-      "Learn about Physiocare BD, a physiotherapy and rehabilitation equipment supplier in Bangladesh, founded by CEO Md. Kamruzzaman Sumon.",
+      "About Physiocare BD, led by physiotherapist and medical equipment import pioneer Md. Kamruzzaman Sumon, supplying physiotherapy machines across Bangladesh.",
   },
   {
     path: "/products",
