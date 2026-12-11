@@ -1777,28 +1777,28 @@ export const products = [
         id: 206,
         name: "Acupuncture Machine for Home Use",
         price: null,
-        description: "Acupuncture Machine for Home Use is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Acupuncture Machine for Home Use is a handheld electro-acupuncture device that sends mild electrical pulses to acupuncture points through electrode pads, without needles. It is used at home for pain relief and muscle relaxation, with adjustable intensity and a clear display. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew206
     },
     {
         id: 207,
         name: "Acupuncture Stimulator Machine KWD-808 III",
         price: null,
-        description: "Acupuncture Stimulator Machine KWD-808 III is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Acupuncture Stimulator Machine KWD-808 III is an 8 channel electro-acupuncture stimulator with digital readout. It sends adjustable low frequency pulses through needles or electrode pads to multiple acupuncture points at the same time. Used by acupuncturists and physiotherapists, with waveform modes and intensity control for each channel. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew207
     },
     {
         id: 208,
         name: "Home Ozone Therapy Machine",
         price: null,
-        description: "Home Ozone Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Home Ozone Therapy Machine is a compact ozone generator that makes ozone gas from an oxygen source at adjustable concentration, for ozone therapy applications at home or in small clinics. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew208
     },
     {
         id: 209,
         name: "Portable Ozone Therapy Machine MOP0.3-AD",
         price: null,
-        description: "Portable Ozone Therapy Machine MOP0.3-AD is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Portable Ozone Therapy Machine MOP0.3-AD is a portable medical ozone generator with built in ozone destructor. It makes ozone from oxygen through a double quartz glass electrode, with adjustable concentration from 2 to 91 ug/mL, turbo cooling fan and luer lock connectors. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew209
     },
     {
@@ -1819,21 +1819,21 @@ export const products = [
         id: 212,
         name: "O3 Ozone Therapy Equipment",
         price: null,
-        description: "O3 Ozone Therapy Equipment is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "O3 Ozone Therapy Equipment is a medical ozone generator that produces ozone gas from oxygen at adjustable concentration for ozone therapy use in clinics. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew212
     },
     {
         id: 213,
         name: "Ozone Therapy Treatment Kit",
         price: null,
-        description: "Ozone Therapy Treatment Kit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Ozone Therapy Treatment Kit is an ozone therapy set built around a medical ozone generator, with tube, connectors, stopcock and accessories for delivering ozone gas in clinic applications. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew213
     },
     {
         id: 214,
         name: "Portable PMST-4 Physio Magneto Therapy Machine For Low Back Pain Relief",
         price: null,
-        description: "Portable PMST-4 Physio Magneto Therapy Machine For Low Back Pain Relief is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Portable PMST-4 Physio Magneto Therapy Machine is a pulsed magneto therapy unit. A non contact ring applicator applies a strong pulsed electromagnetic field to the treatment area for musculoskeletal pain relief and rehabilitation, including low back pain. It has touch screen control and air and water cooling. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew214
     },
     {
@@ -1847,14 +1847,14 @@ export const products = [
         id: 216,
         name: "Hospital using Ozone Therapy Device",
         price: null,
-        description: "Hospital using Ozone Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Hospital Ozone Therapy Device is a medical ozone generator for hospital and clinic use. It makes ozone from oxygen at adjustable concentration for ozone therapy applications. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew216
     },
     {
         id: 217,
         name: "Mini Ozone Generator with Ozone Destructor Machine",
         price: null,
-        description: "Mini Ozone Generator with Ozone Destructor Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Mini Ozone Generator with Ozone Destructor is a compact ozone unit with a destructor that breaks down leftover ozone gas back to oxygen after use, for safer handling in ozone therapy setups. For trained practitioners only. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew217
     },
     {
@@ -1889,28 +1889,28 @@ export const products = [
         id: 222,
         name: "Neuromuscular electrical stimulation interferential Current therapy device",
         price: null,
-        description: "Neuromuscular electrical stimulation interferential Current therapy device is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Neuromuscular Electrical Stimulation and Interferential Current Therapy Device is a clinic electrotherapy unit combining muscle stimulation for contraction and rehabilitation with interferential current therapy for deeper pain relief. Electrode pads, adjustable intensity and preset programs support daily clinic treatments. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew222
     },
     {
         id: 223,
         name: "Microwave Diathermy Therapy Machine",
         price: null,
-        description: "Microwave Diathermy Therapy Machine is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Microwave Diathermy Therapy Machine applies microwave energy through applicators on adjustable arms to produce deep heat in tissue. It is used in physiotherapy for muscle pain, spasm and joint stiffness, with adjustable output and timer. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew223
     },
     {
         id: 224,
         name: "Dual Head Microwave Therapy Machine (IN-M250D)",
         price: null,
-        description: "Dual Head Microwave Therapy Machine (IN-M250D) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Dual Head Microwave Therapy Machine IN-M250D is a dual applicator microwave diathermy machine for deep tissue heating in physiotherapy. Two applicators can treat two areas or two patients, with wide and round panel options, continuous and modulated output modes and timer control. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew224
     },
     {
         id: 225,
         name: "Single Head Microwave Therapy Machine (IN-M250S)",
         price: null,
-        description: "Single Head Microwave Therapy Machine (IN-M250S) is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Single Head Microwave Therapy Machine IN-M250S is a microwave diathermy unit that applies 2,450 MHz energy for deep tissue heating and pain relief, for one patient at a time. It has a single applicator, continuous and intermittent output modes and timer control. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew225
     },
     {
@@ -1987,7 +1987,7 @@ export const products = [
         id: 236,
         name: "Vacuum Assisted Closure/ VAC Therapy Device",
         price: null,
-        description: "Vacuum Assisted Closure/ VAC Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Vacuum Assisted Closure VAC Therapy Device is a negative pressure wound therapy system. A sealed dressing and pump apply controlled suction to a wound to remove fluid and support healing, used for diabetic foot, pressure ulcers, surgical wounds and burns under medical supervision. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew236
     },
     {
@@ -2015,7 +2015,7 @@ export const products = [
         id: 240,
         name: "Cervical Traction CT-850",
         price: null,
-        description: "Cervical Traction CT-850 is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: Taiwan.",
+        description: "Cervical Traction CT-850 is a cervical traction add on device for a traction table system. Neck wedges and a head pad gently stretch the neck to relieve pain, relax muscle spasm and decompress cervical structures. It works with the ET800 traction unit and traction table, sold separately. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew240
     },
     {
@@ -2050,7 +2050,7 @@ export const products = [
         id: 245,
         name: "Electrolysis Laser Hair Removal Machine For Commercial Use",
         price: null,
-        description: "Electrolysis Laser Hair Removal Machine For Commercial Use is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Electrolysis Laser Hair Removal Machine for Commercial Use is a professional diode laser hair removal machine for salons and clinics. The cooled handpiece and touch screen support fast treatment of face and body areas for long lasting hair reduction. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew245
     },
     {
@@ -2071,14 +2071,14 @@ export const products = [
         id: 248,
         name: "Red Light Therapy Machine R96",
         price: null,
-        description: "Red Light Therapy Machine R96 is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Red Light Therapy Machine R96 is an infrared light therapy lamp for physical therapy. Warm infrared light is applied to a body area to help relieve muscle and joint pain and stiffness, with a stable tabletop body and remote control. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew248
     },
     {
         id: 249,
         name: "Digital Therapy Machine ST 688",
         price: null,
-        description: "Digital Therapy Machine ST 688 is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Digital Therapy Machine ST 688 is a small digital TENS pulse massager for home pain relief and muscle relaxation on the neck, back, waist, arms and legs. It has 8 therapy modes, LCD display, adjustable intensity and 4 electrode pads. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew249
     },
     {
@@ -2211,21 +2211,21 @@ export const products = [
         id: 268,
         name: "Cryotherapy Machine for Knee",
         price: null,
-        description: "Cryotherapy Machine for Knee is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Cryotherapy Machine for Knee is a cold compression therapy system with a knee cuff. Cold water circulates through the cuff with gentle compression to reduce knee pain and swelling after injury, surgery or sport. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew268
     },
     {
         id: 269,
         name: "Cryotherapy machine for home",
         price: null,
-        description: "Cryotherapy machine for home is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Cryotherapy Machine for Home is a home cold compression therapy system for pain and swelling relief after injury or exercise. The cooler unit circulates cold water through a body cuff with gentle compression, for home and clinic use. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew269
     },
     {
         id: 270,
         name: "Electric Massager Machine for Lower Back Pain",
         price: null,
-        description: "Electric Massager Machine for Lower Back Pain is a massager for muscle relaxation and body recovery at home and in clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Electric Massager Machine for Lower Back Pain is a handheld percussion massage gun that gives rapid pulses to relax lower back and body muscles. Compact and rechargeable, it helps ease muscle tension and stiffness at home. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew270
     },
     {
@@ -2288,7 +2288,7 @@ export const products = [
         id: 279,
         name: "Vacuum Assisted Closure (VAC)/ VAC Therapy Device",
         price: null,
-        description: "Vacuum Assisted Closure (VAC)/ VAC Therapy Device is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Vacuum Assisted Closure VAC Therapy Device is a compact negative pressure wound therapy unit with pump, canister and pressure gauge. Controlled suction through a sealed dressing removes wound fluid and supports healing under medical supervision. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew279
     },
     {
@@ -2421,7 +2421,7 @@ export const products = [
         id: 298,
         name: "Sports Elbow Brace Elbow Support",
         price: null,
-        description: "Sports Elbow Brace Elbow Support is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Sports Elbow Brace is an elastic elbow support sleeve giving compression and stability during sport and daily activity. It is used for tennis elbow, mild elbow pain and injury prevention, and fits left or right arm. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
         image: imgNew298
     },
     {

@@ -5,6 +5,16 @@
 // published specifications for that exact model. Nothing here is
 // estimated or copied from a different model.
 export const specs = {
+  207: [["Model", "KWD-808 III"], ["Channels", "8"], ["Display", "Digital readout"]],
+  209: [["Model", "MOP0.3-AD"], ["Ozone concentration", "2 to 91 ug/mL adjustable"], ["Destructor", "Built in ozone destructor"], ["Weight", "1.5 kg"]],
+  213: [["Includes", "Ozone generator with tube, stopcock and connectors"]],
+  214: [["Model", "PMST-4"], ["Technology", "Pulsed electromagnetic field magneto therapy"], ["Display", "10.4 inch touch screen"], ["Cooling", "Air and water circulation"]],
+  222: [["Therapies", "Neuromuscular stimulation and interferential current"]],
+  224: [["Model", "IN-M250D"], ["Output frequency", "2,450 MHz"], ["Maximum output", "150 W x 2 applicators"], ["Timer", "1 to 20 minutes"], ["Weight", "45 kg"]],
+  225: [["Model", "IN-M250S"], ["Output frequency", "2,450 MHz"], ["Maximum output", "150 W"], ["Timer", "1 to 20 minutes"], ["Weight", "30 kg"]],
+  240: [["Model", "CT-850"], ["Type", "Cervical traction add on device"], ["Compatibility", "ET800 traction unit, sold separately"]],
+  248: [["Model", "R96"], ["Type", "Infrared light therapy lamp"]],
+  249: [["Model", "ST-688"], ["Therapy", "Digital TENS pulse"], ["Modes", "8"], ["Display", "LCD"], ["Pads", "4 electrode pads"]],
   235: [["Type", "Water based coupling gel"], ["Use", "Ultrasound imaging and therapy"]],
   330: [["Brand", "Tynor"], ["Model", "B-01"], ["Type", "Soft cervical collar, firm density"]],
   331: [["Brand", "Tynor"], ["Type", "Pouch arm sling"], ["Fabric", "Breathable tropical fabric"]],
