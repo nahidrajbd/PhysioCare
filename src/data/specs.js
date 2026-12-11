@@ -5,6 +5,22 @@
 // published specifications for that exact model. Nothing here is
 // estimated or copied from a different model.
 export const specs = {
+  239: [["Wavelength", "10600 nm"], ["Laser type", "Fractional CO2 laser"]],
+  238: [["Laser power", "800 W"], ["Wavelength", "755 nm, 808 nm, 1064 nm"], ["Cooling", "Water, wind, semiconductor and sapphire crystal"]],
+  220: [["Tecar frequency", "448 kHz"], ["Tecar modes", "CET and RET"], ["Shockwave frequency", "1 to 21 Hz"], ["Shockwave energy", "Up to 6 bar"], ["Therapies", "Tecar, shockwave, ultrasound"]],
+  228: [["Technology", "Radial shockwave, electromagnetic generator"]],
+  210: [["Technology", "Pulsed electromagnetic field (PEMF)"], ["Applicator", "Ring type"]],
+  242: [["Technology", "Extracorporeal shockwave therapy (ESWT)"]],
+  309: [["Shockwave types", "Focused and radial"]],
+  226: [["Laser class", "Class 4"], ["Power", "30 W"], ["Brand", "Laserconn"]],
+  234: [["Model", "XFT-2001D"], ["Brand", "XFT"], ["Waveform", "Asymmetrical balanced biphasic wave"], ["Frequency", "16.7 to 33 Hz"], ["Maximum current", "150 mA"], ["Power supply", "Rechargeable lithium battery"], ["Weight", "0.9 kg"]],
+  307: [["Capacity", "6 standard moist heat packs"], ["Tank", "Stainless steel, thermostatically controlled"], ["Heat retention", "About 30 to 40 minutes per pack"]],
+  196: [["RF frequency", "448 kHz"], ["Modes", "Capacitive (CET) and Resistive (RET)"]],
+  241: [["Frequency", "448 kHz"], ["Modes", "CET and RET"], ["Technology", "Monopolar radiofrequency diathermy"]],
+  343: [["Laser type", "Low level laser, red and near-infrared"], ["Probes", "2 laser probes"]],
+  215: [["Technology", "Biofeedback"], ["Modes", "Train mode and test mode"], ["Feedback", "Voice prompt and LCD display"]],
+  347: [["Therapies", "Laser, IFT, TENS, MS, ultrasound, deep heat"]],
+  257: [["Type", "Reusable gel pack with wrap straps"], ["Therapy", "Cold therapy"]],
   318: [["Brand", "Tynor"], ["Material", "Silicone gel"], ["Sizes", "S to XL"], ["Box contents", "1 pair"]],
   323: [["Brand", "Tynor"], ["Model", "H11"], ["Type", "Reusable cold therapy pack"], ["Sizes", "Regular, Large"], ["Box contents", "1 cool pack"]],
   324: [["Brand", "Tynor"], ["Model", "B08"], ["Material", "High-density PU foam"], ["Size", "Universal"], ["Box contents", "1 pillow"]],

@@ -1665,7 +1665,7 @@ export const products = [
         id: 190,
         name: "Aukewel AK-BD19 TENS-Laser-Ultrasound Massager Machine",
         price: 150000,
-        description: "Aukewel AK-BD19 TENS-Laser-Ultrasound Massager Machine is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Aukewel AK-BD19 is a combination home therapy device with TENS electrical stimulation, low-level laser and ultrasound massage in one unit. It is made for everyday pain relief and muscle relaxation at home. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew190
     },
     {
@@ -1679,7 +1679,7 @@ export const products = [
         id: 192,
         name: "Deep Muscle Stimulator Physiotherapy Machine (DMS)",
         price: 130000,
-        description: "Deep Muscle Stimulator Physiotherapy Machine (DMS) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Deep Muscle Stimulator Physiotherapy Machine, known as DMS, delivers rapid vibration pulses into muscle and fascia. It is used in physiotherapy and sports recovery on large muscle groups to relax tight tissue and reduce pain. Vibration frequency and treatment time can be adjusted. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew192
     },
     {
@@ -1707,7 +1707,7 @@ export const products = [
         id: 196,
         name: "Smart Tecar Therapy Machine",
         price: 189000,
-        description: "Smart Tecar Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Smart Tecar Therapy Machine is a 448 kHz radiofrequency tecar machine for physiotherapy pain relief and rehabilitation, including sports injuries and joint pain. CET mode treats softer surface tissue, and RET mode reaches deeper structures like tendons and joints. It comes with treatment heads of different sizes and touch screen control. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew196
     },
     {
@@ -1805,14 +1805,14 @@ export const products = [
         id: 210,
         name: "High Energy Pain Relief Electromagnetic PMST Neo Physiotherapy Machine",
         price: 850000,
-        description: "High Energy Pain Relief Electromagnetic PMST Neo Physiotherapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "PMST Neo Physiotherapy Machine is a high energy pulsed electromagnetic field therapy machine for pain relief and rehabilitation of muscles, joints and bones. The ring applicator treats the area without direct skin contact. Treatment is non-invasive and painless, so patients feel comfortable during the session. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew210
     },
     {
         id: 211,
         name: "Neuromuscular Electrical Stimulator Device",
         price: 250000,
-        description: "Neuromuscular Electrical Stimulator Device is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Neuromuscular Electrical Stimulator Device sends controlled electrical pulses through skin electrodes to stimulate nerves and muscles. It is used for muscle re-education, strengthening weak muscles and pain relief in rehabilitation. Frequency, intensity and treatment time can be adjusted for each patient. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew211
     },
     {
@@ -1840,7 +1840,7 @@ export const products = [
         id: 215,
         name: "Biofeedback Pelvic Muscle Trainer",
         price: 65000,
-        description: "Biofeedback Pelvic Muscle Trainer is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Biofeedback Pelvic Muscle Trainer helps women strengthen pelvic floor muscles with guided Kegel exercise. Biofeedback with voice prompts and an LCD display shows exercise progress. It has train mode and test mode and is used for incontinence support and pelvic floor recovery. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew215
     },
     {
@@ -1861,28 +1861,28 @@ export const products = [
         id: 218,
         name: "Home Use Shockwave Therapy Device For ED, Knee Joint Pain",
         price: 300000,
-        description: "Home Use Shockwave Therapy Device For ED, Knee Joint Pain is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Home Use Shockwave Therapy Device is a small shockwave unit for ED treatment and joint pain such as knee pain. It sends low-intensity acoustic pulses into the tissue through a handheld applicator with gel. Intensity and frequency can be adjusted at home following the user guide. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew218
     },
     {
         id: 219,
         name: "Shockwave Ultrasound Therapy Machine",
         price: 460000,
-        description: "Shockwave Ultrasound Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shockwave Ultrasound Therapy Machine combines shockwave therapy and therapeutic ultrasound in one portable unit. The therapist can use both therapies in one session for pain relief and rehabilitation. It comes with a shockwave handle and an ultrasound handle, with adjustable settings. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew219
     },
     {
         id: 220,
         name: "Tecar Ultrasound Shockwave Therapy Machine",
         price: 1050000,
-        description: "Tecar Ultrasound Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Tecar Ultrasound Shockwave Therapy Machine gives three therapies in one machine: Tecar radiofrequency, shockwave and ultrasound. Clinics can treat soft tissue, tendon and joint problems with one unit. It has CET and RET Tecar modes, a radial shockwave handle with different tips and an ultrasound handle. Good for pain relief, sports injury recovery and rehabilitation. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew220
     },
     {
         id: 221,
         name: "Modified Shortwave Therapy CET RET Machine",
         price: 160000,
-        description: "Modified Shortwave Therapy CET RET Machine is a shortwave diathermy machine for deep heat therapy in physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Modified Shortwave Therapy CET RET Machine is a capacitive and resistive radiofrequency diathermy unit. It creates deep heat inside tissue for pain relief and rehabilitation. CET and RET applicators let the therapist treat both surface tissue and deep muscle and joint problems. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew221
     },
     {
@@ -1917,7 +1917,7 @@ export const products = [
         id: 226,
         name: "High Intensity Laserconn 30W Class 4 Laser Therapy For Pain Relief",
         price: 390000,
-        description: "High Intensity Laserconn 30W Class 4 Laser Therapy For Pain Relief is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "High Intensity Laserconn 30W Class 4 Laser Therapy machine is made for deep tissue pain relief. The strong near-infrared laser energy reaches deep below the skin to help muscle and joint pain and faster tissue recovery. High power means shorter treatment time, and power can be adjusted for each patient. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew226
     },
     {
@@ -1931,21 +1931,21 @@ export const products = [
         id: 228,
         name: "Electromagnetic Shockwave Machine",
         price: 900000,
-        description: "Electromagnetic Shockwave Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Electromagnetic Shockwave Machine sends pressure pulses into the painful area to support healing in tendons, muscles and joints. The electromagnetic generator is quiet and stable. Energy and frequency can be adjusted for each patient, and preset treatment suggestions help the therapist choose settings for different body parts. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew228
     },
     {
         id: 229,
         name: "Pelvic Floor Chair Therapy Strengthen Inner Muscles JONTE Hip",
         price: 600000,
-        description: "Pelvic Floor Chair Therapy Strengthen Inner Muscles JONTE Hip is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Pelvic Floor Chair helps strengthen the inner pelvic floor muscles. The patient sits on the chair fully clothed, and electromagnetic pulses stimulate the pelvic floor muscles from below. It is used for pelvic floor weakness, recovery after delivery and urinary incontinence support. No probe is needed, and intensity can be adjusted. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew229
     },
     {
         id: 230,
         name: "Ultra Power Ultrasound Therapy Device",
         price: 380000,
-        description: "Ultra Power Ultrasound Therapy Device is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Ultra Power Ultrasound Therapy Device uses therapeutic ultrasound for physiotherapy pain relief and rehabilitation. Sound waves are applied through the treatment head with gel to muscles and joints. It is a simple, trusted therapy for soft tissue pain, stiffness and recovery after injury. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew230
     },
     {
@@ -1959,7 +1959,7 @@ export const products = [
         id: 232,
         name: "Neuromuscular electrical stimulation device (EMS)",
         price: 85000,
-        description: "Neuromuscular electrical stimulation device (EMS) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Neuromuscular Electrical Stimulation Device, known as EMS, sends electrical pulses through skin electrodes to make muscles contract. It helps muscle strengthening and rehabilitation after injury or surgery, and supports muscle re-education during recovery. Intensity and programs can be adjusted. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew232
     },
     {
@@ -1973,7 +1973,7 @@ export const products = [
         id: 234,
         name: "Foot Drop FES Stimulator (XFT-2001D)",
         price: 350000,
-        description: "Foot Drop FES Stimulator (XFT-2001D) is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Foot Drop FES Stimulator XFT-2001D is a wearable functional electrical stimulation system that helps foot drop patients lift the foot while walking, commonly after stroke. A foot switch triggers the stimulation at the right moment in the step. It has training mode and gait mode, a lightweight breathable cuff and a rechargeable lithium battery. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew234
     },
     {
@@ -2001,14 +2001,14 @@ export const products = [
         id: 238,
         name: "800w Professional Diode Laser Hair Removal Machine",
         price: 1500000,
-        description: "800w Professional Diode Laser Hair Removal Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "800W Professional Diode Laser Hair Removal Machine is made for fast and safe hair removal in beauty and skin clinics. It works with 755 nm, 808 nm and 1064 nm wavelengths, so different skin and hair types can be treated. The cooled handpiece tip protects the skin during treatment, and the large spot size covers big areas quickly. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew238
     },
     {
         id: 239,
         name: "CO2 Fractional Laser for Skin Resurfacing Anti-aging Treatment",
         price: 1900000,
-        description: "CO2 Fractional Laser for Skin Resurfacing Anti-aging Treatment is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "CO2 Fractional Laser is a skin resurfacing machine for aesthetic clinics. It makes tiny treatment columns in the skin, so new healthy skin grows. It is used for scar treatment, wrinkle reduction and skin rejuvenation. The seven-joint arm moves easily over the treatment area, and the touch screen makes control simple. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew239
     },
     {
@@ -2022,14 +2022,14 @@ export const products = [
         id: 241,
         name: "Smart Tecar Deep Tissue Therapy Machine",
         price: 120000,
-        description: "Smart Tecar Deep Tissue Therapy Machine is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Smart Tecar Deep Tissue Therapy Machine is a 448 kHz radiofrequency diathermy unit that creates deep heat inside tissue. It is used for pain relief, muscle recovery and joint problems in physiotherapy clinics. CET and RET modes treat surface and deep tissue with monopolar handpieces. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew241
     },
     {
         id: 242,
         name: "Extracorporeal Shockwave Therapy",
         price: 600000,
-        description: "Extracorporeal Shockwave Therapy is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Extracorporeal Shockwave Therapy Machine sends acoustic pressure waves from outside the body into painful tendons and muscles. It is commonly used for plantar fasciitis, tennis elbow, shoulder pain and other tendon problems. Energy and frequency are adjustable, and different applicator tips can be used for different body parts. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew242
     },
     {
@@ -2106,14 +2106,14 @@ export const products = [
         id: 253,
         name: "3 in 1 Multifunctional Focused Shockwave Therapy Machine",
         price: 500000,
-        description: "3 in 1 Multifunctional Focused Shockwave Therapy Machine is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "3 in 1 Multifunctional Focused Shockwave Therapy Machine is a combined therapy unit built around focused shockwave. Focused shockwave concentrates energy at a deep point in the tissue, so it is used for deep pain relief, sports injuries and ED therapy. Energy can be adjusted for each patient. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew253
     },
     {
         id: 254,
         name: "ESTW Shockwave Therapy Machine for ED Physical Therapy",
         price: 400000,
-        description: "ESTW Shockwave Therapy Machine for ED Physical Therapy is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "ESTW Shockwave Therapy Machine is a low-intensity shockwave unit used in men's health clinics for erectile dysfunction therapy, and also for physical therapy pain relief. It is applied externally on the skin with coupling gel. Energy and frequency can be adjusted for each patient. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew254
     },
     {
@@ -2134,28 +2134,28 @@ export const products = [
         id: 257,
         name: "Wrap around ice pack for knee",
         price: 50000,
-        description: "Wrap around ice pack for knee is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Wrap Around Ice Pack for Knee is a reusable gel pack that wraps around the whole knee for cold therapy after injury, surgery or exercise. It helps reduce pain and swelling. The gel stays flexible when frozen, and adjustable straps give compression and a secure fit. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew257
     },
     {
         id: 258,
         name: "Cold Compression Therapy System for Thigh & Leg",
         price: 50000,
-        description: "Cold Compression Therapy System for Thigh & Leg is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Cold Compression Therapy System for Thigh and Leg circulates cold water through a leg cuff with air compression. It helps pain and swelling relief and faster recovery after injury, surgery or sport. The cuff wraps the thigh and leg, and the cooler unit gives continuous cold therapy at home or in clinic. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew258
     },
     {
         id: 259,
         name: "Cold Compression Therapy System for Neck",
         price: 50000,
-        description: "Cold Compression Therapy System for Neck is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Cold Compression Therapy System for Neck gives cold therapy shaped for the neck and shoulders. It helps relieve neck pain, stiffness and headache. The reusable design has an adjustable fit for comfortable use at home. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew259
     },
     {
         id: 260,
         name: "Cold Compression Therapy System for Head",
         price: 50000,
-        description: "Cold Compression Therapy System for Head is a physiotherapy support and clinic essential item supplied across Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Cold Compression Therapy System for Head gives cold therapy around the head to relieve headache, migraine and head pain. The wrap design gives gentle cooling and compression for comfortable home use. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew260
     },
     {
@@ -2204,7 +2204,7 @@ export const products = [
         id: 267,
         name: "Portable cryotherapy machine cost",
         price: 280000,
-        description: "Portable cryotherapy machine cost is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: China.",
+        description: "Portable Cryotherapy Machine applies very cold therapy to a small body area for injury recovery, swelling and pain relief. The portable design makes it easy to move between treatment rooms and use in clinics, sports and rehabilitation centres. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew267
     },
     {
@@ -2267,7 +2267,7 @@ export const products = [
         id: 276,
         name: "Digital Therapy Machine",
         price: 120000,
-        description: "Digital Therapy Machine is an electrotherapy unit for pain management and rehabilitation in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Digital Therapy Machine is a small digital pulse therapy device for home use. It sends gentle electrical pulses through electrode pads for pain relief and muscle relaxation. Intensity can be adjusted, and the portable size makes it easy to use anywhere. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew276
     },
     {
@@ -2358,7 +2358,7 @@ export const products = [
         id: 289,
         name: "Computerized Wall Mounted Traction Unit",
         price: 115000,
-        description: "Computerized Wall Mounted Traction Unit is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Computerized Wall Mounted Traction Unit applies a controlled pulling force to the cervical and lumbar spine to relieve neck and back pain. The motorised pull and digital control of force and time make treatment steady and safe. The wall mounted design saves clinic floor space. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew289
     },
     {
@@ -2442,7 +2442,7 @@ export const products = [
         id: 301,
         name: "Portable Cervical Traction Unit for Traction Therapy",
         price: 100000,
-        description: "Portable Cervical Traction Unit for Traction Therapy is a traction equipment for cervical and lumbar therapy in clinics and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Portable Cervical Traction Unit gently stretches the neck to relieve neck pain, stiffness and pressure. The lightweight portable design is suitable for home use, and the traction level can be adjusted for comfort. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew301
     },
     {
@@ -2484,7 +2484,7 @@ export const products = [
         id: 307,
         name: "Hydrocollator Stationary Mobile Heating Unit with 6 Standard",
         price: 270000,
-        description: "Hydrocollator Stationary Mobile Heating Unit with 6 Standard is a heat and infrared therapy equipment for physiotherapy and home use in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts. Country of Origin: India.",
+        description: "Hydrocollator Heating Unit with 6 Standard Packs keeps moist heat packs hot and ready for clinic use. The stainless steel water bath holds a constant therapeutic temperature with thermostat control. Packs are taken out and applied with a cover for muscle tension, spasm and pain. The mobile unit moves easily on casters and needs no plumbing. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew307
     },
     {
@@ -2498,7 +2498,7 @@ export const products = [
         id: 309,
         name: "Shockwave Therapy Machine \u2013 Focus + Radial",
         price: 400000,
-        description: "Shockwave Therapy Machine \u2013 Focus + Radial is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shockwave Therapy Machine with Focus and Radial gives two shockwave types in one machine. Radial shockwave treats surface muscles and tendons. Focused shockwave reaches deep joint and tendon problems. So one clinic unit can treat both shallow and deep conditions, with adjustable energy and frequency. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew309
     },
     {
@@ -2519,7 +2519,7 @@ export const products = [
         id: 312,
         name: "Ozone Therapy Machine for Back Pain Patient",
         price: 200000,
-        description: "Ozone Therapy Machine for Back Pain Patient is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Ozone Therapy Machine is a medical ozone generator for pain therapy, including back pain treatment by trained practitioners. It produces ozone from oxygen at adjustable concentration. The compact desktop unit is made for continuous clinic use with internal cooling. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew312
     },
     {
@@ -2540,7 +2540,7 @@ export const products = [
         id: 315,
         name: "Shockwave Therapy Machine for ED",
         price: 295000,
-        description: "Shockwave Therapy Machine for ED is a shockwave therapy machine for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Shockwave Therapy Machine for ED is a clinic shockwave unit with an electromagnetic generator. It uses radial pressure waves for ED therapy and musculoskeletal pain treatment. Energy and frequency are set on the machine and applied through the handpiece with coupling gel. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew315
     },
     {
@@ -2736,7 +2736,7 @@ export const products = [
         id: 343,
         name: "Multi functional LASER Therapy Unit",
         price: 85000,
-        description: "Multi functional LASER Therapy Unit is an advanced therapy equipment for physiotherapy clinics and rehabilitation centers in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "Multi Functional Laser Therapy Unit is a low level laser therapy machine for pain relief, arthritis, soft tissue injuries and rehabilitation. It uses red and near-infrared laser beams through two probes. Treatment is painless and simple to operate in clinics and at home under guidance. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew343
     },
     {
@@ -2764,7 +2764,7 @@ export const products = [
         id: 347,
         name: "All \u2013 Laser, Ift, Tens, Ms, UST, Deep Heat",
         price: 55000,
-        description: "All \u2013 Laser, Ift, Tens, Ms, UST, Deep Heat is an ultrasound therapy equipment for physiotherapy clinics in Bangladesh. Supplied by Physiocare BD, Dhaka, with delivery to all 64 districts.",
+        description: "All in One Laser, IFT, TENS, MS, UST and Deep Heat machine gives six physiotherapy treatments from one unit: laser therapy, interferential therapy, TENS, muscle stimulation, ultrasound therapy and deep heat. One machine saves clinic space and covers most daily pain relief and rehabilitation treatments. Supplied by Physiocare BD, Dhaka, with delivery, installation and training support in all 64 districts and 24-month warranty on machines.",
         image: imgNew347
     },
     {
