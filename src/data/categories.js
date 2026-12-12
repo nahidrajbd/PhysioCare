@@ -7,10 +7,10 @@ export const categories = [
     "name": "Shockwave Therapy Machines",
     "priceRange": "BDT 25,000 to 1,050,000",
     "title": "Shockwave Therapy Machine Price in Bangladesh | Physiocare BD",
-    "description": "Buy shockwave therapy machines in Bangladesh. Radial, focused and mini ESWT units for clinics, priced from BDT 25,000 to 900,000 at Physiocare BD.",
+    "description": "Buy shockwave therapy machines in Bangladesh. Radial, focused and mini ESWT units for clinics, priced from BDT 25,000 to 1,050,000 at Physiocare BD.",
     "intro": [
       "Physiocare BD supplies radial, focused and ballistic shockwave therapy machines (ESWT and RSWT) to physiotherapy clinics, hospitals, sports rehab centers and orthopedic practices across Bangladesh. These machines are used by trained professionals for chronic tendon pain, plantar fasciitis, calcific deposits and soft tissue rehabilitation.",
-      "Our range runs from the compact Mini Shockwave Therapy Machine at BDT 25,000 to the FisioBox radial workstation at BDT 900,000, with standard ESWT units at BDT 150,000. Every price is shown with the product below. Clinics buying a full setup can call for a special business price."
+      "Our range runs from the compact Mini Shockwave Therapy Machine at BDT 25,000 to advanced focused and combination systems above BDT 1,000,000, with standard ESWT units at BDT 150,000. Every price is shown with the product below. Clinics buying a full setup can call for a special business price."
     ],
     "productIds": [
       1,

@@ -6,7 +6,7 @@ export const faqs = [
   {
     question: "What is the price of a physiotherapy machine in Bangladesh?",
     answer:
-      "It depends on the machine type. At Physiocare BD, TENS machines range from BDT 4,200 to 35,000, ultrasound therapy machines from BDT 5,000 to 55,000, traction machines from BDT 25,000 to 75,000, and shockwave therapy machines from BDT 25,000 to 900,000. Prices are shown with each product on this website.",
+      "It depends on the machine type. At Physiocare BD, TENS machines range from BDT 4,200 to 35,000, ultrasound therapy machines from BDT 5,000 to 55,000, traction machines from BDT 25,000 to 75,000, and shockwave therapy machines from BDT 25,000 to 1,050,000. Prices are shown with each product on this website.",
   },
   {
     question: "Where can I buy physiotherapy equipment in Dhaka?",
